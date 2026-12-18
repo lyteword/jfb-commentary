@@ -1,3 +1,11 @@
+---
+title: "Hosea 10"
+linkTitle: "10"
+description: "A. R. Fausset's commentary on Hosea 10: Israel's Idolatry, the Source of Perjuries and Unlawful Leagues, Soon Destined to Be the Ruin of the State, Their King."
+author: "A. R. Fausset"
+weight: 11
+---
+
 # Hosea — Chapter 10
 
 [Ho 10:1-15](/bible/kjv/hosea/chapter-10). Israel's Idolatry, the Source of Perjuries and Unlawful Leagues, Soon Destined to Be the Ruin of the State, Their King and Their Images Being About to Be Carried Off; a Just Chastisement, the Reaping Corresponding to the Sowing.

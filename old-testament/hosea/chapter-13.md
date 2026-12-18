@@ -1,3 +1,11 @@
+---
+title: "Hosea 13"
+linkTitle: "13"
+description: "A. R. Fausset's commentary on Hosea 13: Ephraim's Sinful Ingratitude to God, and Its Fatal Consequence; God's Promise at Last."
+author: "A. R. Fausset"
+weight: 14
+---
+
 # Hosea — Chapter 13
 
 [Ho 13:1-16](/bible/kjv/hosea/chapter-13). Ephraim's Sinful Ingratitude to God, and Its Fatal Consequence; God's Promise at Last.

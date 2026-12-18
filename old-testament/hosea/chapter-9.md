@@ -1,3 +1,11 @@
+---
+title: "Hosea 9"
+linkTitle: "9"
+description: "A. R. Fausset's commentary on Hosea 9: Warning against Israel's Joy at Partial Relief from Their Troubles: Their Crops Shall Fail, and the People Leave."
+author: "A. R. Fausset"
+weight: 10
+---
+
 # Hosea — Chapter 9
 
 [Ho 9:1-17](/bible/kjv/hosea/chapter-9). Warning against Israel's Joy at Partial Relief from Their Troubles: Their Crops Shall Fail, and the People Leave the Lord's Land for Egypt and Assyria, Where They Cannot, If So Inclined, Serve God According to the Ancient Ritual: Folly of Their False Prophets.

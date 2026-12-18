@@ -1,3 +1,11 @@
+---
+title: "Hosea 7"
+linkTitle: "7"
+description: "A. R. Fausset's commentary on Hosea 7: Reproof of Israel. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 8
+---
+
 # Hosea — Chapter 7
 
 [Ho 7:1-16](/bible/kjv/hosea/chapter-7). Reproof of Israel.

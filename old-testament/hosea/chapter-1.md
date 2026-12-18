@@ -1,3 +1,11 @@
+---
+title: "Hosea 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Hosea 1: Inscription. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Hosea — Chapter 1
 
 [Ho 1:1-11](/bible/kjv/hosea/chapter-1). Inscription.

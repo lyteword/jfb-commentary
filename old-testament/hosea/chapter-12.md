@@ -1,3 +1,11 @@
+---
+title: "Hosea 12"
+linkTitle: "12"
+description: "A. R. Fausset's commentary on Hosea 12: Reproof of Ephraim and Judah: Their Father Jacob Ought to Be a Pattern to Them."
+author: "A. R. Fausset"
+weight: 13
+---
+
 # Hosea — Chapter 12
 
 [Ho 12:1-14](/bible/kjv/hosea/chapter-12). Reproof of Ephraim and Judah: Their Father Jacob Ought to Be a Pattern to Them.
