@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 3"
+linkTitle: "3"
+description: "Robert Jamieson's commentary on 1 Chronicles 3: Sons of David. His Line to Zedekiah. Successors of Jeconiah."
+author: "Robert Jamieson"
+weight: 3
+---
+
 # First Chronicles — Chapter 3
 
 [1Ch 3:1-9](/bible/kjv/1-chronicles/chapter-3). Sons of David.

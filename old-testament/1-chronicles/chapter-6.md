@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 6"
+linkTitle: "6"
+description: "Robert Jamieson's commentary on 1 Chronicles 6: Line of the Priests. Office of Aaron and His Sons."
+author: "Robert Jamieson"
+weight: 6
+---
+
 # First Chronicles — Chapter 6
 
 [1Ch 6:1-48](/bible/kjv/1-chronicles/chapter-6). Line of the Priests.

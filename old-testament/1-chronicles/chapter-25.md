@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 25"
+linkTitle: "25"
+description: "Robert Jamieson's commentary on 1 Chronicles 25: Number and Office of the Singers. Their Division by Lot into Four and Twenty Orders."
+author: "Robert Jamieson"
+weight: 25
+---
+
 # First Chronicles — Chapter 25
 
 [1Ch 25:1-7](/bible/kjv/1-chronicles/chapter-25). Number and Office of the Singers.

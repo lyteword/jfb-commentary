@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 19"
+linkTitle: "19"
+description: "Robert Jamieson's commentary on 1 Chronicles 19: David's Messengers, Sent to Comfort Hanun, Are Disgracefully Treated. Joab and Abishai Overcome the Ammonites."
+author: "Robert Jamieson"
+weight: 19
+---
+
 # First Chronicles — Chapter 19
 
 [1Ch 19:1-5](/bible/kjv/1-chronicles/chapter-19). David's Messengers, Sent to Comfort Hanun, Are Disgracefully Treated.

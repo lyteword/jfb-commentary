@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 5"
+linkTitle: "5"
+description: "Robert Jamieson's commentary on 1 Chronicles 5: The Line of Reuben. The Line of Gad. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 5
+---
+
 # First Chronicles — Chapter 5
 
 [1Ch 5:1-10](/bible/kjv/1-chronicles/chapter-5). The Line of Reuben.

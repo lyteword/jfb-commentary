@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 10"
+linkTitle: "10"
+description: "Robert Jamieson's commentary on 1 Chronicles 10: Saul's Overthrow and Death. The Philistines Triumph over Him."
+author: "Robert Jamieson"
+weight: 10
+---
+
 # First Chronicles — Chapter 10
 
 [1Ch 10:1-7](/bible/kjv/1-chronicles/chapter-10). Saul's Overthrow and Death.

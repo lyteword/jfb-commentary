@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 15"
+linkTitle: "15"
+description: "Robert Jamieson's commentary on 1 Chronicles 15: David Brings the Ark from Obededom. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 15
+---
+
 # First Chronicles — Chapter 15
 
 [1Ch 15:1-24](/bible/kjv/1-chronicles/chapter-15). David Brings the Ark from Obededom.

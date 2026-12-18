@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 26"
+linkTitle: "26"
+description: "Robert Jamieson's commentary on 1 Chronicles 26: Divisions of the Porters. The Gates Assigned by Lot. Levites That Had Charge of the Treasures."
+author: "Robert Jamieson"
+weight: 26
+---
+
 # First Chronicles — Chapter 26
 
 [1Ch 26:1-12](/bible/kjv/1-chronicles/chapter-26). Divisions of the Porters.

@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 21"
+linkTitle: "21"
+description: "Robert Jamieson's commentary on 1 Chronicles 21: David Sins in Numbering the People. He Builds an Altar."
+author: "Robert Jamieson"
+weight: 21
+---
+
 # First Chronicles — Chapter 21
 
 [1Ch 21:1-13](/bible/kjv/1-chronicles/chapter-21). David Sins in Numbering the People.

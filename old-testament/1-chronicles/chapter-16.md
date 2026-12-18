@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 16"
+linkTitle: "16"
+description: "Robert Jamieson's commentary on 1 Chronicles 16: David's Festival Sacrifice and Liberality to the People. His Psalm of Thanksgiving."
+author: "Robert Jamieson"
+weight: 16
+---
+
 # First Chronicles — Chapter 16
 
 [1Ch 16:1-6](/bible/kjv/1-chronicles/chapter-16). David's Festival Sacrifice and Liberality to the People.

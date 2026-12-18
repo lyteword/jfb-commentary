@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 12"
+linkTitle: "12"
+description: "Robert Jamieson's commentary on 1 Chronicles 12: The Companies That Came to David at Ziklag. The Armies That Came to Him at Hebron."
+author: "Robert Jamieson"
+weight: 12
+---
+
 # First Chronicles — Chapter 12
 
 [1Ch 12:1-22](/bible/kjv/1-chronicles/chapter-12). The Companies That Came to David at Ziklag.

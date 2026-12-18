@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 24"
+linkTitle: "24"
+description: "Robert Jamieson's commentary on 1 Chronicles 24: Division of the Sons of Aaron into Four and Twenty Orders."
+author: "Robert Jamieson"
+weight: 24
+---
+
 # First Chronicles — Chapter 24
 
 [1Ch 24:1-19](/bible/kjv/1-chronicles/chapter-24). Division of the Sons of Aaron into Four and Twenty Orders.

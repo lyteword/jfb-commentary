@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 1"
+linkTitle: "1"
+description: "Robert Jamieson's commentary on 1 Chronicles 1: Adam's Line to Noah. Shem's Line to Abraham. Sons of Ishmael."
+author: "Robert Jamieson"
+weight: 1
+---
+
 # First Chronicles — Chapter 1
 
 [1Ch 1:1-23](/bible/kjv/1-chronicles/chapter-1). Adam's Line to Noah.

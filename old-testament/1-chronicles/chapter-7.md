@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 7"
+linkTitle: "7"
+description: "Robert Jamieson's commentary on 1 Chronicles 7: Sons of Issachar. Of Benjamin. Of Naphtali."
+author: "Robert Jamieson"
+weight: 7
+---
+
 # First Chronicles — Chapter 7
 
 [1Ch 7:1-5](/bible/kjv/1-chronicles/chapter-7). Sons of Issachar.

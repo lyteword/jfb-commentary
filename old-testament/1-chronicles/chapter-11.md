@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 11"
+linkTitle: "11"
+description: "Robert Jamieson's commentary on 1 Chronicles 11: David Made King. He Wins the Castle of Zion from the Jebusites by Joab's Valor."
+author: "Robert Jamieson"
+weight: 11
+---
+
 # First Chronicles — Chapter 11
 
 [1Ch 11:1-3](/bible/kjv/1-chronicles/chapter-11). David Made King.

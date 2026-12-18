@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 4"
+linkTitle: "4"
+description: "Robert Jamieson's commentary on 1 Chronicles 4: Posterity of Judah by Caleb the Son of Hur. Of Jabez, and His Prayer. Posterity of Shelah."
+author: "Robert Jamieson"
+weight: 4
+---
+
 # First Chronicles — Chapter 4
 
 [1Ch 4:1-8](/bible/kjv/1-chronicles/chapter-4). Posterity of Judah by Caleb the Son of Hur.
