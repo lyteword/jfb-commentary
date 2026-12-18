@@ -1,3 +1,11 @@
+---
+title: "Joel 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Joel 2: The Coming Judgment a Motive to Repentance. Promise of Blessings in the Last Days."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Joel — Chapter 2
 
 [Joe 2:1-32](/bible/kjv/joel/chapter-2). The Coming Judgment a Motive to Repentance. Promise of Blessings in the Last Days.

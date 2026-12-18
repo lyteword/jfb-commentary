@@ -1,3 +1,11 @@
+---
+title: "Joel 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Joel 3: God's Vengeance on Israel's Foes in the Valley of Jehoshaphat. His Blessing on the Church."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Joel — Chapter 3
 
 [Joe 3:1-21](/bible/kjv/joel/chapter-3). God's Vengeance on Israel's Foes in the Valley of Jehoshaphat. His Blessing on the Church.
