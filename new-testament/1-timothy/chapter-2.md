@@ -1,3 +1,11 @@
+---
+title: "1 Timothy 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on 1 Timothy 2: Public Worship. Direction as to Intercessions for All Men, since Christ Is a Ransom for All."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # First Timothy — Chapter 2
 
 [1Ti 2:1-15](/bible/kjv/1-timothy/chapter-2). Public Worship. Direction as to Intercessions for All Men, since Christ Is a Ransom for All. The Duties of Men and Women Respectively in Respect to Public Prayer. Woman's Subjection; Her Sphere of Duty.
