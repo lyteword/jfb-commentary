@@ -1,3 +1,11 @@
+---
+title: "Song of Solomon 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Song of Solomon 1: Canticle 1.—(So 1:2-2:7)—The Bride Searching for and Finding the King."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Song of Solomon — Chapter 1
 
 [So 1:1-17](/bible/kjv/song-of-solomon/chapter-1). Canticle 1.—(So 1:2-2:7)—The Bride Searching for and Finding the King.

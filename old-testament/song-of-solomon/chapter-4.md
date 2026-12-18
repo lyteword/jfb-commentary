@@ -1,3 +1,11 @@
+---
+title: "Song of Solomon 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on Song of Solomon 4: Contrast with the bride's state by nature (Isa 1:6) her state by grace (So 4:1-7), \"perfect through."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Song of Solomon — Chapter 4
 
 [So 4:1-16](/bible/kjv/song-of-solomon/chapter-4).

@@ -1,3 +1,11 @@
+---
+title: "Song of Solomon 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Song of Solomon 3: By night—literally, \"By nights.\" Continuation of the longing for the dawn of the Messiah (So 2:17; Ps 130:6."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Song of Solomon — Chapter 3
 
 [So 3:1-11](/bible/kjv/song-of-solomon/chapter-3).

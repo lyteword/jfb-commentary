@@ -1,3 +1,11 @@
+---
+title: "Song of Solomon 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Song of Solomon 2: rose—if applied to Jesus Christ, it, with the white lily (lowly, 2Co 8:9), answers to \"white and ruddy\" (So."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Song of Solomon — Chapter 2
 
 [So 2:1-17](/bible/kjv/song-of-solomon/chapter-2).

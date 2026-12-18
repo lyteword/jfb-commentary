@@ -1,3 +1,11 @@
+---
+title: "Song of Solomon 6"
+linkTitle: "6"
+description: "A. R. Fausset's commentary on Song of Solomon 6: Historically, at Jesus Christ's crucifixion and burial, Joseph of Arimathea, and Nicodemus, and others."
+author: "A. R. Fausset"
+weight: 7
+---
+
 # Song of Solomon — Chapter 6
 
 [So 6:1-13](/bible/kjv/song-of-solomon/chapter-6).

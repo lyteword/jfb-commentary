@@ -1,3 +1,11 @@
+---
+title: "Song of Solomon 7"
+linkTitle: "7"
+description: "A. R. Fausset's commentary on Song of Solomon 7: thy feet—rather, \"thy goings\" (Ps 17:5). Evident allusion to Isa 52:7: \"How beautiful … are the feet of him …."
+author: "A. R. Fausset"
+weight: 8
+---
+
 # Song of Solomon — Chapter 7
 
 [So 7:1-13](/bible/kjv/song-of-solomon/chapter-7).
