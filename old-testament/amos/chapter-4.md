@@ -1,3 +1,11 @@
+---
+title: "Amos 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on Amos 4: Denunciation of Israel's Nobles for Oppression; and of the Whole Nation for Idolatry."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Amos — Chapter 4
 
 [Am 4:1-13](/bible/kjv/amos/chapter-4). Denunciation of Israel's Nobles for Oppression; and of the Whole Nation for Idolatry; and for Their Being Unreformed Even by God's Judgments: Therefore They Must Prepare for the Last and Worst Judgment of All.

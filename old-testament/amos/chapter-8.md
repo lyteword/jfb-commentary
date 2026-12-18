@@ -1,3 +1,11 @@
+---
+title: "Amos 8"
+linkTitle: "8"
+description: "A. R. Fausset's commentary on Amos 8: Vision of a Basket of Summer Fruit Symbolical, of Israel's End. Resuming the Series of Symbols Interrupted by Amaziah."
+author: "A. R. Fausset"
+weight: 9
+---
+
 # Amos — Chapter 8
 
 [Am 8:1-14](/bible/kjv/amos/chapter-8). Vision of a Basket of Summer Fruit Symbolical, of Israel's End. Resuming the Series of Symbols Interrupted by Amaziah, Amos Adds a Fourth. The Avarice of the Oppressors of the Poor: The Overthrow of the Nation: The Wish for the Means of Religious Counsel, when There Shall Be a Famine of the Word.

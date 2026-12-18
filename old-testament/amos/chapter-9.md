@@ -1,3 +1,11 @@
+---
+title: "Amos 9"
+linkTitle: "9"
+description: "A. R. Fausset's commentary on Amos 9: Fifth and Last Vision. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 10
+---
+
 # Amos — Chapter 9
 
 [Am 9:1-15](/bible/kjv/amos/chapter-9). Fifth and Last Vision.

@@ -1,7 +1,13 @@
-# Amos — Introduction
+---
+title: "Amos — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Amos introduces the shepherd-prophet of Tekoa, his commission to Israel, historical date, and vivid pastoral imagery."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Book of Amos**  
-> *Commentary by A. R. Faussett*
+# Amos — Introduction
 
 Amos (meaning in *Hebrew* "a burden") was ([Am 1:1](/bible/kjv/amos/chapter-1)) a shepherd of Tekoa, a small town of Judah, six miles southeast from Beth-lehem, and twelve from Jerusalem, on the borders of the great desert ([2Ch 20:20](/bible/kjv/2-chronicles/chapter-20); compare [2Ch 11:6](/bible/kjv/2-chronicles/chapter-11)). The region being sandy was more fit for pastoral than for agricultural purposes. Amos therefore owned and tended flocks, and collected sycamore figs; not that the former was a menial office, kings themselves, as Mesha of Moab ([2Ki 3:4](/bible/kjv/2-kings/chapter-3)), exercising it. Amos, however (from [Am 7:14](/bible/kjv/amos/chapter-7), [15](/bible/kjv/amos/chapter-7)), seems to have been of humble rank.
 

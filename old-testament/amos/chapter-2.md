@@ -1,3 +1,11 @@
+---
+title: "Amos 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Amos 2: Charges against Moab, Judah, and Lastly Israel, the Chief Subject of Amos' Prophecies."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Amos — Chapter 2
 
 [Am 2:1-16](/bible/kjv/amos/chapter-2). Charges against Moab, Judah, and Lastly Israel, the Chief Subject of Amos' Prophecies.
