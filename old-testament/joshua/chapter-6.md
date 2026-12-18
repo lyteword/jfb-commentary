@@ -1,3 +1,11 @@
+---
+title: "Joshua 6"
+linkTitle: "6"
+description: "Robert Jamieson's commentary on Joshua 6: Jericho Shut Up. The City Compassed Six Days. The Walls Fall Down."
+author: "Robert Jamieson"
+weight: 6
+---
+
 # Joshua — Chapter 6
 
 [Jos 6:1-7](/bible/kjv/joshua/chapter-6). Jericho Shut Up.

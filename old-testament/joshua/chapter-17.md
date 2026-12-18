@@ -1,3 +1,11 @@
+---
+title: "Joshua 17"
+linkTitle: "17"
+description: "Robert Jamieson's commentary on Joshua 17: Lot of Manasseh. This Coast. Canaanites Not Driven Out."
+author: "Robert Jamieson"
+weight: 17
+---
+
 # Joshua — Chapter 17
 
 [Jos 17:1-6](/bible/kjv/joshua/chapter-17). Lot of Manasseh.

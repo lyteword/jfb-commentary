@@ -1,3 +1,11 @@
+---
+title: "Joshua 4"
+linkTitle: "4"
+description: "Robert Jamieson's commentary on Joshua 4: Twelve Stones Taken for a Memorial Out of Jordan. Twelve Stones Set Up in the Midst of Jordan."
+author: "Robert Jamieson"
+weight: 4
+---
+
 # Joshua — Chapter 4
 
 [Jos 4:1-8](/bible/kjv/joshua/chapter-4). Twelve Stones Taken for a Memorial Out of Jordan.

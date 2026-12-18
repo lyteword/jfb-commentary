@@ -1,3 +1,11 @@
+---
+title: "Joshua 3"
+linkTitle: "3"
+description: "Robert Jamieson's commentary on Joshua 3: Joshua Comes to Jordan. The Lord Encourages Joshua. Joshua Encourages the People."
+author: "Robert Jamieson"
+weight: 3
+---
+
 # Joshua — Chapter 3
 
 [Jos 3:1-6](/bible/kjv/joshua/chapter-3). Joshua Comes to Jordan.

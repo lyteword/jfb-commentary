@@ -1,3 +1,11 @@
+---
+title: "Joshua 11"
+linkTitle: "11"
+description: "Robert Jamieson's commentary on Joshua 11: Divers Kings Overcome at the Waters of Merom. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 11
+---
+
 # Joshua — Chapter 11
 
 [Jos 11:1-9](/bible/kjv/joshua/chapter-11). Divers Kings Overcome at the Waters of Merom.

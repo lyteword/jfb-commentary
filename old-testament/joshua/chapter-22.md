@@ -1,3 +1,11 @@
+---
+title: "Joshua 22"
+linkTitle: "22"
+description: "Robert Jamieson's commentary on Joshua 22: Joshua Dismisses the Two Tribes and a Half, with a Blessing. They Build the Altar of Testimony on Their Journey."
+author: "Robert Jamieson"
+weight: 22
+---
+
 # Joshua — Chapter 22
 
 [Jos 22:1-9](/bible/kjv/joshua/chapter-22). Joshua Dismisses the Two Tribes and a Half, with a Blessing.

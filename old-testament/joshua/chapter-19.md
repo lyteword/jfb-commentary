@@ -1,3 +1,11 @@
+---
+title: "Joshua 19"
+linkTitle: "19"
+description: "Robert Jamieson's commentary on Joshua 19: The Lot of Simeon. Of Zebulun. Of Issachar. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 19
+---
+
 # Joshua — Chapter 19
 
 [Jos 19:1-9](/bible/kjv/joshua/chapter-19). The Lot of Simeon.

@@ -1,3 +1,11 @@
+---
+title: "Joshua 8"
+linkTitle: "8"
+description: "Robert Jamieson's commentary on Joshua 8: God Encourages Joshua. The King Hanged. Joshua Builds an Altar."
+author: "Robert Jamieson"
+weight: 8
+---
+
 # Joshua — Chapter 8
 
 [Jos 8:1-28](/bible/kjv/joshua/chapter-8). God Encourages Joshua.

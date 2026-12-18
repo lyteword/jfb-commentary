@@ -1,3 +1,11 @@
+---
+title: "Joshua 20"
+linkTitle: "20"
+description: "Robert Jamieson's commentary on Joshua 20: The Lord Commands the Cities of Refuge. The Israelites Appoint by Name the Cities of Refuge."
+author: "Robert Jamieson"
+weight: 20
+---
+
 # Joshua — Chapter 20
 
 [Jos 20:1-6](/bible/kjv/joshua/chapter-20). The Lord Commands the Cities of Refuge.

@@ -1,3 +1,11 @@
+---
+title: "Joshua 2"
+linkTitle: "2"
+description: "Robert Jamieson's commentary on Joshua 2: Rahab Receives and Conceals the Two Spies. The Covenant between Her and Them."
+author: "Robert Jamieson"
+weight: 2
+---
+
 # Joshua — Chapter 2
 
 [Jos 2:1-7](/bible/kjv/joshua/chapter-2). Rahab Receives and Conceals the Two Spies.

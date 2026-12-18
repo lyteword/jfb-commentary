@@ -1,3 +1,11 @@
+---
+title: "Joshua 16"
+linkTitle: "16"
+description: "Robert Jamieson's commentary on Joshua 16: The General Borders of the Sons of Joseph. The Borders of the Inheritance of Ephraim."
+author: "Robert Jamieson"
+weight: 16
+---
+
 # Joshua — Chapter 16
 
 [Jos 16:1-4](/bible/kjv/joshua/chapter-16). The General Borders of the Sons of Joseph.

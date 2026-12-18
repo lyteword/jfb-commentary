@@ -1,3 +1,11 @@
+---
+title: "Joshua 7"
+linkTitle: "7"
+description: "Robert Jamieson's commentary on Joshua 7: Achan's Trespass. The Israelites Smitten at Ai. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 7
+---
+
 # Joshua — Chapter 7
 
 [Jos 7:1](/bible/kjv/joshua/chapter-7). Achan's Trespass.

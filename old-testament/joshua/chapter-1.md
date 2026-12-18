@@ -1,3 +1,11 @@
+---
+title: "Joshua 1"
+linkTitle: "1"
+description: "Robert Jamieson's commentary on Joshua 1: The Lord Appoints Joshua to Succeed Moses. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 1
+---
+
 # Joshua — Chapter 1
 
 [Jos 1:1-18](/bible/kjv/joshua/chapter-1). The Lord Appoints Joshua to Succeed Moses.
