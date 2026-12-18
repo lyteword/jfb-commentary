@@ -1,3 +1,11 @@
+---
+title: "Jude 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Jude 1: Address: Greeting: His Object in Writing: Warning against Seducers in Doctrine and Practice from God's Vengenance."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Jude — Chapter 1
 
 [Jude 1-25](/bible/kjv/jude/chapter-1). Address: Greeting: His Object in Writing: Warning against Seducers in Doctrine and Practice from God's Vengenance on Apostates, Israel, the Fallen Angels, Sodom and Gomorrah. Description of These Bad Men, in Contrast to Michael: Like Cain, Balaam, and Core: Enoch's Prophecy as to Them: The Apostles' Forewarning: Concluding Exhortation as to Preserving Their Own Faith, and Trying to Save Others: Doxology.
