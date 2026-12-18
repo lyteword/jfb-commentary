@@ -1,7 +1,13 @@
-# Haggai — Introduction
+---
+title: "Haggai — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Haggai examines the post-exilic prophet's dated messages encouraging the rebuilding of the second temple in Jerusalem."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Book of Haggai**  
-> *Commentary by A. R. Faussett*
+# Haggai — Introduction
 
 The name *Haggai* means "my feast"; given, according to Cocceius, in anticipation of the joyous return from exile. He probably was one of the Jewish exiles (of the tribes Judah, Benjamin, and Levi) who returned under Zerubbabel, the civil head of the people, and Joshua, the high priest, 536 B.C., when Cyrus (actuated by the striking prophecies as to himself, [Isa 44:28](/bible/kjv/isaiah/chapter-44); [45:1](/bible/kjv/isaiah/chapter-45)) granted them their liberty, and furnished them with the necessaries for restoring the temple ([2Ch 36:23](/bible/kjv/2-chronicles/chapter-36); [Ezr 1:1](/bible/kjv/ezra/chapter-1); [2:2](/bible/kjv/ezra/chapter-2)). The work of rebuilding went on under Cyrus and his successor Cambyses (called Ahasuerus in [Ezr 4:6](/bible/kjv/ezra/chapter-4)) in spite of opposition from the Samaritans, who, when their offers of help were declined, began to try to hinder it. These at last obtained an interdict from the usurper Smerdis the Magian (called Artaxerxes in [Ezr 4:7-23](/bible/kjv/ezra/chapter-4)), whose suspicions were easy to rouse. The Jews thereupon became so indifferent to the work that when Darius came to the throne (521 B.C.), virtually setting aside the prohibitions of the usurper, instead of recommencing their labors, they pretended that as the prophecy of *the seventy years* applied to the temple as well as to the captivity in Babylon ([Hag 1:2](/bible/kjv/haggai/chapter-1)), they were only in the sixty-eighth year of it [Henderson]; so that, the proper time not having yet arrived, they might devote themselves to building splendid mansions for themselves. Haggai and Zechariah were commissioned by Jehovah ([Hag 1:1](/bible/kjv/haggai/chapter-1)) in the second year of Darius (Hystaspes), 520 B.C., sixteen years after the return under Zerubbabel, to rouse them from their selfishness to resume the work which for fourteen years had been suspended. Haggai preceded Zechariah in the work by two months.
 

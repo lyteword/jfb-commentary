@@ -1,3 +1,11 @@
+---
+title: "Haggai 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Haggai 2: Second Prophecy. The people, discouraged at the inferiority of this temple to Solomon's, are encouraged nevertheless."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Haggai — Chapter 2
 
 [Hag 2:1-9](/bible/kjv/haggai/chapter-2). Second Prophecy. *The people, discouraged at the inferiority of this temple to Solomon's, are encouraged nevertheless to persevere, because God is with them, and this house by its connection with Messiah's kingdom shall have a glory far above that of gold and silver.*

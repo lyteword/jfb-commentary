@@ -1,3 +1,11 @@
+---
+title: "Haggai 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Haggai 1: Haggai Calls the People to Consider Their Ways in Neglecting to Build God's House: The Evil of This Neglect."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Haggai — Chapter 1
 
 [Hag 1:1-15](/bible/kjv/haggai/chapter-1). Haggai Calls the People to Consider Their Ways in Neglecting to Build God's House: The Evil of This Neglect to Themselves: The Honor to God of Attending to It: The People's Penitent Obedience under Zerubbabel Followed by God's Gracious Assurance.
