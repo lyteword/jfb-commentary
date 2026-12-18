@@ -1,3 +1,11 @@
+---
+title: "Lamentations 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Lamentations 1: Aleph. how is she … widow! she that was great, etc.—English Version is according to the accents."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Lamentations — Chapter (Elegy) 1
 
 [La 1:1-22](/bible/kjv/lamentations/chapter-1).

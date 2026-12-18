@@ -1,7 +1,13 @@
-# Lamentations — Introduction
+---
+title: "Lamentations — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Lamentations examines Jeremiah's five acrostic elegies over Jerusalem, their Hebrew poetic form, and canonical placement."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Lamentations of Jeremiah**  
-> *Commentary by A. R. Faussett*
+# Lamentations — Introduction
 
 In the Hebrew Bible these Elegies of Jeremiah, five in number, are placed among the *Chetuvim,* or "Holy Writings" ("the Psalms," &c., [Lu 24:44](/bible/kjv/luke/chapter-24)), between Ruth and Ecclesiastes. But though in classification of compositions it belongs to the *Chetuvim,* it probably followed the prophecies of Jeremiah originally. For thus alone can we account for the prophetical books being enumerated by Josephus [*Against Apion,* 1.1.8] as *thirteen:* he must have reckoned Jeremiah and Lamentations as one book, as also Judges and Ruth, the two books of Samuel, &c., Ezra and Nehemiah. The Lamentations naturally follow the book which sets forth the circumstances forming the subject of the Elegies. Similar lamentations occur in [2Sa 1:19](/bible/kjv/2-samuel/chapter-1), &c.; 3:33. The Jews read it in their synagogues on the ninth of the month Ab, which is a fast for the destruction of their holy city. As in [2Ch 35:25](/bible/kjv/2-chronicles/chapter-35), "lamentations" are said to have been "*written*" by Jeremiah on the death of Josiah, besides it having been made "an ordinance in Israel" that "singing women" should "*speak*" of that king in lamentations; Josephus [*Antiquities,* 10.5.1], Jerome, &c., thought that they are contained in the present collection. But plainly the subject here is the overthrow of the Jewish city and people, as the *Septuagint* expressly states in an introductory verse to their version. The probability is that there is embodied in these Lamentations much of the *language* of Jeremiah's original Elegy on Josiah, as [2Ch 35:25](/bible/kjv/2-chronicles/chapter-35) states; but it is now applied to the more universal calamity of the whole state, of which Josiah's sad death was the forerunner. Thus [La 4:20](/bible/kjv/lamentations/chapter-4), originally applied to Josiah, was "written," in its subsequent reference, not so much of him, as of the *throne of Judah in general,* the last representative of which, Zedekiah, had just been carried away. The language, which is true of good Josiah, is too strong in favor of Zedekiah, except when viewed as representative of the crown in general. It was natural to embody the language of the Elegy on Josiah in the more general lamentations, as his death was the presage of the last disaster that overthrew the throne and state.
 

@@ -1,3 +1,11 @@
+---
+title: "Lamentations 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Lamentations 3: Jeremiah proposes his own experience under afflictions, as an example as to how the Jews should behave under."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Lamentations — Chapter (Elegy) 3
 
 [La 3:1-66](/bible/kjv/lamentations/chapter-3).

@@ -1,3 +1,11 @@
+---
+title: "Lamentations 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on Lamentations 5: Epiphonema, or a Closing Recapitulation of the Calamities Treated in the Previous Elegies."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # Lamentations — Chapter (Elegy) 5
 
 [La 5:1-22](/bible/kjv/lamentations/chapter-5). Epiphonema, or a Closing Recapitulation of the Calamities Treated in the Previous Elegies.
