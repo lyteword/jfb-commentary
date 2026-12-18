@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 11"
+linkTitle: "11"
+description: "A. R. Fausset's commentary on Jeremiah 11: Epitome of the Covenant Found in the Temple in Josiah's Reign. Judah's Revolt from It, and God's Consequent Wrath."
+author: "A. R. Fausset"
+weight: 12
+---
+
 # Jeremiah — Chapter 11
 
 [Jer 11:1-23](/bible/kjv/jeremiah/chapter-11). Epitome of the Covenant Found in the Temple in Josiah's Reign. Judah's Revolt from It, and God's Consequent Wrath.

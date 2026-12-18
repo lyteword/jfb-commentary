@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 27"
+linkTitle: "27"
+description: "A. R. Fausset's commentary on Jeremiah 27: The Futility of Resisting Nebuchadnezzar Illustrated to the Ambassadors of the Kings, Desiring to Have the King."
+author: "A. R. Fausset"
+weight: 28
+---
+
 # Jeremiah — Chapter 27
 
 [Jer 27:1-22](/bible/kjv/jeremiah/chapter-27). The Futility of Resisting Nebuchadnezzar Illustrated to the Ambassadors of the Kings, Desiring to Have the King of Judah Confederate with Them, under the Type of Yokes. Jeremiah Exhorts Them and Zedekiah to Yield.

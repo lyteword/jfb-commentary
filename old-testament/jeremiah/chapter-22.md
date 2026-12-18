@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 22"
+linkTitle: "22"
+description: "A. R. Fausset's commentary on Jeremiah 22: Exhortation to Repentance; Judgment on Shallum, Jehoiakim, and Coniah."
+author: "A. R. Fausset"
+weight: 23
+---
+
 # Jeremiah — Chapter 22
 
 [Jer 22:1-30](/bible/kjv/jeremiah/chapter-22). Exhortation to Repentance; Judgment on Shallum, Jehoiakim, and Coniah.

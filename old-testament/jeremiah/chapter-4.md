@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on Jeremiah 4: Continuation of Address to the Ten Tribes of Israel. (Jer 4:1, 2)."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Jeremiah — Chapter 4
 
 [Jer 4:1-31](/bible/kjv/jeremiah/chapter-4). Continuation of Address to the Ten Tribes of Israel. ([Jer 4:1](/bible/kjv/jeremiah/chapter-4), [2](/bible/kjv/jeremiah/chapter-4)). The Prophet Turns Again to Judah, to Whom He Had Originally Been Sent ([Jer 4:3-31](/bible/kjv/jeremiah/chapter-4)).

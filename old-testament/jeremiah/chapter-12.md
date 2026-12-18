@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 12"
+linkTitle: "12"
+description: "A. R. Fausset's commentary on Jeremiah 12: Continuation of the Subject at the Close of the Eleventh Chapter."
+author: "A. R. Fausset"
+weight: 13
+---
+
 # Jeremiah — Chapter 12
 
 [Jer 12:1-17](/bible/kjv/jeremiah/chapter-12). Continuation of the Subject at the Close of the Eleventh Chapter.

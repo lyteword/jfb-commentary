@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 26"
+linkTitle: "26"
+description: "A. R. Fausset's commentary on Jeremiah 26: Jeremiah Declared Worthy of Death, but by the Interposition of Ahikam Saved."
+author: "A. R. Fausset"
+weight: 27
+---
+
 # Jeremiah — Chapter 26
 
 [Jer 26:1-24](/bible/kjv/jeremiah/chapter-26). Jeremiah Declared Worthy of Death, but by the Interposition of Ahikam Saved; the Similar Cases of Micah and Urijah Being Adduced in the Prophet's Favor.

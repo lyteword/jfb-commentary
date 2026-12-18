@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 7"
+linkTitle: "7"
+description: "A. R. Fausset's commentary on Jeremiah 7: The Seventh through Ninth Chapters. Delivered in the Beginning of Jehoiakim's Reign, on the Occasion of Some Public."
+author: "A. R. Fausset"
+weight: 8
+---
+
 # Jeremiah — Chapter 7
 
 [Jer 7:1-34](/bible/kjv/jeremiah/chapter-7). The Seventh through Ninth Chapters. Delivered in the Beginning of Jehoiakim's Reign, on the Occasion of Some Public Festival.

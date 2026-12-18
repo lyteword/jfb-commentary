@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Jeremiah 2: Expostulation with the Jews, Reminding Them of Their Former Devotedness, and God's Consequent Favor."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Jeremiah — Chapter 2
 
 [Jer 2:1-37](/bible/kjv/jeremiah/chapter-2). Expostulation with the Jews, Reminding Them of Their Former Devotedness, and God's Consequent Favor, and a Denunciation of God's Coming Judgments for Their Idolatry.

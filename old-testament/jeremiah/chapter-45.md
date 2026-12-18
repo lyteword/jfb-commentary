@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 45"
+linkTitle: "45"
+description: "A. R. Fausset's commentary on Jeremiah 45: Jeremiah Comforts Baruch. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 46
+---
+
 # Jeremiah — Chapter 45
 
 [Jer 45:1-5](/bible/kjv/jeremiah/chapter-45). Jeremiah Comforts Baruch.

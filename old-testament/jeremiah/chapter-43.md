@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 43"
+linkTitle: "43"
+description: "A. R. Fausset's commentary on Jeremiah 43: The Jews Carry Jeremiah and Baruch into Egypt. Jeremiah Foretells by a Type the Conquest of Egypt."
+author: "A. R. Fausset"
+weight: 44
+---
+
 # Jeremiah — Chapter 43
 
 [Jer 43:1-13](/bible/kjv/jeremiah/chapter-43). The Jews Carry Jeremiah and Baruch into Egypt. Jeremiah Foretells by a Type the Conquest of Egypt by Nebuchadnezzar, and the Fate of the Fugitives.

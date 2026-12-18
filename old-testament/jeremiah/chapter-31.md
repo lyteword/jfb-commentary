@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 31"
+linkTitle: "31"
+description: "A. R. Fausset's commentary on Jeremiah 31: Continuation of the Prophecy in the Thirtieth Chapter."
+author: "A. R. Fausset"
+weight: 32
+---
+
 # Jeremiah — Chapter 31
 
 [Jer 31:1-40](/bible/kjv/jeremiah/chapter-31). Continuation of the Prophecy in the Thirtieth Chapter.

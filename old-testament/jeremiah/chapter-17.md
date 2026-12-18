@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 17"
+linkTitle: "17"
+description: "A. R. Fausset's commentary on Jeremiah 17: The Jews' Inveterate Love of Idolatry. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 18
+---
+
 # Jeremiah — Chapter 17
 
 [Jer 17:1-27](/bible/kjv/jeremiah/chapter-17). The Jews' Inveterate Love of Idolatry.

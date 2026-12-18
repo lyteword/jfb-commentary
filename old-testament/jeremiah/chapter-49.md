@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 49"
+linkTitle: "49"
+description: "A. R. Fausset's commentary on Jeremiah 49: Predictions as to Ammon, Idumea, Damascus, Kedar, Hazor, and Elam."
+author: "A. R. Fausset"
+weight: 50
+---
+
 # Jeremiah — Chapter 49
 
 [Jer 49:1-39](/bible/kjv/jeremiah/chapter-49). Predictions as to Ammon, Idumea, Damascus, Kedar, Hazor, and Elam.

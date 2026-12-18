@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 44"
+linkTitle: "44"
+description: "A. R. Fausset's commentary on Jeremiah 44: Jeremiah Reproves the Jews for Their Idolatry in Egypt, and Denounces God's Judgments on Them and Egypt Alike."
+author: "A. R. Fausset"
+weight: 45
+---
+
 # Jeremiah — Chapter 44
 
 [Jer 44:1-30](/bible/kjv/jeremiah/chapter-44). Jeremiah Reproves the Jews for Their Idolatry in Egypt, and Denounces God's Judgments on Them and Egypt Alike.

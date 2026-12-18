@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 41"
+linkTitle: "41"
+description: "A. R. Fausset's commentary on Jeremiah 41: Ishmael Murders Gedaliah and Others, Then Flees to the Ammonites."
+author: "A. R. Fausset"
+weight: 42
+---
+
 # Jeremiah — Chapter 41
 
 [Jer 41:1-18](/bible/kjv/jeremiah/chapter-41). Ishmael Murders Gedaliah and Others, Then Flees to the Ammonites. Johanan Pursues Him, Recovers the Captives, and Purposes to Flee to Egypt for Fear of the Chaldeans.

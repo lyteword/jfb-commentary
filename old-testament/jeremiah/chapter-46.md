@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 46"
+linkTitle: "46"
+description: "A. R. Fausset's commentary on Jeremiah 46: The Prophecies, Forty-sixth through Fifty-second Chapters, Refer to Foreign Peoples."
+author: "A. R. Fausset"
+weight: 47
+---
+
 # Jeremiah — Chapter 46
 
 [Jer 46:1-28](/bible/kjv/jeremiah/chapter-46). The Prophecies, Forty-sixth through Fifty-second Chapters, Refer to Foreign Peoples.

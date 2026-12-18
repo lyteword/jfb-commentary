@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 13"
+linkTitle: "13"
+description: "A. R. Fausset's commentary on Jeremiah 13: Symbolical Prophecy (Jer 13:1-7). Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 14
+---
+
 # Jeremiah — Chapter 13
 
 [Jer 13:1-27](/bible/kjv/jeremiah/chapter-13). Symbolical Prophecy ([Jer 13:1-7](/bible/kjv/jeremiah/chapter-13)).

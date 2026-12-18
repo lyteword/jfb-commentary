@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Jeremiah 3: God's Mercy notwithstanding Judah's Vileness. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Jeremiah — Chapter 3
 
 [Jer 3:1-25](/bible/kjv/jeremiah/chapter-3). God's Mercy notwithstanding Judah's Vileness.

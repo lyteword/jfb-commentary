@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 6"
+linkTitle: "6"
+description: "A. R. Fausset's commentary on Jeremiah 6: Zion's Foes Prepare War against Her: Her Sins Are the Cause."
+author: "A. R. Fausset"
+weight: 7
+---
+
 # Jeremiah — Chapter 6
 
 [Jer 6:1-30](/bible/kjv/jeremiah/chapter-6). Zion's Foes Prepare War against Her: Her Sins Are the Cause.

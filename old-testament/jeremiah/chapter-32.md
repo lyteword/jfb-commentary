@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 32"
+linkTitle: "32"
+description: "A. R. Fausset's commentary on Jeremiah 32: Jeremiah, Imprisoned for His Prophecy against Jerusalem, Buys a Patrimonial Property (His Relative Hanameel's)."
+author: "A. R. Fausset"
+weight: 33
+---
+
 # Jeremiah — Chapter 32
 
 [Jer 32:1-14](/bible/kjv/jeremiah/chapter-32). Jeremiah, Imprisoned for His Prophecy against Jerusalem, Buys a Patrimonial Property (His Relative Hanameel's), in Order to Certify to the Jews Their Future Return from Babylon.

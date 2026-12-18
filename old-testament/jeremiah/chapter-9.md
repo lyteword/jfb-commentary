@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 9"
+linkTitle: "9"
+description: "A. R. Fausset's commentary on Jeremiah 9: Jeremiah's Lamentation for the Jews' Sins and Consequent Punishment."
+author: "A. R. Fausset"
+weight: 10
+---
+
 # Jeremiah — Chapter 9
 
 [Jer 9:1-26](/bible/kjv/jeremiah/chapter-9). Jeremiah's Lamentation for the Jews' Sins and Consequent Punishment.

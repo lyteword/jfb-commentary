@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 21"
+linkTitle: "21"
+description: "A. R. Fausset's commentary on Jeremiah 21: Zedekiah Consults Jeremiah What Is to Be the Event of the War: God's Answer."
+author: "A. R. Fausset"
+weight: 22
+---
+
 # Jeremiah — Chapter 21
 
 [Jer 21:1-44](/bible/kjv/jeremiah/chapter-21). Zedekiah Consults Jeremiah What Is to Be the Event of the War: God's Answer.
