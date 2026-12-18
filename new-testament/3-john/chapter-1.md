@@ -1,3 +1,11 @@
+---
+title: "3 John 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on 3 John 1: Address: Wish for Gaius' Prosperity: Joy at His Walking in the Truth."
+author: "A. R. Fausset"
+weight: 1
+---
+
 # Third John — Chapter 1
 
 [3Jo 1-14](/bible/kjv/3-john/chapter-1). Address: Wish for Gaius' Prosperity: Joy at His Walking in the Truth. Hospitality to the Brethren and Strangers the Fruit of Love. Diotrephes' Opposition and Ambition. Praise of Demetrius. Conclusion.
