@@ -1,3 +1,11 @@
+---
+title: "Proverbs 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Proverbs 3: The study of truth commended. God must be feared, honored, and trusted, and filial submission, under chastisement."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Proverbs — Chapter 3
 
 [Pr 3:1-35](/bible/kjv/proverbs/chapter-3). The study of truth commended. God must be feared, honored, and trusted, and filial submission, under chastisement, exhibited. The excellence of wisdom urged and illustrated by its place in the divine counsels. Piety enforced by a contrast of the destiny of the righteous and the wicked.

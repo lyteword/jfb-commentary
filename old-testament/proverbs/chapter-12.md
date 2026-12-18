@@ -1,3 +1,11 @@
+---
+title: "Proverbs 12"
+linkTitle: "12"
+description: "A. R. Fausset's commentary on Proverbs 12: loveth knowledge—as the fruit of instruction or training (Pr 1:2). hateth reproof—(Pr 10:17)."
+author: "A. R. Fausset"
+weight: 13
+---
+
 # Proverbs — Chapter 12
 
 [Pr 12:1-28](/bible/kjv/proverbs/chapter-12).

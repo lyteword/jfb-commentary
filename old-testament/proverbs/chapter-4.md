@@ -1,3 +1,11 @@
+---
+title: "Proverbs 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on Proverbs 4: To an earnest call for attention to his teachings, the writer adds a commendation of wisdom, preceded and enforced."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Proverbs — Chapter 4
 
 [Pr 4:1-27](/bible/kjv/proverbs/chapter-4). To an earnest call for attention to his teachings, the writer adds a commendation of wisdom, preceded and enforced by the counsels of his father and teacher. To this he adds a caution (against the devices of the wicked), and a series of exhortations to docility, integrity, and uprightness.

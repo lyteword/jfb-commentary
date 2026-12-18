@@ -1,3 +1,11 @@
+---
+title: "Proverbs 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Proverbs 1: After the title the writer defines the design and nature of the instructions of the book."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Proverbs — Chapter 1
 
 [Pr 1:1-33](/bible/kjv/proverbs/chapter-1). After the title the writer defines the design and nature of the instructions of the book. He paternally invites attention to those instructions and warns his readers against the enticements of the wicked. In a beautiful personification, wisdom is then introduced in a most solemn and impressive manner, publicly inviting men to receive its teachings, warning those who reject, and encouraging those who accept, the proffered instructions.

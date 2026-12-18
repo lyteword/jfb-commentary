@@ -1,7 +1,13 @@
-# Proverbs — Introduction
+---
+title: "Proverbs — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Proverbs explains the nature and use of Hebrew proverbs, Solomonic authorship, poetic parallelism, and canonical authority."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Book of Proverbs**  
-> *Commentary by A. R. Faussett*
+# Proverbs — Introduction
 
 **1.** The Nature and Use of Proverbs.—A proverb is a pithy sentence, concisely expressing some well-established truth susceptible of various illustrations and applications. The word is of Latin derivation, literally meaning *for a word, speech, or discourse;* that is, one expression for many. The *Hebrew* word for "proverb" (*mashal*) means a "comparison." Many suppose it was used, because the form or matter of the proverb, or both, involved the idea of *comparison.* Most of the proverbs are in couplets or triplets, or some modifications of them, the members of which correspond in structure and length, as if arranged to be compared one with another. They illustrate the varieties of parallelism, a distinguishing feature of *Hebrew* poetry. Compare *Introduction* to Poetical Books. Many also clearly involve the idea of comparison in the sentiments expressed (compare [Pr 12:1-10](/bible/kjv/proverbs/chapter-12); [25:10-15](/bible/kjv/proverbs/chapter-25); [26:1-9](/bible/kjv/proverbs/chapter-26)). Sometimes, however, the designed omission of one member of the comparison, exercising the reader's sagacity or study for its supply, presents the proverb as a "riddle" or "dark saying" (compare [Pr 30:15-33](/bible/kjv/proverbs/chapter-30); [1:6](/bible/kjv/proverbs/chapter-1); [Ps 49:4](/bible/kjv/psalms/psalm-49)). The sententious form of expression, which thus became a marked feature of the proverbial style, was also adopted for continuous discourse, even when not always preserving traces of comparison, either in form or matter (compare [Pr 1:1-9:18](/bible/kjv/proverbs/chapter-1)). In [Eze 17:1](/bible/kjv/ezekiel/chapter-17); [24:3](/bible/kjv/ezekiel/chapter-24), we find the same word properly translated "parable," to designate an illustrative discourse. Then the *Greek* translators have used a word, *parabola* ("parable"), which the gospel writers (except John) employ for our Lord's discourses of the same character, and which also seems to involve the idea of comparison, though that may not be its primary meaning. It might seem, therefore, that the proverbial and parabolic styles of writing were originally and essentially the same. The proverb is a "concentrated parable, and the parable an extension of the proverb by a full illustration." The proverb is thus the moral or theme of a parable, which sometimes precedes it, as in [Mt 19:30](/bible/kjv/matthew/chapter-19) (compare [Pr 20:1](/bible/kjv/proverbs/chapter-20)); or succeeds it, as in [Mt 22:1-16](/bible/kjv/matthew/chapter-22); [Lu 15:1-10](/bible/kjv/luke/chapter-15). The style being poetical, and adapted to the expression of a high order of poetical sentiment, such as prophecy, we find the same term used to designate such compositions (compare [Nu 23:7](/bible/kjv/numbers/chapter-23); [Mic 2:4](/bible/kjv/micah/chapter-2); [Hab 2:6](/bible/kjv/habakkuk/chapter-2)).
 

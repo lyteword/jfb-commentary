@@ -1,3 +1,11 @@
+---
+title: "Proverbs 18"
+linkTitle: "18"
+description: "A. R. Fausset's commentary on Proverbs 18: Through desire … seeketh—that is, seeks selfish gratification. intermeddleth … wisdom—or, \"rushes on\" (Pr 17:14)."
+author: "A. R. Fausset"
+weight: 19
+---
+
 # Proverbs — Chapter 18
 
 [Pr 18:1-24](/bible/kjv/proverbs/chapter-18).

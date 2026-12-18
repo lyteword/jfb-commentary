@@ -1,3 +1,11 @@
+---
+title: "Proverbs 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on Proverbs 5: A warning against the seductive arts of wicked women, enforced by considering the advantages of chastity."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # Proverbs — Chapter 5
 
 [Pr 5:1-23](/bible/kjv/proverbs/chapter-5). A warning against the seductive arts of wicked women, enforced by considering the advantages of chastity, and the miserable end of the wicked.

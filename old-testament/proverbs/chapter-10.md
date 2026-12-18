@@ -1,3 +1,11 @@
+---
+title: "Proverbs 10"
+linkTitle: "10"
+description: "A. R. Fausset's commentary on Proverbs 10: Here begins the second part of the book, Pr 10:1-22:16, which, with the third, Pr 22:16-25:28, contains series."
+author: "A. R. Fausset"
+weight: 11
+---
+
 # Proverbs — Chapter 10
 
 [Pr 10:1-32](/bible/kjv/proverbs/chapter-10). Here begins the second part of the book, [Pr 10:1-22:16](/bible/kjv/proverbs/chapter-10), which, with the third, [Pr 22:16-25:28](/bible/kjv/proverbs/chapter-22), contains series of proverbs whose sense is complete in one or two verses, and which, having no logical connection, admit of no analysis. The parallelisms of [Pr 10:1-15:33](/bible/kjv/proverbs/chapter-10) are mostly antithetic; and those of [Pr 16:1-22:16](/bible/kjv/proverbs/chapter-16), synthetic. The evidences of art in the structure are very clear, and indicate, probably, a purpose of facilitating the labor of memorizing.

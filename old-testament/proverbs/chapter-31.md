@@ -1,3 +1,11 @@
+---
+title: "Proverbs 31"
+linkTitle: "31"
+description: "A. R. Fausset's commentary on Proverbs 31: On the title of this, the sixth part of the book, see Introduction. prophecy—(See on Pr 30:1)."
+author: "A. R. Fausset"
+weight: 32
+---
+
 # Proverbs — Chapter 31
 
 [Pr 31:1-31](/bible/kjv/proverbs/chapter-31).

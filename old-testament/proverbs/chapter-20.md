@@ -1,3 +1,11 @@
+---
+title: "Proverbs 20"
+linkTitle: "20"
+description: "A. R. Fausset's commentary on Proverbs 20: mocker—scorner. Such men are made by wine. strong drink—made by spicing wine (compare Isa 5:11, 22)."
+author: "A. R. Fausset"
+weight: 21
+---
+
 # Proverbs — Chapter 20
 
 [Pr 20:1-30](/bible/kjv/proverbs/chapter-20).

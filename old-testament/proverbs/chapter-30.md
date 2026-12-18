@@ -1,3 +1,11 @@
+---
+title: "Proverbs 30"
+linkTitle: "30"
+description: "A. R. Fausset's commentary on Proverbs 30: This is the title of this chapter (see Introduction). the prophecy—literally, \"the burden\" (compare Isa 13:1."
+author: "A. R. Fausset"
+weight: 31
+---
+
 # Proverbs — Chapter 30
 
 [Pr 30:1-33](/bible/kjv/proverbs/chapter-30).

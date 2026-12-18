@@ -1,3 +1,11 @@
+---
+title: "Proverbs 16"
+linkTitle: "16"
+description: "A. R. Fausset's commentary on Proverbs 16: preparations—schemes. in man—or literally, \"to man,\" belonging, or pertaining to him."
+author: "A. R. Fausset"
+weight: 17
+---
+
 # Proverbs — Chapter 16
 
 [Pr 16:1-33](/bible/kjv/proverbs/chapter-16).

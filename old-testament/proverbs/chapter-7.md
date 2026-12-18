@@ -1,3 +1,11 @@
+---
+title: "Proverbs 7"
+linkTitle: "7"
+description: "A. R. Fausset's commentary on Proverbs 7: The subject continued, by a delineation of the arts of strange women, as a caution to the unwary."
+author: "A. R. Fausset"
+weight: 8
+---
+
 # Proverbs — Chapter 7
 
 [Pr 7:1-27](/bible/kjv/proverbs/chapter-7). The subject continued, by a delineation of the arts of strange women, as a caution to the unwary.

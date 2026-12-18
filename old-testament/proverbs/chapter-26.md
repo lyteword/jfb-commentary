@@ -1,3 +1,11 @@
+---
+title: "Proverbs 26"
+linkTitle: "26"
+description: "A. R. Fausset's commentary on Proverbs 26: The incongruities of nature illustrate also those of the moral world."
+author: "A. R. Fausset"
+weight: 27
+---
+
 # Proverbs — Chapter 26
 
 [Pr 26:1-28](/bible/kjv/proverbs/chapter-26).

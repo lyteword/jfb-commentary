@@ -1,3 +1,11 @@
+---
+title: "Proverbs 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Proverbs 2: Men are invited to seek wisdom because it teaches those principles by which they may obtain God's guidance and avoid."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Proverbs — Chapter 2
 
 [Pr 2:1-22](/bible/kjv/proverbs/chapter-2). Men are invited to seek wisdom because it teaches those principles by which they may obtain God's guidance and avoid the society and influence of the wicked, whose pernicious courses are described.

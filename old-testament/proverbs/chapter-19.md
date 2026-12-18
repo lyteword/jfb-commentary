@@ -1,3 +1,11 @@
+---
+title: "Proverbs 19"
+linkTitle: "19"
+description: "A. R. Fausset's commentary on Proverbs 19: (Compare Pr 28:6). \"Rich\" for fool here. Integrity is better than riches (Pr 15:16, 17; 16:8)."
+author: "A. R. Fausset"
+weight: 20
+---
+
 # Proverbs — Chapter 19
 
 [Pr 19:1-29](/bible/kjv/proverbs/chapter-19).
