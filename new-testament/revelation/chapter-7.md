@@ -1,3 +1,11 @@
+---
+title: "Revelation 7"
+linkTitle: "7"
+description: "A. R. Fausset's commentary on Revelation 7: Sealing of the Elect of Israel. The Countless Multitude of the Gentile Elect."
+author: "A. R. Fausset"
+weight: 8
+---
+
 # Revelation — Chapter 7
 
 [Re 7:1-17](/bible/kjv/revelation/chapter-7). Sealing of the Elect of Israel. The Countless Multitude of the Gentile Elect.

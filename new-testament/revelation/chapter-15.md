@@ -1,3 +1,11 @@
+---
+title: "Revelation 15"
+linkTitle: "15"
+description: "A. R. Fausset's commentary on Revelation 15: The Last Seven Vials of Plagues: Song of the Victors over the Beast."
+author: "A. R. Fausset"
+weight: 16
+---
+
 # Revelation — Chapter 15
 
 [Re 15:1-8](/bible/kjv/revelation/chapter-15). The Last Seven Vials of Plagues: Song of the Victors over the Beast.

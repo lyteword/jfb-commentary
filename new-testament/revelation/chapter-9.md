@@ -1,3 +1,11 @@
+---
+title: "Revelation 9"
+linkTitle: "9"
+description: "A. R. Fausset's commentary on Revelation 9: The Fifth Trumpet: The Fallen Star Opens the Abyss Whence Issue Locusts. The Sixth Trumpet."
+author: "A. R. Fausset"
+weight: 10
+---
+
 # Revelation — Chapter 9
 
 [Re 9:1-21](/bible/kjv/revelation/chapter-9). The Fifth Trumpet: The Fallen Star Opens the Abyss Whence Issue Locusts. The Sixth Trumpet. Four Angels at the Euphrates Loosed.

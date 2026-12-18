@@ -1,3 +1,11 @@
+---
+title: "Revelation 16"
+linkTitle: "16"
+description: "A. R. Fausset's commentary on Revelation 16: The Seven Vials and the Consequent Plagues. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 17
+---
+
 # Revelation — Chapter 16
 
 [Re 16:1-21](/bible/kjv/revelation/chapter-16). The Seven Vials and the Consequent Plagues.

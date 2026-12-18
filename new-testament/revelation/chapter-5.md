@@ -1,3 +1,11 @@
+---
+title: "Revelation 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on Revelation 5: The Book with Seven Seals: None Worthy to Open It but the Lamb: He Takes It amidst the Praises of the Redeemed."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # Revelation — Chapter 5
 
 [Re 5:1-14](/bible/kjv/revelation/chapter-5). The Book with Seven Seals: None Worthy to Open It but the Lamb: He Takes It amidst the Praises of the Redeemed, and of the Whole Heavenly Host.

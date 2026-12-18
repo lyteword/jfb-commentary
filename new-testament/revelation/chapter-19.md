@@ -1,3 +1,11 @@
+---
+title: "Revelation 19"
+linkTitle: "19"
+description: "A. R. Fausset's commentary on Revelation 19: The Church's Thanksgiving in Heaven for the Judgment on the Harlot."
+author: "A. R. Fausset"
+weight: 20
+---
+
 # Revelation — Chapter 19
 
 [Re 19:1-21](/bible/kjv/revelation/chapter-19). The Church's Thanksgiving in Heaven for the Judgment on the Harlot. The Marriage of the Lamb: The Supper: The Bride's Preparation: John Is Forbidden to Worship the Angel: The Lord and His Hosts Come Forth for War: The Beast and the False Prophet Cast into the Lake of Fire: The Kings and Their Followers Slain by the Sword Out of Christ's Mouth.

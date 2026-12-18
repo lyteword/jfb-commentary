@@ -1,3 +1,11 @@
+---
+title: "Revelation 21"
+linkTitle: "21"
+description: "A. R. Fausset's commentary on Revelation 21: The New Heaven and Earth: New Jerusalem Out of Heaven."
+author: "A. R. Fausset"
+weight: 22
+---
+
 # Revelation — Chapter 21
 
 [Re 21:1-27](/bible/kjv/revelation/chapter-21). The New Heaven and Earth: New Jerusalem Out of Heaven.

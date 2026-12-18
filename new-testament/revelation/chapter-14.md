@@ -1,3 +1,11 @@
+---
+title: "Revelation 14"
+linkTitle: "14"
+description: "A. R. Fausset's commentary on Revelation 14: The Lamb Seen on Zion with the 144,000. Their Song. The Gospel Proclaimed before the End by One Angel: The Fall."
+author: "A. R. Fausset"
+weight: 15
+---
+
 # Revelation — Chapter 14
 
 [Re 14:1-20](/bible/kjv/revelation/chapter-14). The Lamb Seen on Zion with the 144,000. Their Song. The Gospel Proclaimed before the End by One Angel: The Fall of Babylon, by Another: The Doom of the Beast Worshippers, by a Third. The Blessedness of the Dead in the Lord. The Harvest. The Vintage.

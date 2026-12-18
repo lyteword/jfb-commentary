@@ -1,3 +1,11 @@
+---
+title: "Revelation 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Revelation 3: The Epistles to Sardis, Philadelphia, and Laodicea."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Revelation — Chapter 3
 
 [Re 3:1-22](/bible/kjv/revelation/chapter-3). The Epistles to Sardis, Philadelphia, and Laodicea.

@@ -1,3 +1,11 @@
+---
+title: "Revelation 6"
+linkTitle: "6"
+description: "A. R. Fausset's commentary on Revelation 6: The Opening of the First Six of the Seven Seals."
+author: "A. R. Fausset"
+weight: 7
+---
+
 # Revelation — Chapter 6
 
 [Re 6:1-17](/bible/kjv/revelation/chapter-6). The Opening of the First Six of the Seven Seals.

@@ -1,3 +1,11 @@
+---
+title: "Revelation 22"
+linkTitle: "22"
+description: "A. R. Fausset's commentary on Revelation 22: The River of Life: The Tree of Life: The Other Blessednesses of the Redeemed. John Forbidden to Worship the Angel."
+author: "A. R. Fausset"
+weight: 23
+---
+
 # Revelation — Chapter 22
 
 [Re 22:1-21](/bible/kjv/revelation/chapter-22). The River of Life: The Tree of Life: The Other Blessednesses of the Redeemed. John Forbidden to Worship the Angel. Nearness of Christ's Coming to Fix Man's Eternal State. Testimony of Jesus, His Spirit, and the Bride, Any Addition to Which, or Subtraction from Which, Shall Be Eternally Punished. Closing Benediction.

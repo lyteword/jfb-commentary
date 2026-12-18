@@ -1,3 +1,11 @@
+---
+title: "Revelation 8"
+linkTitle: "8"
+description: "A. R. Fausset's commentary on Revelation 8: Seventh Seal. Preparation for the Seven Trumpets. The First Four and the Consequent Plagues."
+author: "A. R. Fausset"
+weight: 9
+---
+
 # Revelation — Chapter 8
 
 [Re 8:1-13](/bible/kjv/revelation/chapter-8). Seventh Seal. Preparation for the Seven Trumpets. The First Four and the Consequent Plagues.
