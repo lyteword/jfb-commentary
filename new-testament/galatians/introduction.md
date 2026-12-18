@@ -1,7 +1,13 @@
-# Galatians — Introduction
+---
+title: "Galatians — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Galatians establishes Pauline authorship, surveys the Galatian churches, and explains the crisis of Judaizing legalism."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Epistle of Paul the Apostle to the Galatians**  
-> *Commentary by A. R. Faussett*
+# Galatians — Introduction
 
 The internal and external evidence for *Paul's authorship* is conclusive. The style is characteristically Pauline. The superscription, and allusions to the apostle of the Gentiles in the first person, throughout the Epistle, establish the same truth ([Ga 1:1](/bible/kjv/galatians/chapter-1), [13-24](/bible/kjv/galatians/chapter-1); [2:1-14](/bible/kjv/galatians/chapter-2)). His authorship is also upheld by the unanimous testimony of the ancient Church: compare Irenæus [*Against Heresies,* 3,7,2] ([Ga 3:19](/bible/kjv/galatians/chapter-3)); Polycarp [*Epistle to the Philippians,* 3] quotes [Ga 4:26](/bible/kjv/galatians/chapter-4); [6:7](/bible/kjv/galatians/chapter-6); Justin Martyr, or whoever wrote the *Discourse to the Greeks,* alludes to [Ga 4:12](/bible/kjv/galatians/chapter-4); [5:20](/bible/kjv/galatians/chapter-5).
 

@@ -1,3 +1,11 @@
+---
+title: "Galatians 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Galatians 2: His Co-ordinate Authority as Apostle of the Circumcision Recognized by the Apostles."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Galatians — Chapter 2
 
 [Ga 2:1-21](/bible/kjv/galatians/chapter-2). His Co-ordinate Authority as Apostle of the Circumcision Recognized by the Apostles. Proved by His Rebuking Peter for Temporizing at Antioch: His Reasoning as to the Inconsistency of Judaizing with Justification by Faith.

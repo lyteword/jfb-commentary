@@ -1,3 +1,11 @@
+---
+title: "Galatians 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on Galatians 4: The Same Subject Continued: Illustration of Our Subjection to the Law Only till Christ Came, from the Subjection."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Galatians — Chapter 4
 
 [Ga 4:1-31](/bible/kjv/galatians/chapter-4). The Same Subject Continued: Illustration of Our Subjection to the Law Only till Christ Came, from the Subjection of an Heir to His Guardian till He Is of Age. Peter's Good Will to the Galatians Should Lead Them to the Same Good Will to Him as They Had at First Shown. Their Desire to Be under the Law Shown by the Allegory of Isaac and Ishmael to Be Inconsistent with Their Gospel Liberty.

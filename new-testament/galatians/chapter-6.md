@@ -1,3 +1,11 @@
+---
+title: "Galatians 6"
+linkTitle: "6"
+description: "A. R. Fausset's commentary on Galatians 6: Exhortations Continued; to Forbearance and Humility; Liberality to Teachers and in General."
+author: "A. R. Fausset"
+weight: 7
+---
+
 # Galatians — Chapter 6
 
 [Ga 6:1-18](/bible/kjv/galatians/chapter-6). Exhortations Continued; to Forbearance and Humility; Liberality to Teachers and in General. Postscript and Benediction.
