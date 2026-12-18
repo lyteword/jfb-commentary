@@ -1,3 +1,11 @@
+---
+title: "Isaiah 53"
+linkTitle: "53"
+description: "A. R. Fausset's commentary on Isaiah 53: Man's Unbelief: Messiah's Vicarious Sufferings, and Final Triumph for Man."
+author: "A. R. Fausset"
+weight: 54
+---
+
 # Isaiah — Chapter 53
 
 [Isa 53:1-12](/bible/kjv/isaiah/chapter-53). Man's Unbelief: Messiah's Vicarious Sufferings, and Final Triumph for Man.

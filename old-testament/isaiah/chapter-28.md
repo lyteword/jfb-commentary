@@ -1,3 +1,11 @@
+---
+title: "Isaiah 28"
+linkTitle: "28"
+description: "A. R. Fausset's commentary on Isaiah 28: The twenty-eighth through thirty-third chapters form almost one continuous prophecy concerning the destruction."
+author: "A. R. Fausset"
+weight: 29
+---
+
 # Isaiah — Chapter 28
 
 [Isa 28:1-29](/bible/kjv/isaiah/chapter-28).

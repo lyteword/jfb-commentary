@@ -1,3 +1,11 @@
+---
+title: "Isaiah 47"
+linkTitle: "47"
+description: "A. R. Fausset's commentary on Isaiah 47: The Destruction of Babylon Is Represented under the Image of a Royal Virgin Brought Down in a Moment."
+author: "A. R. Fausset"
+weight: 48
+---
+
 # Isaiah — Chapter 47
 
 [Isa 47:1-15](/bible/kjv/isaiah/chapter-47). The Destruction of Babylon Is Represented under the Image of a Royal Virgin Brought Down in a Moment from Her Magnificent Throne to the Extreme of Degradation.

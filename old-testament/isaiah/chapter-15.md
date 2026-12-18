@@ -1,3 +1,11 @@
+---
+title: "Isaiah 15"
+linkTitle: "15"
+description: "A. R. Fausset's commentary on Isaiah 15: The Fifteenth and Sixteenth Chapters Form One Prophecy on Moab."
+author: "A. R. Fausset"
+weight: 16
+---
+
 # Isaiah — Chapter 15
 
 [Isa 15:1-9](/bible/kjv/isaiah/chapter-15). The Fifteenth and Sixteenth Chapters Form One Prophecy on Moab.

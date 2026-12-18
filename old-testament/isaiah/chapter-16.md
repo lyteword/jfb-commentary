@@ -1,3 +1,11 @@
+---
+title: "Isaiah 16"
+linkTitle: "16"
+description: "A. R. Fausset's commentary on Isaiah 16: Continuation of the Prophecy as to Moab. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 17
+---
+
 # Isaiah — Chapter 16
 
 [Isa 16:1-14](/bible/kjv/isaiah/chapter-16). Continuation of the Prophecy as to Moab.

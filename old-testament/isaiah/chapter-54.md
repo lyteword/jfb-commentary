@@ -1,3 +1,11 @@
+---
+title: "Isaiah 54"
+linkTitle: "54"
+description: "A. R. Fausset's commentary on Isaiah 54: The Fruit of Messiah's Sufferings, and of Israel's Final Penitence at Her Past Unbelief (Isa 53:6): Her Joyful."
+author: "A. R. Fausset"
+weight: 55
+---
+
 # Isaiah — Chapter 54
 
 [Isa 54:1-17](/bible/kjv/isaiah/chapter-54). The Fruit of Messiah's Sufferings, and of Israel's Final Penitence at Her Past Unbelief ([Isa 53:6](/bible/kjv/isaiah/chapter-53)): Her Joyful Restoration and Enlargement by Jehovah, Whose Wrath Was Momentary, but His Kindness Everlasting.

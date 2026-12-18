@@ -1,3 +1,11 @@
+---
+title: "Isaiah 32"
+linkTitle: "32"
+description: "A. R. Fausset's commentary on Isaiah 32: Messiah's Kingdom; Desolations, to Be Succeeded by Lasting Peace, the Spirit Having Been Poured Out."
+author: "A. R. Fausset"
+weight: 33
+---
+
 # Isaiah — Chapter 32
 
 [Isa 32:1-20](/bible/kjv/isaiah/chapter-32). Messiah's Kingdom; Desolations, to Be Succeeded by Lasting Peace, the Spirit Having Been Poured Out.

@@ -1,3 +1,11 @@
+---
+title: "Isaiah 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Isaiah 3: For—continuation of Isa 2:22. Lord of hosts—therefore able to do as He says."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Isaiah — Chapter 3
 
 [Isa 3:1-26](/bible/kjv/isaiah/chapter-3).

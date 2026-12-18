@@ -1,3 +1,11 @@
+---
+title: "Isaiah 43"
+linkTitle: "43"
+description: "A. R. Fausset's commentary on Isaiah 43: A Succession of Arguments Wherein Israel May Be Assured that, Notwithstanding Their Perversity towards God (Isa."
+author: "A. R. Fausset"
+weight: 44
+---
+
 # Isaiah — Chapter 43
 
 [Isa 43:1-28](/bible/kjv/isaiah/chapter-43). A Succession of Arguments Wherein Israel May Be Assured that, Notwithstanding Their Perversity towards God ([Isa 42:25](/bible/kjv/isaiah/chapter-42)), He Will Deliver and Restore Them.

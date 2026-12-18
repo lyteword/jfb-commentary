@@ -1,3 +1,11 @@
+---
+title: "Isaiah 39"
+linkTitle: "39"
+description: "A. R. Fausset's commentary on Isaiah 39: Hezekiah's Error in the Display of His Riches to the Babylonian Ambassador."
+author: "A. R. Fausset"
+weight: 40
+---
+
 # Isaiah — Chapter 39
 
 [Isa 39:1-8](/bible/kjv/isaiah/chapter-39). Hezekiah's Error in the Display of His Riches to the Babylonian Ambassador.

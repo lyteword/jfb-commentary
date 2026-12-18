@@ -1,3 +1,11 @@
+---
+title: "Isaiah 49"
+linkTitle: "49"
+description: "A. R. Fausset's commentary on Isaiah 49: Similar to Chapter 42:1-7 (Isa 49:1-9). Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 50
+---
+
 # Isaiah — Chapter 49
 
 [Isa 49:1-26](/bible/kjv/isaiah/chapter-49). Similar to Chapter 42:1-7 ([Isa 49:1-9](/bible/kjv/isaiah/chapter-49)).

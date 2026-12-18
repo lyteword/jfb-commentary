@@ -1,3 +1,11 @@
+---
+title: "Isaiah 27"
+linkTitle: "27"
+description: "A. R. Fausset's commentary on Isaiah 27: Continuation of the Twenty-fourth, Twenty-fifth, and Twenty-sixth Chapters."
+author: "A. R. Fausset"
+weight: 28
+---
+
 # Isaiah — Chapter 27
 
 [Isa 27:1-13](/bible/kjv/isaiah/chapter-27). Continuation of the Twenty-fourth, Twenty-fifth, and Twenty-sixth Chapters.

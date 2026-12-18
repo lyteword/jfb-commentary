@@ -1,3 +1,11 @@
+---
+title: "Isaiah 30"
+linkTitle: "30"
+description: "A. R. Fausset's commentary on Isaiah 30: The Thirtieth Through Thirty-second Chapters Refer Probably to the Summer of 714 B.C., as the Twenty-ninth Chapter."
+author: "A. R. Fausset"
+weight: 31
+---
+
 # Isaiah — Chapter 30
 
 [Isa 30:1-32](/bible/kjv/isaiah/chapter-30). The Thirtieth Through Thirty-second Chapters Refer Probably to the Summer of 714 B.C., as the Twenty-ninth Chapter to the Passover of That Year.

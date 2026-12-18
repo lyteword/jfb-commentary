@@ -1,3 +1,11 @@
+---
+title: "Isaiah 7"
+linkTitle: "7"
+description: "A. R. Fausset's commentary on Isaiah 7: Prediction of the Ill Success of the Syro- Israelitish Invasion of Judah—Ahaz's Alliance with Assyria, and Its Fatal."
+author: "A. R. Fausset"
+weight: 8
+---
+
 # Isaiah — Chapter 7
 
 [Isa 7:1-9:7](/bible/kjv/isaiah/chapter-7). Prediction of the Ill Success of the Syro- Israelitish Invasion of Judah—Ahaz's Alliance with Assyria, and Its Fatal Results to Judea—Yet the Certainty of Final Preservation and of the Coming of Messiah.

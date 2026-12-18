@@ -1,3 +1,11 @@
+---
+title: "Isaiah 37"
+linkTitle: "37"
+description: "A. R. Fausset's commentary on Isaiah 37: Continuation of the Narrative in the Thirty-sixth Chapter."
+author: "A. R. Fausset"
+weight: 38
+---
+
 # Isaiah — Chapter 37
 
 [Isa 37:1-38](/bible/kjv/isaiah/chapter-37). Continuation of the Narrative in the Thirty-sixth Chapter.

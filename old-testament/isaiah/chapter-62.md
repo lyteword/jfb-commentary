@@ -1,3 +1,11 @@
+---
+title: "Isaiah 62"
+linkTitle: "62"
+description: "A. R. Fausset's commentary on Isaiah 62: Intercessory Prayers for Zion's Restoration, Accompanying God's Promises of It, as the Appointed Means."
+author: "A. R. Fausset"
+weight: 63
+---
+
 # Isaiah — Chapter 62
 
 [Isa 62:1-12](/bible/kjv/isaiah/chapter-62). Intercessory Prayers for Zion's Restoration, Accompanying God's Promises of It, as the Appointed Means of Accomplishing It.

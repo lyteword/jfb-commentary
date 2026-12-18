@@ -1,3 +1,11 @@
+---
+title: "Isaiah 65"
+linkTitle: "65"
+description: "A. R. Fausset's commentary on Isaiah 65: God's Reply in Justification of His Dealings with Israel."
+author: "A. R. Fausset"
+weight: 66
+---
+
 # Isaiah — Chapter 65
 
 [Isa 65:1-25](/bible/kjv/isaiah/chapter-65). God's Reply in Justification of His Dealings with Israel.

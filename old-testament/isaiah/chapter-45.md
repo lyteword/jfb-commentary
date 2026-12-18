@@ -1,3 +1,11 @@
+---
+title: "Isaiah 45"
+linkTitle: "45"
+description: "A. R. Fausset's commentary on Isaiah 45: The Subject of the Deliverance by Cyrus Is Followed Up."
+author: "A. R. Fausset"
+weight: 46
+---
+
 # Isaiah — Chapter 45
 
 [Isa 45:1-25](/bible/kjv/isaiah/chapter-45). The Subject of the Deliverance by Cyrus Is Followed Up.

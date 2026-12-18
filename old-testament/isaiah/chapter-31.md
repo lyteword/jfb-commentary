@@ -1,3 +1,11 @@
+---
+title: "Isaiah 31"
+linkTitle: "31"
+description: "A. R. Fausset's commentary on Isaiah 31: The Chief Strength of the Egyptian Armies Lay in Their Cavalry."
+author: "A. R. Fausset"
+weight: 32
+---
+
 # Isaiah — Chapter 31
 
 [Isa 31:1-9](/bible/kjv/isaiah/chapter-31). The Chief Strength of the Egyptian Armies Lay in Their Cavalry.

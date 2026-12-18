@@ -1,3 +1,11 @@
+---
+title: "Isaiah 64"
+linkTitle: "64"
+description: "A. R. Fausset's commentary on Isaiah 64: Transition from Complaint to Prayer. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 65
+---
+
 # Isaiah — Chapter 64
 
 [Isa 64:1-12](/bible/kjv/isaiah/chapter-64). Transition from Complaint to Prayer.

@@ -1,3 +1,11 @@
+---
+title: "Isaiah 40"
+linkTitle: "40"
+description: "A. R. Fausset's commentary on Isaiah 40: Second Part of the Prophecies of Isaiah. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 41
+---
+
 # Isaiah — Chapter 40
 
 [Isa 40:1-31](/bible/kjv/isaiah/chapter-40). Second Part of the Prophecies of Isaiah.

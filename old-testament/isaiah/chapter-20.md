@@ -1,3 +1,11 @@
+---
+title: "Isaiah 20"
+linkTitle: "20"
+description: "A. R. Fausset's commentary on Isaiah 20: Continuation of the Subject of the Nineteenth Chapter, but at A Later Date. Captivity of Egypt and Ethiopia."
+author: "A. R. Fausset"
+weight: 21
+---
+
 # Isaiah — Chapter 20
 
 [Isa 20:1-6](/bible/kjv/isaiah/chapter-20). Continuation of the Subject of the Nineteenth Chapter, but at A Later Date. Captivity of Egypt and Ethiopia.

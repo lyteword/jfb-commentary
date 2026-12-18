@@ -1,3 +1,11 @@
+---
+title: "Isaiah 50"
+linkTitle: "50"
+description: "A. R. Fausset's commentary on Isaiah 50: The Judgments on Israel Were Provoked by Their Crimes, yet They Are Not Finally Cast Off by God."
+author: "A. R. Fausset"
+weight: 51
+---
+
 # Isaiah — Chapter 50
 
 [Isa 50:1-11](/bible/kjv/isaiah/chapter-50). The Judgments on Israel Were Provoked by Their Crimes, yet They Are Not Finally Cast Off by God.

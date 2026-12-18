@@ -1,3 +1,11 @@
+---
+title: "Isaiah 9"
+linkTitle: "9"
+description: "A. R. Fausset's commentary on Isaiah 9: Continuation of the Prophecy in the Eighth Chapter. Prophecy as to the Ten Tribes."
+author: "A. R. Fausset"
+weight: 10
+---
+
 # Isaiah — Chapter 9
 
 [Isa 9:1-7](/bible/kjv/isaiah/chapter-9). Continuation of the Prophecy in the Eighth Chapter.

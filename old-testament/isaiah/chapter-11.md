@@ -1,3 +1,11 @@
+---
+title: "Isaiah 11"
+linkTitle: "11"
+description: "A. R. Fausset's commentary on Isaiah 11: From the local and temporary national deliverance the prophet passes by the law of suggestion in an easy transition."
+author: "A. R. Fausset"
+weight: 12
+---
+
 # Isaiah — Chapter 11
 
 [Isa 11:1-16](/bible/kjv/isaiah/chapter-11).

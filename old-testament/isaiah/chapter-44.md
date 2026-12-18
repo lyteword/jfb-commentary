@@ -1,3 +1,11 @@
+---
+title: "Isaiah 44"
+linkTitle: "44"
+description: "A. R. Fausset's commentary on Isaiah 44: Continuation of the Previous Chapter. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 45
+---
+
 # Isaiah — Chapter 44
 
 [Isa 44:1-28](/bible/kjv/isaiah/chapter-44). Continuation of the Previous Chapter.

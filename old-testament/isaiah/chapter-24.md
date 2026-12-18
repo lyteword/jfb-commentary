@@ -1,3 +1,11 @@
+---
+title: "Isaiah 24"
+linkTitle: "24"
+description: "A. R. Fausset's commentary on Isaiah 24: The Last Times of the World in General, and of Judah and the Church in Particular."
+author: "A. R. Fausset"
+weight: 25
+---
+
 # Isaiah — Chapter 24
 
 [Isa 24:1-23](/bible/kjv/isaiah/chapter-24). The Last Times of the World in General, and of Judah and the Church in Particular.

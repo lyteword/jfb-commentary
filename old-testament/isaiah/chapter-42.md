@@ -1,3 +1,11 @@
+---
+title: "Isaiah 42"
+linkTitle: "42"
+description: "A. R. Fausset's commentary on Isaiah 42: Messiah the Antitype of Cyrus. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 43
+---
+
 # Isaiah — Chapter 42
 
 [Isa 42:1-25](/bible/kjv/isaiah/chapter-42). Messiah the Antitype of Cyrus.

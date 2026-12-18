@@ -1,3 +1,11 @@
+---
+title: "Isaiah 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Isaiah 1: The General Title or Program applying to the entire book: this discountenances the Talmud tradition, that he was sawn."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Isaiah — Chapter 1
 
 [Isa 1:1-31](/bible/kjv/isaiah/chapter-1).

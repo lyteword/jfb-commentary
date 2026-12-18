@@ -1,3 +1,11 @@
+---
+title: "Isaiah 34"
+linkTitle: "34"
+description: "A. R. Fausset's commentary on Isaiah 34: Judgment on Idumea. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 35
+---
+
 # Isaiah — Chapter 34
 
 [Isa 34:1-17](/bible/kjv/isaiah/chapter-34). Judgment on Idumea.

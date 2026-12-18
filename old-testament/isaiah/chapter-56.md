@@ -1,3 +1,11 @@
+---
+title: "Isaiah 56"
+linkTitle: "56"
+description: "A. R. Fausset's commentary on Isaiah 56: The Preparation Needed on the Part of Those Who Wish to Be Admitted to the Kingdom of God."
+author: "A. R. Fausset"
+weight: 57
+---
+
 # Isaiah — Chapter 56
 
 [Isa 56:1-12](/bible/kjv/isaiah/chapter-56). The Preparation Needed on the Part of Those Who Wish to Be Admitted to the Kingdom of God.

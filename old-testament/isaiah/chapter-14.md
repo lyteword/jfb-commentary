@@ -1,3 +1,11 @@
+---
+title: "Isaiah 14"
+linkTitle: "14"
+description: "A. R. Fausset's commentary on Isaiah 14: The Certainty of Deliverance from Babylon. The Jews' Triumphal Song Thereat."
+author: "A. R. Fausset"
+weight: 15
+---
+
 # Isaiah — Chapter 14
 
 [Isa 14:1-3](/bible/kjv/isaiah/chapter-14). The Certainty of Deliverance from Babylon.

@@ -1,3 +1,11 @@
+---
+title: "Isaiah 59"
+linkTitle: "59"
+description: "A. R. Fausset's commentary on Isaiah 59: The People's Sin the Cause of Judgments: They at Last Own It Themselves: the Redeemer's Future Interposition."
+author: "A. R. Fausset"
+weight: 60
+---
+
 # Isaiah — Chapter 59
 
 [Isa 59:1-21](/bible/kjv/isaiah/chapter-59). The People's Sin the Cause of Judgments: They at Last Own It Themselves: the Redeemer's Future Interposition in Their Extremity.

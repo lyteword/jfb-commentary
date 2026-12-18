@@ -1,3 +1,11 @@
+---
+title: "Isaiah 52"
+linkTitle: "52"
+description: "A. R. Fausset's commentary on Isaiah 52: First through Thirteen Verses Connected with Fifty-first Chapter."
+author: "A. R. Fausset"
+weight: 53
+---
+
 # Isaiah — Chapter 52
 
 [Isa 52:1-15](/bible/kjv/isaiah/chapter-52). First through Thirteen Verses Connected with Fifty-first Chapter.

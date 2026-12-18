@@ -1,3 +1,11 @@
+---
+title: "Isaiah 41"
+linkTitle: "41"
+description: "A. R. Fausset's commentary on Isaiah 41: Additional Reasons Why the Jews Should Place Confidence in God's Promises of Delivering Them."
+author: "A. R. Fausset"
+weight: 42
+---
+
 # Isaiah — Chapter 41
 
 [Isa 41:1-29](/bible/kjv/isaiah/chapter-41). Additional Reasons Why the Jews Should Place Confidence in God's Promises of Delivering Them; He Will Raise Up a Prince as Their Deliverer, Whereas the Idols Could Not Deliver the Heathen Nations from That Prince.

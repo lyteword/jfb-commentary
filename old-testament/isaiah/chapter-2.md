@@ -1,3 +1,11 @@
+---
+title: "Isaiah 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Isaiah 2: The inscription. The word—the revelation. Same as Mic 4:1. As Micah prophesied in Jotham's reign, and Isaiah."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Isaiah — Chapter 2
 
 [Isa 2:1-22](/bible/kjv/isaiah/chapter-2).
