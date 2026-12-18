@@ -1,3 +1,11 @@
+---
+title: "1 Corinthians 6"
+linkTitle: "6"
+description: "A. R. Fausset's commentary on 1 Corinthians 6: Litigation of Christians in Heathen Courts Censured: Its Very Existence Betrays a Wrong Spirit: Better to Bear."
+author: "A. R. Fausset"
+weight: 7
+---
+
 # First Corinthians — Chapter 6
 
 [1Co 6:1-11](/bible/kjv/1-corinthians/chapter-6). Litigation of Christians in Heathen Courts Censured: Its Very Existence Betrays a Wrong Spirit: Better to Bear Wrong Now, and Hereafter the Doers of Wrong Shall Be Shut Out of Heaven.

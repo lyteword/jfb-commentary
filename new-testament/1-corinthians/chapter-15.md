@@ -1,3 +1,11 @@
+---
+title: "1 Corinthians 15"
+linkTitle: "15"
+description: "A. R. Fausset's commentary on 1 Corinthians 15: The Resurrection Proved against the Deniers of It at Corinth."
+author: "A. R. Fausset"
+weight: 16
+---
+
 # First Corinthians — Chapter 15
 
 [1Co 15:1-58](/bible/kjv/1-corinthians/chapter-15). The Resurrection Proved against the Deniers of It at Corinth.

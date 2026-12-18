@@ -1,7 +1,13 @@
-# First Corinthians — Introduction
+---
+title: "1 Corinthians — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to 1 Corinthians examines its patristic attestation, the founding of the Corinthian church, its date, and Paul's occasion."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The First Epistle of Paul the Apostle to the Corinthians**  
-> *Commentary by A. R. Faussett*
+# First Corinthians — Introduction
 
 The Authenticity of this Epistle is attested by Clement of Rome [*First Epistle to the Corinthians,* 47], Polycarp [*Epistle to the Philippians,* 11], and Irenæus [*Against Heresies,* 4.27.3]. The city to which it was sent was famed for its wealth and commerce, which were chiefly due to its situation between the Ionian and Ægean Seas on the isthmus connecting the Peloponese with Greece. In Paul's time it was the capital of the province Achaia and the seat of the Roman proconsul ([Ac 18:12](/bible/kjv/acts/chapter-18)). The state of morals in it was notorious for debauchery, even in the profligate heathen world; so much so that "to Corinthianize" was a proverbial phrase for "to play the wanton"; hence arose dangers to the purity of the Christian Church at Corinth. That Church was founded by Paul on his first visit ([Ac 18:1-17](/bible/kjv/acts/chapter-18)).
 

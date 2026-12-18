@@ -1,3 +1,11 @@
+---
+title: "1 Corinthians 7"
+linkTitle: "7"
+description: "A. R. Fausset's commentary on 1 Corinthians 7: Reply to Their Inquiries as to Marriage; the General Principle in Other Things Is, Abide in Your Station."
+author: "A. R. Fausset"
+weight: 8
+---
+
 # First Corinthians — Chapter 7
 
 [1Co 7:1-40](/bible/kjv/1-corinthians/chapter-7). Reply to Their Inquiries as to Marriage; the General Principle in Other Things Is, Abide in Your Station, for the Time Is Short.

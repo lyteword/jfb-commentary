@@ -1,3 +1,11 @@
+---
+title: "1 Corinthians 8"
+linkTitle: "8"
+description: "A. R. Fausset's commentary on 1 Corinthians 8: On Partaking of Meats Offered to Idols. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 9
+---
+
 # First Corinthians — Chapter 8
 
 [1Co 8:1-13](/bible/kjv/1-corinthians/chapter-8). On Partaking of Meats Offered to Idols.

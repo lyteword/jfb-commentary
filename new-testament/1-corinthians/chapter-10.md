@@ -1,3 +1,11 @@
+---
+title: "1 Corinthians 10"
+linkTitle: "10"
+description: "A. R. Fausset's commentary on 1 Corinthians 10: Danger of Fellowship with Idolatry Illustrated in the History of Israel: Such Fellowship Incompatible."
+author: "A. R. Fausset"
+weight: 11
+---
+
 # First Corinthians — Chapter 10
 
 [1Co 10:1-33](/bible/kjv/1-corinthians/chapter-10). Danger of Fellowship with Idolatry Illustrated in the History of Israel: Such Fellowship Incompatible with Fellowship in the Lord's Supper. Even Lawful Things Are to Be Forborne, so as Not to Hurt Weak Brethren.

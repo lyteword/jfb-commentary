@@ -1,3 +1,11 @@
+---
+title: "1 Corinthians 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on 1 Corinthians 3: Paul Could Not Speak to Them of Deep Spiritual Truths, as They Were Carnal, Contending for Their Several."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # First Corinthians — Chapter 3
 
 [1Co 3:1-23](/bible/kjv/1-corinthians/chapter-3). Paul Could Not Speak to Them of Deep Spiritual Truths, as They Were Carnal, Contending for Their Several Teachers; These Are Nothing but Workers for God, to Whom They Must Give Account in the Day of Fiery Judgment. The Hearers Are God's Temple, Which They Must Not Defile by Contentions for Teachers, Who, as Well as All Things, Are Theirs, Being Christ's.
