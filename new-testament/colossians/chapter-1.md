@@ -1,3 +1,11 @@
+---
+title: "Colossians 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Colossians 1: Address: Introduction: Confirming Epaphras' Teaching: The Glories of Christ: Thanksgiving and Prayer."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Colossians — Chapter 1
 
 [Col 1:1-29](/bible/kjv/colossians/chapter-1). Address: Introduction: Confirming Epaphras' Teaching: The Glories of Christ: Thanksgiving and Prayer for the Colossians: His Own Ministry of the Mystery.

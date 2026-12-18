@@ -1,3 +1,11 @@
+---
+title: "Colossians 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Colossians 3: Exhortations to Heavenly Aims, as Opposed to Earthly, on the Ground of Union to the Risen Saviour."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Colossians — Chapter 3
 
 [Col 3:1-25](/bible/kjv/colossians/chapter-3). Exhortations to Heavenly Aims, as Opposed to Earthly, on the Ground of Union to the Risen Saviour; to Mortify and Put Off the Old Man, and to Put on the New; in Charity, Humility, Words of Edification, Thankfulness; Relative Duties.

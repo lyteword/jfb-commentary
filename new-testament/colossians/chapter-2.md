@@ -1,3 +1,11 @@
+---
+title: "Colossians 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Colossians 2: His Strivings in Prayer for Their Steadfastness in Christ; from Whom He Warns Them Not to Be Led Away by False."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Colossians — Chapter 2
 
 [Col 2:1-23](/bible/kjv/colossians/chapter-2). His Strivings in Prayer for Their Steadfastness in Christ; from Whom He Warns Them Not to Be Led Away by False Wisdom.
