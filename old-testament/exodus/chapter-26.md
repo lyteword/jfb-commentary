@@ -1,3 +1,11 @@
+---
+title: "Exodus 26"
+linkTitle: "26"
+description: "Robert Jamieson's commentary on Exodus 26: Ten Curtains. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 26
+---
+
 # Exodus — Chapter 26
 
 [Ex 26:1-37](/bible/kjv/exodus/chapter-26). Ten Curtains

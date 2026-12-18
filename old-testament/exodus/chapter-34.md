@@ -1,3 +1,11 @@
+---
+title: "Exodus 34"
+linkTitle: "34"
+description: "Robert Jamieson's commentary on Exodus 34: The Tables Are Renewed. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 34
+---
+
 # Exodus — Chapter 34
 
 [Ex 34:1-35](/bible/kjv/exodus/chapter-34). The Tables Are Renewed.

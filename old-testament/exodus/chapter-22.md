@@ -1,3 +1,11 @@
+---
+title: "Exodus 22"
+linkTitle: "22"
+description: "Robert Jamieson's commentary on Exodus 22: Laws concerning Theft. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 22
+---
+
 # Exodus — Chapter 22
 
 [Ex 22:1-31](/bible/kjv/exodus/chapter-22). Laws concerning Theft.

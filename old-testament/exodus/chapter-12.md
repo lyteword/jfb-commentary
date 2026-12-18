@@ -1,3 +1,11 @@
+---
+title: "Exodus 12"
+linkTitle: "12"
+description: "Robert Jamieson's commentary on Exodus 12: The Passover Instituted. The Rite of the Passover. Unleavened Bread."
+author: "Robert Jamieson"
+weight: 12
+---
+
 # Exodus — Chapter 12
 
 [Ex 12:1-10](/bible/kjv/exodus/chapter-12). The Passover Instituted.

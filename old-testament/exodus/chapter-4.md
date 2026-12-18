@@ -1,3 +1,11 @@
+---
+title: "Exodus 4"
+linkTitle: "4"
+description: "Robert Jamieson's commentary on Exodus 4: Miraculous Change of the Rod, etc. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 4
+---
+
 # Exodus — Chapter 4
 
 [Ex 4:1-31](/bible/kjv/exodus/chapter-4). Miraculous Change of the Rod, &c.

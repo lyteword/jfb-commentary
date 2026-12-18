@@ -1,3 +1,11 @@
+---
+title: "Exodus 7"
+linkTitle: "7"
+description: "Robert Jamieson's commentary on Exodus 7: Second Interview with Pharaoh. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 7
+---
+
 # Exodus — Chapter 7
 
 [Ex 7:1-25](/bible/kjv/exodus/chapter-7). Second Interview with Pharaoh.

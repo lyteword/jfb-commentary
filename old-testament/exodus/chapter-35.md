@@ -1,3 +1,11 @@
+---
+title: "Exodus 35"
+linkTitle: "35"
+description: "Robert Jamieson's commentary on Exodus 35: Contributions to the Tabernacle. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 35
+---
+
 # Exodus — Chapter 35
 
 [Ex 35:1-35](/bible/kjv/exodus/chapter-35). Contributions to the Tabernacle.

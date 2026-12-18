@@ -1,3 +1,11 @@
+---
+title: "Exodus 9"
+linkTitle: "9"
+description: "Robert Jamieson's commentary on Exodus 9: Murrain of Beasts. Plague of Boils. Plague of Hail."
+author: "Robert Jamieson"
+weight: 9
+---
+
 # Exodus — Chapter 9
 
 [Ex 9:1-7](/bible/kjv/exodus/chapter-9). Murrain of Beasts.

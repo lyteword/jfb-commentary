@@ -1,3 +1,11 @@
+---
+title: "Exodus 21"
+linkTitle: "21"
+description: "Robert Jamieson's commentary on Exodus 21: Laws for Menservants. Laws for Maidservants. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 21
+---
+
 # Exodus — Chapter 21
 
 [Ex 21:1-6](/bible/kjv/exodus/chapter-21). Laws for Menservants.

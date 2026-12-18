@@ -1,3 +1,11 @@
+---
+title: "Exodus 29"
+linkTitle: "29"
+description: "Robert Jamieson's commentary on Exodus 29: Consecrating the Priests and the Altar. Consecration of the Altar. Institution of Daily Service."
+author: "Robert Jamieson"
+weight: 29
+---
+
 # Exodus — Chapter 29
 
 [Ex 29:1-35](/bible/kjv/exodus/chapter-29). Consecrating the Priests and the Altar.

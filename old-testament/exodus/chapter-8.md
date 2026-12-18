@@ -1,3 +1,11 @@
+---
+title: "Exodus 8"
+linkTitle: "8"
+description: "Robert Jamieson's commentary on Exodus 8: Plague of Frogs. Plague of Lice. Plague of Flies."
+author: "Robert Jamieson"
+weight: 8
+---
+
 # Exodus — Chapter 8
 
 [Ex 8:1-15](/bible/kjv/exodus/chapter-8). Plague of Frogs.

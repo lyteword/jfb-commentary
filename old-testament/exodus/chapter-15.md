@@ -1,3 +1,11 @@
+---
+title: "Exodus 15"
+linkTitle: "15"
+description: "Robert Jamieson's commentary on Exodus 15: Song of Moses. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 15
+---
+
 # Exodus — Chapter 15
 
 [Ex 15:1-27](/bible/kjv/exodus/chapter-15). Song of Moses.

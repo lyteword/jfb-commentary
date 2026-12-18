@@ -1,3 +1,11 @@
+---
+title: "Exodus 23"
+linkTitle: "23"
+description: "Robert Jamieson's commentary on Exodus 23: Laws concerning Slander, etc. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 23
+---
+
 # Exodus — Chapter 23
 
 [Ex 23:1-33](/bible/kjv/exodus/chapter-23). Laws concerning Slander, &c.

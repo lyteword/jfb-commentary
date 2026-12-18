@@ -1,3 +1,11 @@
+---
+title: "Exodus 27"
+linkTitle: "27"
+description: "Robert Jamieson's commentary on Exodus 27: Altar for Burnt Offering. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 27
+---
+
 # Exodus — Chapter 27
 
 [Ex 27:1-21](/bible/kjv/exodus/chapter-27). Altar for Burnt Offering.

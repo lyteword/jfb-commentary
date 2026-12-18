@@ -1,3 +1,11 @@
+---
+title: "Exodus 16"
+linkTitle: "16"
+description: "Robert Jamieson's commentary on Exodus 16: Murmurs for Want of Bread. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 16
+---
+
 # Exodus — Chapter 16
 
 [Ex 16:1-36](/bible/kjv/exodus/chapter-16). Murmurs for Want of Bread.

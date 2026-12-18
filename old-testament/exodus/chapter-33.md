@@ -1,3 +1,11 @@
+---
+title: "Exodus 33"
+linkTitle: "33"
+description: "Robert Jamieson's commentary on Exodus 33: The Lord Refuses to Go with the People. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 33
+---
+
 # Exodus — Chapter 33
 
 [Ex 33:1-23](/bible/kjv/exodus/chapter-33). The Lord Refuses to Go with the People.

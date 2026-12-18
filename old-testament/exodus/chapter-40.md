@@ -1,3 +1,11 @@
+---
+title: "Exodus 40"
+linkTitle: "40"
+description: "Robert Jamieson's commentary on Exodus 40: The Tabernacle Reared and Anointed. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 40
+---
+
 # Exodus — Chapter 40
 
 [Ex 40:1-38](/bible/kjv/exodus/chapter-40). The Tabernacle Reared and Anointed.

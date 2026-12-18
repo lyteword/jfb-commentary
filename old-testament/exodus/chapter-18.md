@@ -1,3 +1,11 @@
+---
+title: "Exodus 18"
+linkTitle: "18"
+description: "Robert Jamieson's commentary on Exodus 18: Visit of Jethro. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 18
+---
+
 # Exodus — Chapter 18
 
 [Ex 18:1-27](/bible/kjv/exodus/chapter-18). Visit of Jethro.

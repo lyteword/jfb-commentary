@@ -1,3 +1,11 @@
+---
+title: "Exodus 30"
+linkTitle: "30"
+description: "Robert Jamieson's commentary on Exodus 30: The Altar of Incense. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 30
+---
+
 # Exodus — Chapter 30
 
 [Ex 30:1-38](/bible/kjv/exodus/chapter-30). The Altar of Incense.

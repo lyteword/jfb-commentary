@@ -1,3 +1,11 @@
+---
+title: "Exodus 3"
+linkTitle: "3"
+description: "Robert Jamieson's commentary on Exodus 3: Divine Appearance and Commission to Moses. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 3
+---
+
 # Exodus — Chapter 3
 
 [Ex 3:1-22](/bible/kjv/exodus/chapter-3). Divine Appearance and Commission to Moses.

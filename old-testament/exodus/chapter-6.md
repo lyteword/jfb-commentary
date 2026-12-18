@@ -1,3 +1,11 @@
+---
+title: "Exodus 6"
+linkTitle: "6"
+description: "Robert Jamieson's commentary on Exodus 6: Renewal of the Promise. The Genealogy of Moses. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 6
+---
+
 # Exodus — Chapter 6
 
 [Ex 6:1-13](/bible/kjv/exodus/chapter-6). Renewal of the Promise.
