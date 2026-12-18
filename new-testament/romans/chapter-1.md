@@ -1,3 +1,11 @@
+---
+title: "Romans 1"
+linkTitle: "1"
+description: "David Brown's commentary on Romans 1: Introduction. Why This Divinely Provided Righteousness Is Needed by All Men."
+author: "David Brown"
+weight: 2
+---
+
 # Romans — Chapter 1
 
 [Ro 1:1-17](/bible/kjv/romans/chapter-1). Introduction.

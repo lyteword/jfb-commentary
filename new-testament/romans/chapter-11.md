@@ -1,3 +1,11 @@
+---
+title: "Romans 11"
+linkTitle: "11"
+description: "David Brown's commentary on Romans 11: Same Subject Continued and Concluded—The Ultimate Inbringing of All Israel, to Be, with the Gentiles, One Kingdom."
+author: "David Brown"
+weight: 12
+---
+
 # Romans — Chapter 11
 
 [Ro 11:1-36](/bible/kjv/romans/chapter-11). Same Subject Continued and Concluded—The Ultimate Inbringing of All Israel, to Be, with the Gentiles, One Kingdom of God on the Earth.

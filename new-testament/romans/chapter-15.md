@@ -1,3 +1,11 @@
+---
+title: "Romans 15"
+linkTitle: "15"
+description: "David Brown's commentary on Romans 15: Same Subject Continued and Concluded. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 16
+---
+
 # Romans — Chapter 15
 
 [Ro 15:1-13](/bible/kjv/romans/chapter-15). Same Subject Continued and Concluded.

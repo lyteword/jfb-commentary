@@ -1,3 +1,11 @@
+---
+title: "Romans 16"
+linkTitle: "16"
+description: "David Brown's commentary on Romans 16: Conclusion, Embracing Sundry Salutations and Directions, and a Closing Prayer."
+author: "David Brown"
+weight: 17
+---
+
 # Romans — Chapter 16
 
 [Ro 16:1-27](/bible/kjv/romans/chapter-16). Conclusion, Embracing Sundry Salutations and Directions, and a Closing Prayer.

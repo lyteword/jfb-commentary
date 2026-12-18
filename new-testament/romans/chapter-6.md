@@ -1,3 +1,11 @@
+---
+title: "Romans 6"
+linkTitle: "6"
+description: "David Brown's commentary on Romans 6: The Bearing of Justification by Grace upon a Holy Life."
+author: "David Brown"
+weight: 7
+---
+
 # Romans — Chapter 6
 
 [Ro 6:1-11](/bible/kjv/romans/chapter-6). The Bearing of Justification by Grace upon a Holy Life.

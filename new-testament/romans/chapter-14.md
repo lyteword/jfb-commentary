@@ -1,3 +1,11 @@
+---
+title: "Romans 14"
+linkTitle: "14"
+description: "David Brown's commentary on Romans 14: Same Subject Continued—Christian Forbearance. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 15
+---
+
 # Romans — Chapter 14
 
 [Ro 14:1-23](/bible/kjv/romans/chapter-14). Same Subject Continued—Christian Forbearance.

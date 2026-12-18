@@ -1,3 +1,11 @@
+---
+title: "Romans 12"
+linkTitle: "12"
+description: "David Brown's commentary on Romans 12: Duties of Believers, General and Particular. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 13
+---
+
 # Romans — Chapter 12
 
 [Ro 12:1-21](/bible/kjv/romans/chapter-12). Duties of Believers, General and Particular.
