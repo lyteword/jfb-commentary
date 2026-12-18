@@ -1,3 +1,11 @@
+---
+title: "John 16"
+linkTitle: "16"
+description: "David Brown's commentary on John 16: Discourse at the Supper Table Concluded. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 17
+---
+
 # John — Chapter 16
 
 [Joh 16:1-33](/bible/kjv/john/chapter-16). Discourse at the Supper Table Concluded.

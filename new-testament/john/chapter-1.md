@@ -1,3 +1,11 @@
+---
+title: "John 1"
+linkTitle: "1"
+description: "David Brown's commentary on John 1: The Word Made Flesh. A Saying of the Baptist Confirmatory of This. Same Subject Continued."
+author: "David Brown"
+weight: 2
+---
+
 # John — Chapter 1
 
 [Joh 1:1-14](/bible/kjv/john/chapter-1). The Word Made Flesh.

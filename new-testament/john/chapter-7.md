@@ -1,3 +1,11 @@
+---
+title: "John 7"
+linkTitle: "7"
+description: "David Brown's commentary on John 7: Christ at the Feast of Tabernacles. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 8
+---
+
 # John — Chapter 7
 
 [Joh 7:1-53](/bible/kjv/john/chapter-7). Christ at the Feast of Tabernacles.

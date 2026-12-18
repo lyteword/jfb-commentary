@@ -1,3 +1,11 @@
+---
+title: "John 21"
+linkTitle: "21"
+description: "David Brown's commentary on John 21: Supplementary Particulars. Final Close of This Gospel."
+author: "David Brown"
+weight: 22
+---
+
 # John — Chapter 21
 
 [Joh 21:1-23](/bible/kjv/john/chapter-21). Supplementary Particulars.

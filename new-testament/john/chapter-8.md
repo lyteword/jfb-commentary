@@ -1,3 +1,11 @@
+---
+title: "John 8"
+linkTitle: "8"
+description: "David Brown's commentary on John 8: The Woman Taken in Adultery. Further Discourses of Jesus—Attempt to Stone Him."
+author: "David Brown"
+weight: 9
+---
+
 # John — Chapter 8
 
 [Joh 8:1-11](/bible/kjv/john/chapter-8). The Woman Taken in Adultery.

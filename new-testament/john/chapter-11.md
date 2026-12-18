@@ -1,3 +1,11 @@
+---
+title: "John 11"
+linkTitle: "11"
+description: "David Brown's commentary on John 11: Lazarus Raised from the Dead—The Consequences of This."
+author: "David Brown"
+weight: 12
+---
+
 # John — Chapter 11
 
 [Joh 11:1-46](/bible/kjv/john/chapter-11). Lazarus Raised from the Dead—The Consequences of This.

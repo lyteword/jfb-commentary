@@ -1,3 +1,11 @@
+---
+title: "John 10"
+linkTitle: "10"
+description: "David Brown's commentary on John 10: The Good Shepherd. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 11
+---
+
 # John — Chapter 10
 
 [Joh 10:1-21](/bible/kjv/john/chapter-10). The Good Shepherd.

@@ -1,3 +1,11 @@
+---
+title: "John 3"
+linkTitle: "3"
+description: "David Brown's commentary on John 3: Night Interview of Nicodemus with Jesus. Jesus in the Neighborhood of the Baptist—His Noble Testimony to His Master."
+author: "David Brown"
+weight: 4
+---
+
 # John — Chapter 3
 
 [Joh 3:1-21](/bible/kjv/john/chapter-3). Night Interview of Nicodemus with Jesus.

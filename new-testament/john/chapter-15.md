@@ -1,3 +1,11 @@
+---
+title: "John 15"
+linkTitle: "15"
+description: "David Brown's commentary on John 15: Discourse at the Supper Table Continued. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 16
+---
+
 # John — Chapter 15
 
 [Joh 15:1-27](/bible/kjv/john/chapter-15). Discourse at the Supper Table Continued.

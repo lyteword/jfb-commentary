@@ -1,3 +1,11 @@
+---
+title: "John 12"
+linkTitle: "12"
+description: "David Brown's commentary on John 12: The Anointing at Bethany. Christ's Triumphal Entry into Jerusalem."
+author: "David Brown"
+weight: 13
+---
+
 # John — Chapter 12
 
 [Joh 12:1-11](/bible/kjv/john/chapter-12). The Anointing at Bethany.

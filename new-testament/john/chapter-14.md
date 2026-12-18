@@ -1,3 +1,11 @@
+---
+title: "John 14"
+linkTitle: "14"
+description: "David Brown's commentary on John 14: Discourse at the Table, after Supper. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 15
+---
+
 # John — Chapter 14
 
 [Joh 14:1-31](/bible/kjv/john/chapter-14). Discourse at the Table, after Supper.
