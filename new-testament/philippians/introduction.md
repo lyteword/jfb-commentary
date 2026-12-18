@@ -1,7 +1,13 @@
-# Philippians — Introduction
+---
+title: "Philippians — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Philippians reviews the epistle's authenticity, the Philippian church's history, and Paul's warm gratitude from Rome."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Epistle of Paul the Apostle to the Philippians**  
-> *Commentary by A. R. Faussett*
+# Philippians — Introduction
 
 The internal evidence for the authenticity of this Epistle is strong. The style, manner of thought, and doctrine, accord with Paul's. The incidental allusions also establish his authorship. Paley [*Horæ Paulinæ,* ch. 7] instances the mention of the object of Epaphroditus' journey to Rome, the Philippian contribution to Paul's wants, Epaphroditus' sickness ([Php 1:7](/bible/kjv/philippians/chapter-1); [2:25-30](/bible/kjv/philippians/chapter-2); [4:10-18](/bible/kjv/philippians/chapter-4)), the fact that Timothy had been long with Paul at Philippi ([Php 1:1](/bible/kjv/philippians/chapter-1); [2:19](/bible/kjv/philippians/chapter-2)), the reference to his being a prisoner at Rome now for a long time ([Php 1:12-14](/bible/kjv/philippians/chapter-1); [2:17-28](/bible/kjv/philippians/chapter-2)), his willingness to die (compare [Php 1:23](/bible/kjv/philippians/chapter-1), with [2Co 5:8](/bible/kjv/2-corinthians/chapter-5)), the reference to the Philippians having *seen* his maltreatment at Philippi ([Php 1:29](/bible/kjv/philippians/chapter-1), [30](/bible/kjv/philippians/chapter-1); [2:1](/bible/kjv/philippians/chapter-2), [2](/bible/kjv/philippians/chapter-2)).
 

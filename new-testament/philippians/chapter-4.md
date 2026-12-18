@@ -1,3 +1,11 @@
+---
+title: "Philippians 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on Philippians 4: Exhortations: Thanks for the Supply from Philippi: Greeting; and Closing Benediction."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Philippians — Chapter 4
 
 [Php 4:1-23](/bible/kjv/philippians/chapter-4). Exhortations: Thanks for the Supply from Philippi: Greeting; and Closing Benediction.

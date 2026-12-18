@@ -1,3 +1,11 @@
+---
+title: "Philippians 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Philippians 1: Inscription. Thanksgiving and Prayers for the Flourishing Spiritual State of the Philippians."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Philippians — Chapter 1
 
 [Php 1:1-30](/bible/kjv/philippians/chapter-1). Inscription. Thanksgiving and Prayers for the Flourishing Spiritual State of the Philippians. His Own State at Rome, and the Result of His Imprisonment in Spreading the Gospel. Exhortation to Christian Consistency.
