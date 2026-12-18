@@ -1,3 +1,11 @@
+---
+title: "Ruth 1"
+linkTitle: "1"
+description: "Robert Jamieson's commentary on Ruth 1: Elimelech, Driven by Famine into Moab, Dies There. Naomi Returning Home, Ruth Accompanies Her."
+author: "Robert Jamieson"
+weight: 1
+---
+
 # Ruth — Chapter 1
 
 [Ru 1:1-5](/bible/kjv/ruth/chapter-1). Elimelech, Driven by Famine into Moab, Dies There.

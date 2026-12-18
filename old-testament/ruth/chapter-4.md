@@ -1,3 +1,11 @@
+---
+title: "Ruth 4"
+linkTitle: "4"
+description: "Robert Jamieson's commentary on Ruth 4: Boaz Calls into Judgment the Next Kinsman. He Refuses the Redemption. He Marries Ruth."
+author: "Robert Jamieson"
+weight: 4
+---
+
 # Ruth — Chapter 4
 
 [Ru 4:1-5](/bible/kjv/ruth/chapter-4). Boaz Calls into Judgment the Next Kinsman.
