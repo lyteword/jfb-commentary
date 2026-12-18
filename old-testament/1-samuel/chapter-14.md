@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 14"
+linkTitle: "14"
+description: "Robert Jamieson's commentary on 1 Samuel 14: Jonathan Miraculously Smites the Philistines' Garrison."
+author: "Robert Jamieson"
+weight: 14
+---
+
 # First Samuel — Chapter 14
 
 [1Sa 14:1-14](/bible/kjv/1-samuel/chapter-14). Jonathan Miraculously Smites the Philistines' Garrison.

@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 27"
+linkTitle: "27"
+description: "Robert Jamieson's commentary on 1 Samuel 27: Saul Hearing That David Was Fled to Gath, Seeks No More for Him. David Begs Ziklag of Achish."
+author: "Robert Jamieson"
+weight: 27
+---
+
 # First Samuel — Chapter 27
 
 [1Sa 27:1-4](/bible/kjv/1-samuel/chapter-27). Saul Hearing That David Was Fled to Gath, Seeks No More for Him.

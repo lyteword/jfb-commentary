@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 4"
+linkTitle: "4"
+description: "Robert Jamieson's commentary on 1 Samuel 4: Israel Overcome by the Philistines. Eli Hearing the Tidings."
+author: "Robert Jamieson"
+weight: 4
+---
+
 # First Samuel — Chapter 4
 
 [1Sa 4:1-11](/bible/kjv/1-samuel/chapter-4). Israel Overcome by the Philistines.

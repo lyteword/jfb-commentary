@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 12"
+linkTitle: "12"
+description: "Robert Jamieson's commentary on 1 Samuel 12: Samuel Testifies his Integrity. He Reproves the People for Ingratitude."
+author: "Robert Jamieson"
+weight: 12
+---
+
 # First Samuel — Chapter 12
 
 [1Sa 12:1-5](/bible/kjv/1-samuel/chapter-12). Samuel Testifies his Integrity.

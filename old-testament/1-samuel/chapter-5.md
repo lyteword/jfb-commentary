@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 5"
+linkTitle: "5"
+description: "Robert Jamieson's commentary on 1 Samuel 5: The Philistines Bring the Ark into the House of Dagon. Dagon Falls Down. The Philistines Are Smitten with Emerods."
+author: "Robert Jamieson"
+weight: 5
+---
+
 # First Samuel — Chapter 5
 
 [1Sa 5:1](/bible/kjv/1-samuel/chapter-5), [2](/bible/kjv/1-samuel/chapter-5). The Philistines Bring the Ark into the House of Dagon.

@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 18"
+linkTitle: "18"
+description: "Robert Jamieson's commentary on 1 Samuel 18: Jonathan Loves David. Saul Envies His Praise. Seeks to Kill Him."
+author: "Robert Jamieson"
+weight: 18
+---
+
 # First Samuel — Chapter 18
 
 [1Sa 18:1-4](/bible/kjv/1-samuel/chapter-18). Jonathan Loves David.

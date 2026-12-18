@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 8"
+linkTitle: "8"
+description: "Robert Jamieson's commentary on 1 Samuel 8: Occasioned by the Ill- Government of Samuel's Sons, the Israelites Ask a King."
+author: "Robert Jamieson"
+weight: 8
+---
+
 # First Samuel — Chapter 8
 
 [1Sa 8:1-18](/bible/kjv/1-samuel/chapter-8). Occasioned by the Ill- Government of Samuel's Sons, the Israelites Ask a King.

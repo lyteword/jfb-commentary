@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 22"
+linkTitle: "22"
+description: "Robert Jamieson's commentary on 1 Samuel 22: David's Kindred and Others Resort to Him at Adullam. Doeg Accuses Ahimelech."
+author: "Robert Jamieson"
+weight: 22
+---
+
 # First Samuel — Chapter 22
 
 [1Sa 22:1-8](/bible/kjv/1-samuel/chapter-22). David's Kindred and Others Resort to Him at Adullam.

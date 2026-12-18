@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 25"
+linkTitle: "25"
+description: "Robert Jamieson's commentary on 1 Samuel 25: Samuel Dies. The Churlish Answer Provokes Him. Abigail Pacifies Him."
+author: "Robert Jamieson"
+weight: 25
+---
+
 # First Samuel — Chapter 25
 
 [1Sa 25:1-9](/bible/kjv/1-samuel/chapter-25). Samuel Dies.

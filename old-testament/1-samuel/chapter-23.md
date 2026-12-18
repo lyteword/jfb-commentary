@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 23"
+linkTitle: "23"
+description: "Robert Jamieson's commentary on 1 Samuel 23: David Rescues Keilah. Saul's Coming, and Treachery of the Keilites. David Escapes to Ziph."
+author: "Robert Jamieson"
+weight: 23
+---
+
 # First Samuel — Chapter 23
 
 [1Sa 23:1-6](/bible/kjv/1-samuel/chapter-23). David Rescues Keilah.

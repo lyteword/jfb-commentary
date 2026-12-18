@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 6"
+linkTitle: "6"
+description: "Robert Jamieson's commentary on 1 Samuel 6: The Philistines Counsel How to Send Back the Ark."
+author: "Robert Jamieson"
+weight: 6
+---
+
 # First Samuel — Chapter 6
 
 [1Sa 6:1-9](/bible/kjv/1-samuel/chapter-6). The Philistines Counsel How to Send Back the Ark.

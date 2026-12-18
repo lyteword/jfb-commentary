@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 19"
+linkTitle: "19"
+description: "Robert Jamieson's commentary on 1 Samuel 19: Jonathan Discloses His Father's Purpose to Kill David. Saul's Malicious Rage Breaks Out against David."
+author: "Robert Jamieson"
+weight: 19
+---
+
 # First Samuel — Chapter 19
 
 [1Sa 19:1-7](/bible/kjv/1-samuel/chapter-19). Jonathan Discloses His Father's Purpose to Kill David.

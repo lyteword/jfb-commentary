@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 26"
+linkTitle: "26"
+description: "Robert Jamieson's commentary on 1 Samuel 26: Saul Comes to the Hill of Hachilah against David."
+author: "Robert Jamieson"
+weight: 26
+---
+
 # First Samuel — Chapter 26
 
 [1Sa 26:1-4](/bible/kjv/1-samuel/chapter-26). Saul Comes to the Hill of Hachilah against David.

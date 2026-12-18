@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 9"
+linkTitle: "9"
+description: "Robert Jamieson's commentary on 1 Samuel 9: Saul, Despairing to Find His Father's Asses, Comes to Samuel."
+author: "Robert Jamieson"
+weight: 9
+---
+
 # First Samuel — Chapter 9
 
 [1Sa 9:1-14](/bible/kjv/1-samuel/chapter-9). Saul, Despairing to Find His Father's Asses, Comes to Samuel.

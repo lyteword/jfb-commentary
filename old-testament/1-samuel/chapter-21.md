@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 21"
+linkTitle: "21"
+description: "Robert Jamieson's commentary on 1 Samuel 21: David, at Nob, Obtains of Ahimelech Hallowed Bread. He Takes Goliath's Sword."
+author: "Robert Jamieson"
+weight: 21
+---
+
 # First Samuel — Chapter 21
 
 [1Sa 21:1-7](/bible/kjv/1-samuel/chapter-21). David, at Nob, Obtains of Ahimelech Hallowed Bread.

@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 16"
+linkTitle: "16"
+description: "Robert Jamieson's commentary on 1 Samuel 16: Samuel Sent by God to Bethlehem. He Anoints David."
+author: "Robert Jamieson"
+weight: 16
+---
+
 # First Samuel — Chapter 16
 
 [1Sa 16:1-10](/bible/kjv/1-samuel/chapter-16). Samuel Sent by God to Bethlehem.
