@@ -1,3 +1,11 @@
+---
+title: "2 Kings 7"
+linkTitle: "7"
+description: "Robert Jamieson's commentary on 2 Kings 7: Elisha Prophesies Incredible Plenty in Samaria. The Unbelieving Lord Trodden to Death."
+author: "Robert Jamieson"
+weight: 7
+---
+
 # Second Kings — Chapter 7
 
 [2Ki 7:1-16](/bible/kjv/2-kings/chapter-7). Elisha Prophesies Incredible Plenty in Samaria.

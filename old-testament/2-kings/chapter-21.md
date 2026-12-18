@@ -1,3 +1,11 @@
+---
+title: "2 Kings 21"
+linkTitle: "21"
+description: "Robert Jamieson's commentary on 2 Kings 21: Manasseh's Wicked Reign, and Great Idolatry. Amon's Wicked Reign."
+author: "Robert Jamieson"
+weight: 21
+---
+
 # Second Kings — Chapter 21
 
 [2Ki 21:1-18](/bible/kjv/2-kings/chapter-21). Manasseh's Wicked Reign, and Great Idolatry.

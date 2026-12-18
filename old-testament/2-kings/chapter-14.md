@@ -1,3 +1,11 @@
+---
+title: "2 Kings 14"
+linkTitle: "14"
+description: "Robert Jamieson's commentary on 2 Kings 14: Amaziah's Good Reign over Judah. He Smites Edom. Joash Defeats Him."
+author: "Robert Jamieson"
+weight: 14
+---
+
 # Second Kings — Chapter 14
 
 [2Ki 14:1-6](/bible/kjv/2-kings/chapter-14). Amaziah's Good Reign over Judah.

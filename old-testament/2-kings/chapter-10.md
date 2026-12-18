@@ -1,3 +1,11 @@
+---
+title: "2 Kings 10"
+linkTitle: "10"
+description: "Robert Jamieson's commentary on 2 Kings 10: Jehu Causes Seventy of Ahab's Children to Be Beheaded. He Destroys the Worshippers of Baal."
+author: "Robert Jamieson"
+weight: 10
+---
+
 # Second Kings — Chapter 10
 
 [2Ki 10:1-17](/bible/kjv/2-kings/chapter-10). Jehu Causes Seventy of Ahab's Children to Be Beheaded.

@@ -1,3 +1,11 @@
+---
+title: "2 Kings 23"
+linkTitle: "23"
+description: "Robert Jamieson's commentary on 2 Kings 23: Josiah Causes the Law to Be Read. He Destroys Idolatry."
+author: "Robert Jamieson"
+weight: 23
+---
+
 # Second Kings — Chapter 23
 
 [2Ki 23:1-3](/bible/kjv/2-kings/chapter-23). Josiah Causes the Law to Be Read.

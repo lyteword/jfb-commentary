@@ -1,3 +1,11 @@
+---
+title: "2 Kings 18"
+linkTitle: "18"
+description: "Robert Jamieson's commentary on 2 Kings 18: Hezekiah's Good Reign. He Destroys Idolatry. Sennacherib Besieges Jerusalem."
+author: "Robert Jamieson"
+weight: 18
+---
+
 # Second Kings — Chapter 18
 
 [2Ki 18:1-3](/bible/kjv/2-kings/chapter-18). Hezekiah's Good Reign.

@@ -1,3 +1,11 @@
+---
+title: "2 Kings 6"
+linkTitle: "6"
+description: "Robert Jamieson's commentary on 2 Kings 6: Elisha Causes Iron to Swim. Discloses the King of Syria's Counsel. His Army Smitten with Blindness."
+author: "Robert Jamieson"
+weight: 6
+---
+
 # Second Kings — Chapter 6
 
 [2Ki 6:1-7](/bible/kjv/2-kings/chapter-6). Elisha Causes Iron to Swim.

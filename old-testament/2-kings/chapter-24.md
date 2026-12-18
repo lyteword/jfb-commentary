@@ -1,3 +1,11 @@
+---
+title: "2 Kings 24"
+linkTitle: "24"
+description: "Robert Jamieson's commentary on 2 Kings 24: Jehoiakim Procures His Own Ruin. Jehoiachin Succeeds Him. Jerusalem Taken."
+author: "Robert Jamieson"
+weight: 24
+---
+
 # Second Kings — Chapter 24
 
 [2Ki 24:1-7](/bible/kjv/2-kings/chapter-24). Jehoiakim Procures His Own Ruin.

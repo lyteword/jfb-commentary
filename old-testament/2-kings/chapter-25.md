@@ -1,3 +1,11 @@
+---
+title: "2 Kings 25"
+linkTitle: "25"
+description: "Robert Jamieson's commentary on 2 Kings 25: Jerusalem Again Besieged. Zedekiah Taken. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 25
+---
+
 # Second Kings — Chapter 25
 
 [2Ki 25:1-3](/bible/kjv/2-kings/chapter-25). Jerusalem Again Besieged.

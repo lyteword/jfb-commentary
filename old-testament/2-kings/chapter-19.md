@@ -1,3 +1,11 @@
+---
+title: "2 Kings 19"
+linkTitle: "19"
+description: "Robert Jamieson's commentary on 2 Kings 19: Hezekiah in Deep Affliction. Comforted by Isaiah. Sennacherib Sends a Blasphemous Letter to Hezekiah."
+author: "Robert Jamieson"
+weight: 19
+---
+
 # Second Kings — Chapter 19
 
 [2Ki 19:1-5](/bible/kjv/2-kings/chapter-19). Hezekiah in Deep Affliction.

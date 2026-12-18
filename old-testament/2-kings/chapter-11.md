@@ -1,3 +1,11 @@
+---
+title: "2 Kings 11"
+linkTitle: "11"
+description: "Robert Jamieson's commentary on 2 Kings 11: Jehoash Saved from Athaliah's Massacre. He Is Made King. Athaliah Slain."
+author: "Robert Jamieson"
+weight: 11
+---
+
 # Second Kings — Chapter 11
 
 [2Ki 11:1-3](/bible/kjv/2-kings/chapter-11). Jehoash Saved from Athaliah's Massacre.

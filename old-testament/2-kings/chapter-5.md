@@ -1,3 +1,11 @@
+---
+title: "2 Kings 5"
+linkTitle: "5"
+description: "Robert Jamieson's commentary on 2 Kings 5: Naaman's Leprosy. Elisha Sends Him to Jordan, and He Is Healed. Elisha Refuses Naaman's Gifts."
+author: "Robert Jamieson"
+weight: 5
+---
+
 # Second Kings — Chapter 5
 
 [2Ki 5:1-7](/bible/kjv/2-kings/chapter-5). Naaman's Leprosy.

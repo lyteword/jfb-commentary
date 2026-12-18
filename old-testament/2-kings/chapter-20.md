@@ -1,3 +1,11 @@
+---
+title: "2 Kings 20"
+linkTitle: "20"
+description: "Robert Jamieson's commentary on 2 Kings 20: Hezekiah's Life Lengthened. The Sun Goes Ten Degrees Backward."
+author: "Robert Jamieson"
+weight: 20
+---
+
 # Second Kings — Chapter 20
 
 [2Ki 20:1-7](/bible/kjv/2-kings/chapter-20). Hezekiah's Life Lengthened.

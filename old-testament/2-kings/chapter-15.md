@@ -1,3 +1,11 @@
+---
+title: "2 Kings 15"
+linkTitle: "15"
+description: "Robert Jamieson's commentary on 2 Kings 15: Azariah's Reign over Judah. Zechariah's Reign over Israel. Menahem's Reign."
+author: "Robert Jamieson"
+weight: 15
+---
+
 # Second Kings — Chapter 15
 
 [2Ki 15:1-7](/bible/kjv/2-kings/chapter-15). Azariah's Reign over Judah.

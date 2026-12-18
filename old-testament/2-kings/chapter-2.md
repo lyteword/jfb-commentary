@@ -1,3 +1,11 @@
+---
+title: "2 Kings 2"
+linkTitle: "2"
+description: "Robert Jamieson's commentary on 2 Kings 2: Elijah Divines Jordan. He Is Taken Up to Heaven in a Chariot of Fire. Elisha Heals the Waters."
+author: "Robert Jamieson"
+weight: 2
+---
+
 # Second Kings — Chapter 2
 
 [2Ki 2:1-10](/bible/kjv/2-kings/chapter-2). Elijah Divines Jordan.
