@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 33"
+linkTitle: "33"
+description: "Robert Jamieson's commentary on 2 Chronicles 33: Manasseh's Wicked Reign. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 33
+---
+
 # Second Chronicles — Chapter 33
 
 [2Ch 33:1-10](/bible/kjv/2-chronicles/chapter-33). Manasseh's Wicked Reign.

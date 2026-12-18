@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 7"
+linkTitle: "7"
+description: "Robert Jamieson's commentary on 2 Chronicles 7: God Gives Testimony to Solomon's Prayer; the People Worship. Solomon's Sacrifices."
+author: "Robert Jamieson"
+weight: 7
+---
+
 # Second Chronicles — Chapter 7
 
 [2Ch 7:1-3](/bible/kjv/2-chronicles/chapter-7). God Gives Testimony to Solomon's Prayer; the People Worship.

@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 22"
+linkTitle: "22"
+description: "Robert Jamieson's commentary on 2 Chronicles 22: Ahaziah Succeeding Jehoram, Reigns Wickedly."
+author: "Robert Jamieson"
+weight: 22
+---
+
 # Second Chronicles — Chapter 22
 
 [2Ch 22:1-9](/bible/kjv/2-chronicles/chapter-22). Ahaziah Succeeding Jehoram, Reigns Wickedly.

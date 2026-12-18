@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 3"
+linkTitle: "3"
+description: "Robert Jamieson's commentary on 2 Chronicles 3: Place and Time of Building the Temple. Measures and Ornaments of the House."
+author: "Robert Jamieson"
+weight: 3
+---
+
 # Second Chronicles — Chapter 3
 
 [2Ch 3:1](/bible/kjv/2-chronicles/chapter-3), [2](/bible/kjv/2-chronicles/chapter-3). Place and Time of Building the Temple.

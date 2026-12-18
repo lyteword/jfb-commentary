@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 1"
+linkTitle: "1"
+description: "Robert Jamieson's commentary on 2 Chronicles 1: Solemn Offering of Solomon at Gibeon. His Choice of Wisdom Is Blessed by God."
+author: "Robert Jamieson"
+weight: 1
+---
+
 # Second Chronicles — Chapter 1
 
 [2Ch 1:1-6](/bible/kjv/2-chronicles/chapter-1). Solemn Offering of Solomon at Gibeon.

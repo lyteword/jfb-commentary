@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 9"
+linkTitle: "9"
+description: "Robert Jamieson's commentary on 2 Chronicles 9: The Queen of Sheba Visits Solomon; She Admires His Wisdom and Magnificence."
+author: "Robert Jamieson"
+weight: 9
+---
+
 # Second Chronicles — Chapter 9
 
 [2Ch 9:1-12](/bible/kjv/2-chronicles/chapter-9). The Queen of Sheba Visits Solomon; She Admires His Wisdom and Magnificence.

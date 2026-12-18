@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 26"
+linkTitle: "26"
+description: "Robert Jamieson's commentary on 2 Chronicles 26: Uzziah Succeeds Amaziah and Reigns Well in the Days of Zechariah. His Buildings."
+author: "Robert Jamieson"
+weight: 26
+---
+
 # Second Chronicles — Chapter 26
 
 [2Ch 26:1-8](/bible/kjv/2-chronicles/chapter-26). Uzziah Succeeds Amaziah and Reigns Well in the Days of Zechariah.

@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 5"
+linkTitle: "5"
+description: "Robert Jamieson's commentary on 2 Chronicles 5: The Dedicated Treasures. Bringing Up of the Ark of the Covenant."
+author: "Robert Jamieson"
+weight: 5
+---
+
 # Second Chronicles — Chapter 5
 
 [2Ch 5:1](/bible/kjv/2-chronicles/chapter-5). The Dedicated Treasures.

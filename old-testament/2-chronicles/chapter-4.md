@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 4"
+linkTitle: "4"
+description: "Robert Jamieson's commentary on 2 Chronicles 4: Altar of Brass. Molten Sea. The Ten Lavers, Candlesticks, and Tables."
+author: "Robert Jamieson"
+weight: 4
+---
+
 # Second Chronicles — Chapter 4
 
 [2Ch 4:1](/bible/kjv/2-chronicles/chapter-4). Altar of Brass.

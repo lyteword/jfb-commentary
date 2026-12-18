@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 30"
+linkTitle: "30"
+description: "Robert Jamieson's commentary on 2 Chronicles 30: Hezekiah Proclaims a Passover. The Assembly Destroys the Altars of Idolatry."
+author: "Robert Jamieson"
+weight: 30
+---
+
 # Second Chronicles — Chapter 30
 
 [2Ch 30:1-12](/bible/kjv/2-chronicles/chapter-30). Hezekiah Proclaims a Passover.

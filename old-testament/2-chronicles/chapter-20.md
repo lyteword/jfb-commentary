@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 20"
+linkTitle: "20"
+description: "Robert Jamieson's commentary on 2 Chronicles 20: Jehoshaphat, Invaded by the Moabites, Proclaims a Fast. The Overthrow of His Enemies."
+author: "Robert Jamieson"
+weight: 20
+---
+
 # Second Chronicles — Chapter 20
 
 [2Ch 20:1-21](/bible/kjv/2-chronicles/chapter-20). Jehoshaphat, Invaded by the Moabites, Proclaims a Fast.

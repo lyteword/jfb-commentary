@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 12"
+linkTitle: "12"
+description: "Robert Jamieson's commentary on 2 Chronicles 12: Rehoboam, Forsaking God, Is Punished by Shishak. His Reign and Death."
+author: "Robert Jamieson"
+weight: 12
+---
+
 # Second Chronicles — Chapter 12
 
 [2Ch 12:1-12](/bible/kjv/2-chronicles/chapter-12). Rehoboam, Forsaking God, Is Punished by Shishak.

@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 13"
+linkTitle: "13"
+description: "Robert Jamieson's commentary on 2 Chronicles 13: Abijah, Succeeding, Makes War against Jeroboam, and Overcomes Him."
+author: "Robert Jamieson"
+weight: 13
+---
+
 # Second Chronicles — Chapter 13
 
 [2Ch 13:1-20](/bible/kjv/2-chronicles/chapter-13). Abijah, Succeeding, Makes War against Jeroboam, and Overcomes Him.

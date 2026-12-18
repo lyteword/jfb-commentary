@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 14"
+linkTitle: "14"
+description: "Robert Jamieson's commentary on 2 Chronicles 14: Asa Destroys Idolatry. Having Peace, He Strengthens His Kingdom with Forts and Armies."
+author: "Robert Jamieson"
+weight: 14
+---
+
 # Second Chronicles — Chapter 14
 
 [2Ch 14:1-5](/bible/kjv/2-chronicles/chapter-14). Asa Destroys Idolatry.

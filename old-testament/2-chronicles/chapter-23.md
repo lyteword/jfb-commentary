@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 23"
+linkTitle: "23"
+description: "Robert Jamieson's commentary on 2 Chronicles 23: Jehoiada Makes Joash King. Athaliah Slain. Jehoiada Restores the Worship of God, and Settles the King."
+author: "Robert Jamieson"
+weight: 23
+---
+
 # Second Chronicles — Chapter 23
 
 [2Ch 23:1-11](/bible/kjv/2-chronicles/chapter-23). Jehoiada Makes Joash King.

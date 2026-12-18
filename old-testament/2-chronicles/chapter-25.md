@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 25"
+linkTitle: "25"
+description: "Robert Jamieson's commentary on 2 Chronicles 25: Amaziah Begins to Reign Well. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 25
+---
+
 # Second Chronicles — Chapter 25
 
 [2Ch 25:1-4](/bible/kjv/2-chronicles/chapter-25). Amaziah Begins to Reign Well.
