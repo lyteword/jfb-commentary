@@ -1,3 +1,11 @@
+---
+title: "Matthew 21"
+linkTitle: "21"
+description: "David Brown's commentary on Matthew 21: Christ's Triumphal Entry into Jerusalem on the First Day of the Week. ( = Mr 11:1-11; Lu 19:29-40; Joh 12:12-19)."
+author: "David Brown"
+weight: 22
+---
+
 # Matthew — Chapter 21
 
 [Mt 21:1-9](/bible/kjv/matthew/chapter-21). Christ's Triumphal Entry into Jerusalem on the First Day of the Week. ( = [Mr 11:1-11](/bible/kjv/mark/chapter-11); [Lu 19:29-40](/bible/kjv/luke/chapter-19); [Joh 12:12-19](/bible/kjv/john/chapter-12)).

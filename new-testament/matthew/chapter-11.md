@@ -1,3 +1,11 @@
+---
+title: "Matthew 11"
+linkTitle: "11"
+description: "David Brown's commentary on Matthew 11: The Imprisoned Baptist's Message to His Master—The Reply, and Discourse, on the Departure of the Messengers, Regarding."
+author: "David Brown"
+weight: 12
+---
+
 # Matthew — Chapter 11
 
 [Mt 11:1-19](/bible/kjv/matthew/chapter-11). The Imprisoned Baptist's Message to His Master—The Reply, and Discourse, on the Departure of the Messengers, Regarding John and His Mission. ( = [Lu 7:18-35](/bible/kjv/luke/chapter-7)).

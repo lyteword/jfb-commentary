@@ -1,3 +1,11 @@
+---
+title: "Matthew 6"
+linkTitle: "6"
+description: "David Brown's commentary on Matthew 6: Further Illustration of the Righteousness of the Kingdom—Its Unostentatiousness."
+author: "David Brown"
+weight: 7
+---
+
 # Matthew — Chapter 6
 
 ## Sermon on the Mount—*continued.*

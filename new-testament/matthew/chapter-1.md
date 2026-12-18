@@ -1,3 +1,11 @@
+---
+title: "Matthew 1"
+linkTitle: "1"
+description: "David Brown's commentary on Matthew 1: Genealogy of Christ. ( = Lu 3:23-38). Birth of Christ."
+author: "David Brown"
+weight: 2
+---
+
 # Matthew — Chapter 1
 
 [Mt 1:1-17](/bible/kjv/matthew/chapter-1). Genealogy of Christ. ( = [Lu 3:23-38](/bible/kjv/luke/chapter-3)).

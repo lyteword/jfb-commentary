@@ -1,3 +1,11 @@
+---
+title: "Matthew 20"
+linkTitle: "20"
+description: "David Brown's commentary on Matthew 20: Parable of the Laborers in the Vineyard. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 21
+---
+
 # Matthew — Chapter 20
 
 [Mt 20:1-16](/bible/kjv/matthew/chapter-20). Parable of the Laborers in the Vineyard.

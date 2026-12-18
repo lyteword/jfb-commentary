@@ -1,3 +1,11 @@
+---
+title: "Matthew 19"
+linkTitle: "19"
+description: "David Brown's commentary on Matthew 19: Final Departure from Galilee—Divorce. ( = Mr 10:1-12; Lu 9:51)."
+author: "David Brown"
+weight: 20
+---
+
 # Matthew — Chapter 19
 
 [Mt 19:1-12](/bible/kjv/matthew/chapter-19). Final Departure from Galilee—Divorce. ( = [Mr 10:1-12](/bible/kjv/mark/chapter-10); [Lu 9:51](/bible/kjv/luke/chapter-9)).

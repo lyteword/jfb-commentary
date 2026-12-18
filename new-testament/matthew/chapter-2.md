@@ -1,3 +1,11 @@
+---
+title: "Matthew 2"
+linkTitle: "2"
+description: "David Brown's commentary on Matthew 2: Visit of the Magi to Jerusalem and Bethlehem. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 3
+---
+
 # Matthew — Chapter 2
 
 [Mt 2:1-12](/bible/kjv/matthew/chapter-2). Visit of the Magi to Jerusalem and Bethlehem.

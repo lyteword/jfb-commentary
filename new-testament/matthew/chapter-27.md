@@ -1,3 +1,11 @@
+---
+title: "Matthew 27"
+linkTitle: "27"
+description: "David Brown's commentary on Matthew 27: Jesus Led Away to Pilate—Remorse and Suicide of Judas. ( = Mr 15:1; Lu 23:1; Joh 18:28)."
+author: "David Brown"
+weight: 28
+---
+
 # Matthew — Chapter 27
 
 [Mt 27:1-10](/bible/kjv/matthew/chapter-27). Jesus Led Away to Pilate—Remorse and Suicide of Judas. ( = [Mr 15:1](/bible/kjv/mark/chapter-15); [Lu 23:1](/bible/kjv/luke/chapter-23); [Joh 18:28](/bible/kjv/john/chapter-18)).

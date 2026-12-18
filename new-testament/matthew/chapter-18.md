@@ -1,3 +1,11 @@
+---
+title: "Matthew 18"
+linkTitle: "18"
+description: "David Brown's commentary on Matthew 18: Strife among the Twelve Who Should Be Greatest in the Kingdom of Heaven, with Relative Teaching."
+author: "David Brown"
+weight: 19
+---
+
 # Matthew — Chapter 18
 
 [Mt 18:1-9](/bible/kjv/matthew/chapter-18). Strife among the Twelve Who Should Be Greatest in the Kingdom of Heaven, with Relative Teaching. ( = [Mr 9:33-50](/bible/kjv/mark/chapter-9); [Lu 9:46-50](/bible/kjv/luke/chapter-9)).

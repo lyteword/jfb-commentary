@@ -1,3 +1,11 @@
+---
+title: "Matthew 4"
+linkTitle: "4"
+description: "David Brown's commentary on Matthew 4: Temptation of Christ. ( = Mr 1:12, 13; Lu 4:1-13). Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 5
+---
+
 # Matthew — Chapter 4
 
 [Mt 4:1-11](/bible/kjv/matthew/chapter-4). Temptation of Christ. ( = [Mr 1:12](/bible/kjv/mark/chapter-1), [13](/bible/kjv/mark/chapter-1); [Lu 4:1-13](/bible/kjv/luke/chapter-4)).

@@ -1,3 +1,11 @@
+---
+title: "Matthew 5"
+linkTitle: "5"
+description: "David Brown's commentary on Matthew 5: The Beatitudes, and Their Bearing upon the World. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 6
+---
+
 # Matthew — Chapter 5
 
 ## Chapters 5–8: Sermon on the Mount

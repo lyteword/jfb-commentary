@@ -1,3 +1,11 @@
+---
+title: "Matthew 28"
+linkTitle: "28"
+description: "David Brown's commentary on Matthew 28: Glorious Angelic Announcement on the First Day of the Week, that Christ Is Risen—His Appearance to the Women—The."
+author: "David Brown"
+weight: 29
+---
+
 # Matthew — Chapter 28
 
 [Mt 28:1-15](/bible/kjv/matthew/chapter-28). Glorious Angelic Announcement on the First Day of the Week, that Christ Is Risen—His Appearance to the Women—The Guards Bribed to Give a False Account of the Resurrection. ( = [Mr 16:1-8](/bible/kjv/mark/chapter-16); [Lu 24:1-8](/bible/kjv/luke/chapter-24); [Joh 20:1](/bible/kjv/john/chapter-20)).

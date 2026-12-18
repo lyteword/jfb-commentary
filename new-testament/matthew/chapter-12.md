@@ -1,3 +1,11 @@
+---
+title: "Matthew 12"
+linkTitle: "12"
+description: "David Brown's commentary on Matthew 12: Plucking Corn Ears on the Sabbath Day. ( = Mr 2:23-28; Lu 6:1-5)."
+author: "David Brown"
+weight: 13
+---
+
 # Matthew — Chapter 12
 
 [Mt 12:1-8](/bible/kjv/matthew/chapter-12). Plucking Corn Ears on the Sabbath Day. ( = [Mr 2:23-28](/bible/kjv/mark/chapter-2); [Lu 6:1-5](/bible/kjv/luke/chapter-6)).

@@ -1,3 +1,11 @@
+---
+title: "Matthew 26"
+linkTitle: "26"
+description: "David Brown's commentary on Matthew 26: Christ's Final Announcement of his Death, as Now within Two Days, and the Simultaneous Conspiracy of the Jewish."
+author: "David Brown"
+weight: 27
+---
+
 # Matthew — Chapter 26
 
 [Mt 26:1-16](/bible/kjv/matthew/chapter-26). Christ's Final Announcement of his Death, as Now within Two Days, and the Simultaneous Conspiracy of the Jewish Authorities to Compass It—The Anointing at Bethany—Judas Agrees with the Chief Priests to Betray His Lord. ( = [Mr 14:1-11](/bible/kjv/mark/chapter-14); [Lu 22:1-6](/bible/kjv/luke/chapter-22); [Joh 12:1-11](/bible/kjv/john/chapter-12)).
