@@ -1,3 +1,11 @@
+---
+title: "Ephesians 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Ephesians 3: His Apostolic Office to Make Known the Mystery of Christ Revealed by the Spirit: Prayer that by the Same Spirit."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Ephesians — Chapter 3
 
 [Eph 3:1-21](/bible/kjv/ephesians/chapter-3). His Apostolic Office to Make Known the Mystery of Christ Revealed by the Spirit: Prayer that by the Same Spirit They May Comprehend the Vast Love of Christ: Doxology Ending This Division of the Epistle.

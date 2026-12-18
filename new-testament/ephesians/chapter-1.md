@@ -1,3 +1,11 @@
+---
+title: "Ephesians 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Ephesians 1: Inscription: Origin of the Church in the Father's Eternal Counsel, and the Son's Bloodshedding: The Sealing of It."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Ephesians — Chapter 1
 
 [Eph 1:1-23](/bible/kjv/ephesians/chapter-1). Inscription: Origin of the Church in the Father's Eternal Counsel, and the Son's Bloodshedding: The Sealing of It by the Spirit. Thanksgiving and Prayer that They May Fully Know God's Gracious Power in Christ towards the Saints.
