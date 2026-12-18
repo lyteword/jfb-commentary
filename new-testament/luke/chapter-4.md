@@ -1,3 +1,11 @@
+---
+title: "Luke 4"
+linkTitle: "4"
+description: "David Brown's commentary on Luke 4: Temptation of Christ. Jesus Entering on His Public Ministry, Makes a Circuit of Galilee—Rejection at Nazareth."
+author: "David Brown"
+weight: 5
+---
+
 # Luke — Chapter 4
 
 [Lu 4:1-13](/bible/kjv/luke/chapter-4). Temptation of Christ.

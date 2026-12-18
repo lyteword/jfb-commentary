@@ -1,3 +1,11 @@
+---
+title: "Luke 8"
+linkTitle: "8"
+description: "David Brown's commentary on Luke 8: A Galilean Circuit, with the Twelve and Certain Ministering Women. (In Luke only)."
+author: "David Brown"
+weight: 9
+---
+
 # Luke — Chapter 8
 
 [Lu 8:1-3](/bible/kjv/luke/chapter-8). A Galilean Circuit, with the Twelve and Certain Ministering Women. (In Luke only).

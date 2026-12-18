@@ -1,3 +1,11 @@
+---
+title: "Luke 6"
+linkTitle: "6"
+description: "David Brown's commentary on Luke 6: Plucking Corn-ears on the Sabbath. Withered Hand Healed. The Twelve Apostles Chosen—Gathering Multitudes—Glorious Healing."
+author: "David Brown"
+weight: 7
+---
+
 # Luke — Chapter 6
 
 [Lu 6:1-5](/bible/kjv/luke/chapter-6). Plucking Corn-ears on the Sabbath.

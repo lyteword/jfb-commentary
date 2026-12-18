@@ -1,3 +1,11 @@
+---
+title: "Luke 10"
+linkTitle: "10"
+description: "David Brown's commentary on Luke 10: Mission of the Seventy Disciples, and Their Return. Question of a Lawyer and Parable of the Good Samaritan."
+author: "David Brown"
+weight: 11
+---
+
 # Luke — Chapter 10
 
 [Lu 10:1-24](/bible/kjv/luke/chapter-10). Mission of the Seventy Disciples, and Their Return.

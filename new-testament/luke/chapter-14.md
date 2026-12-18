@@ -1,3 +1,11 @@
+---
+title: "Luke 14"
+linkTitle: "14"
+description: "David Brown's commentary on Luke 14: Healing of a Dropsical Man, and Manifold Teachings at a Sabbath Feast. Address to Great Multitudes Travelling with Him."
+author: "David Brown"
+weight: 15
+---
+
 # Luke — Chapter 14
 
 [Lu 14:1-24](/bible/kjv/luke/chapter-14). Healing of a Dropsical Man, and Manifold Teachings at a Sabbath Feast.

@@ -1,3 +1,11 @@
+---
+title: "Luke 13"
+linkTitle: "13"
+description: "David Brown's commentary on Luke 13: The Lesson, \"repent or Perish,\" Suggested by Two Recent Incidents, and Illustrated by the Parable of the Barren Fig Tree."
+author: "David Brown"
+weight: 14
+---
+
 # Luke — Chapter 13
 
 [Lu 13:1-9](/bible/kjv/luke/chapter-13). The Lesson, "repent or Perish," Suggested by Two Recent Incidents, and Illustrated by the Parable of the Barren Fig Tree.

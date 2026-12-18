@@ -1,3 +1,11 @@
+---
+title: "Luke 17"
+linkTitle: "17"
+description: "David Brown's commentary on Luke 17: Offenses—Faith—Humility. Ten Lepers Cleansed. Coming of the Kingdom of God and of the Son of Man."
+author: "David Brown"
+weight: 18
+---
+
 # Luke — Chapter 17
 
 [Lu 17:1-10](/bible/kjv/luke/chapter-17). Offenses—Faith—Humility.

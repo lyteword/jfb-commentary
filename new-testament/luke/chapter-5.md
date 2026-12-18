@@ -1,3 +1,11 @@
+---
+title: "Luke 5"
+linkTitle: "5"
+description: "David Brown's commentary on Luke 5: Miraculous Draught of Fishes—Call of Peter, James, and John. Leper Healed. Paralytic Healed."
+author: "David Brown"
+weight: 6
+---
+
 # Luke — Chapter 5
 
 [Lu 5:1-11](/bible/kjv/luke/chapter-5). Miraculous Draught of Fishes—Call of Peter, James, and John.

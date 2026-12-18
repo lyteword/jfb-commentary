@@ -1,3 +1,11 @@
+---
+title: "Luke 21"
+linkTitle: "21"
+description: "David Brown's commentary on Luke 21: The Widow's Two Mites. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 22
+---
+
 # Luke — Chapter 21
 
 [Lu 21:1-4](/bible/kjv/luke/chapter-21). The Widow's Two Mites.

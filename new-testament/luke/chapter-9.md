@@ -1,3 +1,11 @@
+---
+title: "Luke 9"
+linkTitle: "9"
+description: "David Brown's commentary on Luke 9: Mission of the Twelve Apostles. Herod Troubled at What He Hears of Christ Desires to See Him."
+author: "David Brown"
+weight: 10
+---
+
 # Luke — Chapter 9
 
 [Lu 9:1-6](/bible/kjv/luke/chapter-9). Mission of the Twelve Apostles.

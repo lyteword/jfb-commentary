@@ -1,3 +1,11 @@
+---
+title: "Luke 7"
+linkTitle: "7"
+description: "David Brown's commentary on Luke 7: Centurion's Servant Healed. Widow of Nain's Son Raised to Life. (In Luke only)."
+author: "David Brown"
+weight: 8
+---
+
 # Luke — Chapter 7
 
 [Lu 7:1-10](/bible/kjv/luke/chapter-7). Centurion's Servant Healed.

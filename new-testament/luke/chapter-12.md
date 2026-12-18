@@ -1,3 +1,11 @@
+---
+title: "Luke 12"
+linkTitle: "12"
+description: "David Brown's commentary on Luke 12: Warning against Hypocrisy. Covetousness—Watchfulness—Superiority to Earthly Ties."
+author: "David Brown"
+weight: 13
+---
+
 # Luke — Chapter 12
 
 [Lu 12:1-12](/bible/kjv/luke/chapter-12). Warning against Hypocrisy.

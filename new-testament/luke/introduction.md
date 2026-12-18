@@ -1,7 +1,13 @@
-# Luke — Introduction
+---
+title: "Luke — Introduction"
+linkTitle: "Intro"
+description: "David Brown's introduction to Luke examines the physician's authorship, date and place of writing, use of eyewitness sources, and universal scope."
+author: "David Brown"
+weight: 1
+toc: true
+---
 
-> **The Gospel According to Luke**  
-> *Commentary by David Brown*
+# Luke — Introduction
 
 The writer of this Gospel is universally allowed to have been Lucas (an abbreviated form of Lucanus, as Silas of Silvanus), though he is not expressly named either in the Gospel or in the Acts. From [Col 4:14](/bible/kjv/colossians/chapter-4) we learn that he was a "physician"; and by comparing that verse with [Col 4:10](/bible/kjv/colossians/chapter-4), [11](/bible/kjv/colossians/chapter-4)—in which the apostle enumerates all those of the circumcision who were then with him, but does not mention Luke, though he immediately afterwards sends a salutation from him—we gather that Luke was not a born Jew. Some have thought he was a freed-man (*libertinus*), as the Romans devolved the healing art on persons of this class and on their slaves, as an occupation beneath themselves. His intimate acquaintance with Jewish customs, and his facility in *Hebraic Greek,* seem to show that he was an early convert to the Jewish faith; and this is curiously confirmed by [Ac 21:27-29](/bible/kjv/acts/chapter-21), where we find the Jews enraged at Paul's supposed introduction of Greeks into the temple, because they had seen "Trophimus the Ephesian" with him; and as we know that Luke was with Paul on that occasion, it would seem that they had taken him for a Jew, as they made no mention of him. On the other hand, his fluency in classical *Greek* confirms his Gentile origin. The time when he joined Paul's company is clearly indicated in the Acts by his changing (at [Ac 16:10](/bible/kjv/acts/chapter-16)) from the third person singular ("he") to the first person plural ("we"). From that time he hardly ever left the apostle till near the period of his martyrdom ([2Ti 4:11](/bible/kjv/2-timothy/chapter-4)). Eusebius makes him a native of Antioch. If so, he would have every advantage for cultivating the literature of Greece and such medical knowledge as was then possessed. That he died a natural death is generally agreed among the ancients; Gregory Nazianzen alone affirming that he died a martyr.
 

@@ -1,3 +1,11 @@
+---
+title: "Luke 15"
+linkTitle: "15"
+description: "David Brown's commentary on Luke 15: Publicans and Sinners Welcomed by Christ—Three Parables to Explain This. 1. The Lost Sheep."
+author: "David Brown"
+weight: 16
+---
+
 # Luke — Chapter 15
 
 [Lu 15:1-32](/bible/kjv/luke/chapter-15). Publicans and Sinners Welcomed by Christ—Three Parables to Explain This.

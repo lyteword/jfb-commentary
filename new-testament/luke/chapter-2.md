@@ -1,3 +1,11 @@
+---
+title: "Luke 2"
+linkTitle: "2"
+description: "David Brown's commentary on Luke 2: Birth of Christ. Angelic Annunciation to the Shepherds—Their Visit to the Newborn Babe."
+author: "David Brown"
+weight: 3
+---
+
 # Luke — Chapter 2
 
 [Lu 2:1-7](/bible/kjv/luke/chapter-2). Birth of Christ.

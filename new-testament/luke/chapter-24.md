@@ -1,3 +1,11 @@
+---
+title: "Luke 24"
+linkTitle: "24"
+description: "David Brown's commentary on Luke 24: Angelic Announcement to the Women That Christ Is Risen—Peter's Visit to the Empty Sepulchre."
+author: "David Brown"
+weight: 25
+---
+
 # Luke — Chapter 24
 
 [Lu 24:1-12](/bible/kjv/luke/chapter-24). Angelic Announcement to the Women That Christ Is Risen—Peter's Visit to the Empty Sepulchre.
