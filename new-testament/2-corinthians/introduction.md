@@ -1,7 +1,13 @@
-# Second Corinthians — Introduction
+---
+title: "2 Corinthians — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to 2 Corinthians outlines Paul's reasons for writing from Macedonia, external testimonies, and the epistle's personal tone."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Second Epistle of Paul the Apostle to the Corinthians**  
-> *Commentary by A. R. Faussett*
+# Second Corinthians — Introduction
 
 The following reasons seem to have induced Paul to write this Second Epistle to the Corinthians: (1) That he might explain the reasons for his having deferred to pay them his promised visit, by taking Corinth as his way to Macedonia ([1Co 4:19](/bible/kjv/1-corinthians/chapter-4); [2Co 1:15](/bible/kjv/2-corinthians/chapter-1), [16](/bible/kjv/2-corinthians/chapter-1); compare [1Co 16:5](/bible/kjv/1-corinthians/chapter-16)); and so that he might set forth to them his apostolic walk in general ([2Co 1:12](/bible/kjv/2-corinthians/chapter-1), [24](/bible/kjv/2-corinthians/chapter-1); [6:3-13](/bible/kjv/2-corinthians/chapter-6); [7:2](/bible/kjv/2-corinthians/chapter-7)). (2) That he might commend their obedience in reference to the directions in his First Epistle, and at the same time direct them now to forgive the offender, as having been punished sufficiently ([2Co 2:1-11](/bible/kjv/2-corinthians/chapter-2); [7:6-16](/bible/kjv/2-corinthians/chapter-7)). (3) That he might urge them to collect for the poor saints at Jerusalem ([2Co 8:1-9](/bible/kjv/2-corinthians/chapter-8), [15](/bible/kjv/2-corinthians/chapter-8)). (4) That he might maintain his apostolic authority and reprove gainsayers.
 

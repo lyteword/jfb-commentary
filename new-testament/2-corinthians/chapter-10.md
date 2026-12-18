@@ -1,3 +1,11 @@
+---
+title: "2 Corinthians 10"
+linkTitle: "10"
+description: "A. R. Fausset's commentary on 2 Corinthians 10: He Vindicates His Apostolic Authority against Those Who Depreciated Him for His Personal Appearance."
+author: "A. R. Fausset"
+weight: 11
+---
+
 # Second Corinthians — Chapter 10
 
 [2Co 10:1-18](/bible/kjv/2-corinthians/chapter-10). He Vindicates His Apostolic Authority against Those Who Depreciated Him for His Personal Appearance. He Will Make His Power Felt When He Comes. He Boasts Not, as They, Beyond His Measure.

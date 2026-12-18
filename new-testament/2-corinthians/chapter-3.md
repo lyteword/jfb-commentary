@@ -1,3 +1,11 @@
+---
+title: "2 Corinthians 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on 2 Corinthians 3: The Sole Commendation He Needs to Prove God's Sanction of His Ministry He Has in His Corinthian Converts."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Second Corinthians — Chapter 3
 
 [2Co 3:1-18](/bible/kjv/2-corinthians/chapter-3). The Sole Commendation He Needs to Prove God's Sanction of His Ministry He Has in His Corinthian Converts: His Ministry Excels the Mosaic, as the Gospel of Life and Liberty Excels the Law of Condemnation.

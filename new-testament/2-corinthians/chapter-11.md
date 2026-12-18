@@ -1,3 +1,11 @@
+---
+title: "2 Corinthians 11"
+linkTitle: "11"
+description: "A. R. Fausset's commentary on 2 Corinthians 11: Through Jealousy over the Corinthians, Who Made More Account of the False Apostles Than of Him, He Is Obliged."
+author: "A. R. Fausset"
+weight: 12
+---
+
 # Second Corinthians — Chapter 11
 
 [2Co 11:1-33](/bible/kjv/2-corinthians/chapter-11). Through Jealousy over the Corinthians, Who Made More Account of the False Apostles Than of Him, He Is Obliged to Commend Himself as in Many Respects Superior.

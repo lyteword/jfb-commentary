@@ -1,3 +1,11 @@
+---
+title: "2 Corinthians 12"
+linkTitle: "12"
+description: "A. R. Fausset's commentary on 2 Corinthians 12: Revelations in Which He Might Glory: But He Rather Glories in Infirmities, as Calling Forth Christ's Power."
+author: "A. R. Fausset"
+weight: 13
+---
+
 # Second Corinthians — Chapter 12
 
 [2Co 12:1-21](/bible/kjv/2-corinthians/chapter-12). Revelations in Which He Might Glory: But He Rather Glories in Infirmities, as Calling Forth Christ's Power: Signs of His Apostleship: His Disinterestedness: Not That He Is Excusing Himself to Them; but He Does All for Their Good, lest He Should Find Them Not Such as He Desired, and So Should Have to Be Severe at His Coming.

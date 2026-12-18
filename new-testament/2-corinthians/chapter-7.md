@@ -1,3 +1,11 @@
+---
+title: "2 Corinthians 7"
+linkTitle: "7"
+description: "A. R. Fausset's commentary on 2 Corinthians 7: Self-Purification Their Duty Resulting from the Foregoing. His Love to Them, and Joy at the Good Effects."
+author: "A. R. Fausset"
+weight: 8
+---
+
 # Second Corinthians — Chapter 7
 
 [2Co 7:1-16](/bible/kjv/2-corinthians/chapter-7). Self-Purification Their Duty Resulting from the Foregoing. His Love to Them, and Joy at the Good Effects on Them of His Former Epistle, as Reported by Titus.

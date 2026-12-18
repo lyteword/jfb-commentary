@@ -1,3 +1,11 @@
+---
+title: "2 Corinthians 8"
+linkTitle: "8"
+description: "A. R. Fausset's commentary on 2 Corinthians 8: The Collection for the Saints; the Readiness of the Macedonians a Pattern to the Corinthians."
+author: "A. R. Fausset"
+weight: 9
+---
+
 # Second Corinthians — Chapter 8
 
 [2Co 8:1-24](/bible/kjv/2-corinthians/chapter-8). The Collection for the Saints; the Readiness of the Macedonians a Pattern to the Corinthians; Christ the Highest Pattern; Each Is to Give Willingly after His Ability; Titus and Two Others Are the Agents Accredited to Complete the Collection.

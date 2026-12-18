@@ -1,3 +1,11 @@
+---
+title: "2 Corinthians 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on 2 Corinthians 1: The Heading; Paul's Consolations in Recent Trials in Asia; His Sincerity towards the Corinthians."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Second Corinthians — Chapter 1
 
 [2Co 1:1-24](/bible/kjv/2-corinthians/chapter-1). The Heading; Paul's Consolations in Recent Trials in Asia; His Sincerity towards the Corinthians; Explanation of His Not Having Visited Them as He Had Purposed.
