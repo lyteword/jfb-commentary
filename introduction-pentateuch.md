@@ -1,3 +1,12 @@
+---
+title: "Introduction to the Pentateuch and Historical Books"
+linkTitle: "Pentateuch & Historical Books"
+description: "Robert Jamieson's general introduction to the Pentateuch and Old Testament historical books, examining Mosaic authorship, unity, and historical reliability."
+author: "Robert Jamieson"
+weight: 1
+toc: true
+---
+
 # Introduction to the Pentateuch and Historical Books
 
 *By Robert Jamieson*

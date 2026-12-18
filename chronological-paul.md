@@ -1,3 +1,12 @@
+---
+title: "Chronological Table of the Events of the Life of Paul"
+linkTitle: "Life of Paul"
+description: "David Brown's chronological table of the Apostle Paul's life and missionary journeys, aligning key dates and events with Acts and the New Testament epistles."
+author: "David Brown"
+weight: 7
+toc: true
+---
+
 # Chronological Table of the Events of the Life of Paul
 
 *By David Brown*
