@@ -1,3 +1,11 @@
+---
+title: "Micah 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Micah 1: God's Wrath against Samaria and Judah; the Former Is to Be Overthrown; Such Judgments in Prospect Call for Mourning."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Micah — Chapter 1
 
 [Mic 1:1-16](/bible/kjv/micah/chapter-1). God's Wrath against Samaria and Judah; the Former Is to Be Overthrown; Such Judgments in Prospect Call for Mourning.

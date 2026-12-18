@@ -1,3 +1,11 @@
+---
+title: "Micah 7"
+linkTitle: "7"
+description: "A. R. Fausset's commentary on Micah 7: The Universality of the Corruption; the Chosen Remnant, Driven from Every Human Confidence, Turns to God."
+author: "A. R. Fausset"
+weight: 8
+---
+
 # Micah — Chapter 7
 
 [Mic 7:1-20](/bible/kjv/micah/chapter-7). The Universality of the Corruption; the Chosen Remnant, Driven from Every Human Confidence, Turns to God; Triumphs by Faith over Her Enemies; Is Comforted by God's Promises in Answer to Prayer, and by the Confusion of Her Enemies, and So Breaks Forth into Praises of God's Character.

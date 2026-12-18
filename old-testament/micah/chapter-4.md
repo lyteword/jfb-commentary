@@ -1,3 +1,11 @@
+---
+title: "Micah 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on Micah 4: Transition to the Glory, Peace, Kingdom, and Victory of Zion."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Micah — Chapter 4
 
 [Mic 4:1-13](/bible/kjv/micah/chapter-4). Transition to the Glory, Peace, Kingdom, and Victory of Zion.

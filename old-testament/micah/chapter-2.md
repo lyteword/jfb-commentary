@@ -1,3 +1,11 @@
+---
+title: "Micah 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Micah 2: Denunciation of the Evils Prevalent: The People's Unwillingness to Hear the Truth: Their Expulsion From the Land."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Micah — Chapter 2
 
 [Mic 2:1-13](/bible/kjv/micah/chapter-2). Denunciation of the Evils Prevalent: The People's Unwillingness to Hear the Truth: Their Expulsion From the Land the Fitting Fruit of Their Sin: Yet Judah and Israel Are Hereafter to Be Restored.

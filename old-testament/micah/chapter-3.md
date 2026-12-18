@@ -1,3 +1,11 @@
+---
+title: "Micah 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Micah 3: The Sins of the Princes, Prophets, and Priests: The Consequent Desolation of Zion."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Micah — Chapter 3
 
 [Mic 3:1-12](/bible/kjv/micah/chapter-3). The Sins of the Princes, Prophets, and Priests: The Consequent Desolation of Zion.
