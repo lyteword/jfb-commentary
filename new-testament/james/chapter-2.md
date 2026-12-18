@@ -1,3 +1,11 @@
+---
+title: "James 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on James 2: The Sin of Respect of Persons: Dead, Unworking Faith Saves No Man."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # James — Chapter 2
 
 [Jas 2:1-26](/bible/kjv/james/chapter-2). The Sin of Respect of Persons: Dead, Unworking Faith Saves No Man.

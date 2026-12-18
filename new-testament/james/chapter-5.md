@@ -1,3 +1,11 @@
+---
+title: "James 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on James 5: Woes Coming on the Wicked Rich: Believers Should Be Patient unto the Lord's Coming: Various Exhortations."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # James — Chapter 5
 
 [Jas 5:1-20](/bible/kjv/james/chapter-5). Woes Coming on the Wicked Rich: Believers Should Be Patient unto the Lord's Coming: Various Exhortations.

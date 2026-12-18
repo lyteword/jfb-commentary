@@ -1,3 +1,11 @@
+---
+title: "James 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on James 3: Danger of Eagerness to Teach, and of an Unbridled Tongue: True Wisdom Shown by Uncontentious Meekness."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # James — Chapter 3
 
 [Jas 3:1-18](/bible/kjv/james/chapter-3). Danger of Eagerness to Teach, and of an Unbridled Tongue: True Wisdom Shown by Uncontentious Meekness.
