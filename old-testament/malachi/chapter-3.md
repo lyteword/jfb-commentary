@@ -1,3 +1,11 @@
+---
+title: "Malachi 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Malachi 3: Messiah's Coming, Preceded by His Forerunner, to Punish the Guilty for Various Sins, and to Reward Those Who Fear God."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Malachi — Chapter 3
 
 [Mal 3:1-18](/bible/kjv/malachi/chapter-3). Messiah's Coming, Preceded by His Forerunner, to Punish the Guilty for Various Sins, and to Reward Those Who Fear God.
