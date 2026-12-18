@@ -1,7 +1,13 @@
-# Second Timothy — Introduction
+---
+title: "2 Timothy — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to 2 Timothy traces Paul's second Roman imprisonment, the date of his final letter, and his parting charge to Timothy."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Second Epistle of Paul the Apostle to Timothy**  
-> *Commentary by A. R. Faussett*
+# Second Timothy — Introduction
 
 Place of Writing.—Paul, in the interval between his first and second imprisonment, after having written First Timothy from Macedonia or Corinth [Birks] (if we are to adopt the opinion that First Timothy was written after his first imprisonment), returned to Ephesus, as he intended, by way of *Troas,* where he left the books, &c. (mentioned in [2Ti 4:13](/bible/kjv/2-timothy/chapter-4)), with Carpus. From Ephesus he went to Crete for a short visit and returned, and then wrote to Titus. Next he went by Miletus to Corinth ([2Ti 4:20](/bible/kjv/2-timothy/chapter-4)), and thence to Nicopolis ([Tit 3:12](/bible/kjv/titus/chapter-3)), whence he proceeded to Rome. From his prison there he wrote the Second Epistle to Timothy, shortly before his martyrdom. It is not certain where Timothy was at this time. Some of the internal evidences favor the view of his having been then at Ephesus; thus the salutation of Priscilla and Aquila, who generally resided there ([2Ti 4:19](/bible/kjv/2-timothy/chapter-4)); also that of the household of Onesiphorus, who is stated in [2Ti 1:16-18](/bible/kjv/2-timothy/chapter-1) to have ministered to Paul *at Ephesus,* a circumstance implying his residence there. Also, the Hymenæus of [2Ti 2:17](/bible/kjv/2-timothy/chapter-2) seems to be the same as the Hymenæus at Ephesus ([1Ti 1:20](/bible/kjv/1-timothy/chapter-1)); and probably "Alexander the coppersmith" ([2Ti 4:14](/bible/kjv/2-timothy/chapter-4)) is the same as the Alexander joined with Hymenæus ([1Ti 1:20](/bible/kjv/1-timothy/chapter-1)), and possibly the same as the Alexander put forward by the Jews to clear themselves, not to befriend Paul, at the riot in *Ephesus* ([Ac 19:33](/bible/kjv/acts/chapter-19), [34](/bible/kjv/acts/chapter-19)). The difficulty is, on this supposition, how to account for [2Ti 4:12](/bible/kjv/2-timothy/chapter-4), [20](/bible/kjv/2-timothy/chapter-4): if Timothy was at Ephesus, why did he need to be told that *Paul had sent Tychicus to Ephesus?* or that *Paul had left Trophimus, himself an Ephesian* ([Ac 21:29](/bible/kjv/acts/chapter-21)), *sick at Miletus,* which was only thirty miles from Ephesus? However, see on [2Ti 4:12](/bible/kjv/2-timothy/chapter-4); [2Ti 4:20](/bible/kjv/2-timothy/chapter-4). Troas lay on the road to Rome from either Ephesus or Pontus, so that [2Ti 4:13](/bible/kjv/2-timothy/chapter-4) will accord with the theory of either Ephesus or any other place in the northwest of Asia Minor, being Timothy's place of sojourn at the time. Probably, he had the general superintendence of the Pauline churches in Asia Minor, in accordance with his mission combining the office of *evangelist,* or *itinerant missionary,* with that of *presiding overseer.* Ephesus was probably his headquarters.
 

@@ -1,3 +1,11 @@
+---
+title: "2 Timothy 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on 2 Timothy 4: Solemn Charge to Timothy to Do His Duty Zealously, for Times of Apostasy Are at Hand, and the Apostle Is near."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Second Timothy — Chapter 4
 
 [2Ti 4:1-22](/bible/kjv/2-timothy/chapter-4). Solemn Charge to Timothy to Do His Duty Zealously, for Times of Apostasy Are at Hand, and the Apostle Is near His Triumphant End: Requests Him to Come and Bring Mark with Him to Rome, as Luke Alone Is with Him, the Others Having Gone: Also His Cloak and Parchments: Warns Him against Alexander: Tells What Befell Him at His First Defense: Greetings: Benediction.
