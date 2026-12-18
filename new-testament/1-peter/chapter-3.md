@@ -1,3 +1,11 @@
+---
+title: "1 Peter 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on 1 Peter 3: Relative Duties of Husbands and Wives: Exhortations to Love and Forbearance: Right Conduct under Persecutions."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # First Peter — Chapter 3
 
 [1Pe 3:1-22](/bible/kjv/1-peter/chapter-3). Relative Duties of Husbands and Wives: Exhortations to Love and Forbearance: Right Conduct under Persecutions for Righteousness' Sake, after Christ's Example, Whose Death Resulted in Quickening to Us through His Being Quickened Again, of Which Baptism Is the Sacramental Seal.
