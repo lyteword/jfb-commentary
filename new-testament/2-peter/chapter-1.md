@@ -1,3 +1,11 @@
+---
+title: "2 Peter 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on 2 Peter 1: Address: Exhortation to All Graces, as God Has Given Us, in the Knowledge of Christ, All Things Pertaining to Life."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Second Peter — Chapter 1
 
 [2Pe 1:1-21](/bible/kjv/2-peter/chapter-1). Address: Exhortation to All Graces, as God Has Given Us, in the Knowledge of Christ, All Things Pertaining to Life: Confirmed by the Testimony of Apostles, and Also Prophets, to the Power and Coming of Christ.

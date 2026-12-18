@@ -1,3 +1,11 @@
+---
+title: "2 Peter 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on 2 Peter 3: Sureness of Christ's Coming, and Its Accompaniments, Declared in Opposition to Scoffers about to Arise."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Second Peter — Chapter 3
 
 [2Pe 3:1-18](/bible/kjv/2-peter/chapter-3). Sureness of Christ's Coming, and Its Accompaniments, Declared in Opposition to Scoffers about to Arise. God's Long Suffering a Motive to Repentance, as Paul's Epistles Set Forth; Concluding Exhortation to Growth in the Knowledge of Christ.

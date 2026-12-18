@@ -1,7 +1,13 @@
-# Second Peter — Introduction
+---
+title: "2 Peter — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to 2 Peter examines internal and patristic evidence for its authenticity, style compared with 1 Peter, and late date."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Second Epistle General of Peter**  
-> *Commentary by A. R. Faussett*
+# Second Peter — Introduction
 
 Authenticity and genuineness.—If not a gross imposture, *its own internal witness* is unequivocal in its favor. It has *Peter's* name and apostleship in its heading: not only his surname, but his original name *Simon,* or *Simeon,* he thus, at the close of his life, reminding his readers who he originally was before his call. Again, in [2Pe 1:16-18](/bible/kjv/2-peter/chapter-1), he mentions *his presence at the Transfiguration,* and *Christ's prophecy of his death!* and in [2Pe 3:15](/bible/kjv/2-peter/chapter-3), *his brotherhood with Paul.* Again, in [2Pe 3:1](/bible/kjv/2-peter/chapter-3), the author speaks of himself as author of the former Epistle: it is, moreover, addressed so as to *include* (but not to be restricted to) the same persons as the first, whom he presupposes to be acquainted with the writings of Paul, by that time recognized as "Scripture" ([2Pe 3:15](/bible/kjv/2-peter/chapter-3), "the long-suffering of God," compare [Ro 2:4](/bible/kjv/romans/chapter-2)). This necessarily implies a *late date,* when Paul's Epistles (including Romans) already had become generally diffused and accepted as Scripture in the Church. The Church of the fourth century had, besides the testimony which we have of the *doubts* of the earlier Christians, other external evidence which we have not, and which, doubtless, under God's overruling providence, caused them to accept it. It is hard to understand how a book palpably false (as it would be if Peter be not the author) could have been accepted in the Canon as finally established in the Councils of Laodicea, A.D. 360 (if the fifty-ninth article be genuine), Hippo, and Carthage in the fourth century (393 and 397). The whole tone and spirit of the Epistle disprove its being an imposture. He writes as one not speaking of himself, but *moved by the Holy Ghost* ([2Pe 1:21](/bible/kjv/2-peter/chapter-1)). An attempt at such a fraud in the first ages would have brought only shame and suffering, alike from Christians and heathen, on the perpetrator: there was then *no temptation to pious frauds* as in later times. That it must have been written in the earliest age is plain from the *wide gulf in style* which separates it and the other New Testament Scriptures from even the earliest and best of the post-apostolic period. Daille well says, "God has allowed a fosse to be drawn by human weakness around the sacred canon to protect it from all invasion."
 

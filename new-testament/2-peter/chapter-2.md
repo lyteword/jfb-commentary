@@ -1,3 +1,11 @@
+---
+title: "2 Peter 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on 2 Peter 2: False Teachers to Arise: Them Bad Practices and Sure Destruction, from Which the Godly Shall Be Delivered, as Lot Was."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Second Peter — Chapter 2
 
 [2Pe 2:1-22](/bible/kjv/2-peter/chapter-2). False Teachers to Arise: Them Bad Practices and Sure Destruction, from Which the Godly Shall Be Delivered, as Lot Was.
