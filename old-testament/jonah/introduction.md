@@ -1,7 +1,13 @@
-# Jonah — Introduction
+---
+title: "Jonah — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Jonah defends the historical reality of Jonah's mission to Nineveh, his miraculous deliverance, and typological meaning."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Book of Jonah**  
-> *Commentary by A. R. Faussett*
+# Jonah — Introduction
 
 Jonah was the son of Amittai, of Gath-hepher in Zebulun (called Gittah-hepher in [Jos 19:10-13](/bible/kjv/joshua/chapter-19)), so that he belonged to the kingdom of the ten tribes, not to Judah. His date is to be gathered from [2Ki 14:25-27](/bible/kjv/2-kings/chapter-14), "He (Jeroboam II) restored the coast of Israel from the entering of Hamath unto the sea of the plain, according to the word of the Lord God of Israel, which He spake by the hand of His servant Jonah, the son of Amittai, the prophet, which was of Gath-hepher. For the Lord saw the affliction of Israel, that it was very bitter: for there was not any shut up, nor any left, nor any helper for Israel. And the Lord said not that He would blot out the name of Israel from under heaven: but He saved them by the hand of Jeroboam the son of Joash." Now as this prophecy of Jonah was given at a time when Israel was at the lowest point of depression, when "there was not any shut up or left," that is, confined or left at large, none to act as a helper for Israel, it cannot have been given in Jeroboam's reign, which was marked by prosperity, for in it Syria was worsted in fulfilment of the prophecy, and Israel raised to its former "greatness." It must have been, therefore, in the early part of the reign of Joash, Jeroboam's father, who had found Israel in subjection to Syria, but had raised it by victories which were followed up so successfully by Jeroboam. Thus Jonah was the earliest of the prophets, and close upon Elisha, who died in Joash's reign, having just before his death given a token prophetical of the thrice defeat of Syria ([2Ki 13:14-21](/bible/kjv/2-kings/chapter-13)). Hosea and Amos prophesied also in the reign of Jeroboam II, but towards the closing part of his forty-one years' reign. The transactions in the Book of Jonah probably occurred in the latter part of his life; if so, the book is not much older than part of the writings of Hosea and Amos. The use of the third person is no argument against Jonah himself being the writer: for the sacred writers in mentioning themselves do so in the third person (compare [Joh 19:26](/bible/kjv/john/chapter-19)). Nor is the use of the past tense ([Jon 3:3](/bible/kjv/jonah/chapter-3), "Now Nineveh *was* an exceeding great city") a proof that Nineveh's greatness was past when the Book of Jonah was being written; it is simply used to carry on the negative uniformly,—"the word of the Lord *came* to Jonah … so Jonah *arose* … now Nineveh *was,*" &c. ([Jon 1:1](/bible/kjv/jonah/chapter-1); [3:3](/bible/kjv/jonah/chapter-3)). The mention of its *greatness* proves rather that the book was written at an early date, *before* the Israelites had that intimate knowledge of it which they must have had soon afterwards through frequent Assyrian inroads.
 

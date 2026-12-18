@@ -1,3 +1,11 @@
+---
+title: "Jonah 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Jonah 1: Jonah's Commission to Nineveh, Flight, Punishment, and Preservation by Miracle."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Jonah — Chapter 1
 
 [Jon 1:1-17](/bible/kjv/jonah/chapter-1). Jonah's Commission to Nineveh, Flight, Punishment, and Preservation by Miracle.

@@ -1,3 +1,11 @@
+---
+title: "Jonah 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on Jonah 4: Jonah Frets at God's Mercy to Nineveh: Is Reproved by the Type of a Gourd."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Jonah — Chapter 4
 
 [Jon 4:1-11](/bible/kjv/jonah/chapter-4). Jonah Frets at God's Mercy to Nineveh: Is Reproved by the Type of a Gourd.

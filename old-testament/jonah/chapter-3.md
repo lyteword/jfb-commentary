@@ -1,3 +1,11 @@
+---
+title: "Jonah 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Jonah 3: Jonah's Second Commission to Nineveh: The Ninevites Repent of Their Evil Way: So God Repents of the Evil Threatened."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Jonah — Chapter 3
 
 [Jon 3:1-10](/bible/kjv/jonah/chapter-3). Jonah's Second Commission to Nineveh: The Ninevites Repent of Their Evil Way: So God Repents of the Evil Threatened.
