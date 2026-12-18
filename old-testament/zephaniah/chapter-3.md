@@ -1,3 +1,11 @@
+---
+title: "Zephaniah 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Zephaniah 3: Resumption of the Denunciation of Jerusalem, as Being Unreformed by the Punishment of Other Nations: After."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Zephaniah — Chapter 3
 
 [Zep 3:1-20](/bible/kjv/zephaniah/chapter-3). Resumption of the Denunciation of Jerusalem, as Being Unreformed by the Punishment of Other Nations: After Her Chastisement Jehovah Will Interpose for Her against Her Foes; His Worship Shall Flourish in All Lands, Beginning at Jerusalem, Where He Shall Be in the Midst of His People, and Shall Make Them a Praise in All the Earth.
