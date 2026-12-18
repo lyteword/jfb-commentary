@@ -1,3 +1,11 @@
+---
+title: "Ecclesiastes 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on Ecclesiastes 5: From vanity connected with kings, he passes to vanities (Ec 5:7) which may be fallen into in serving the King."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # Ecclesiastes — Chapter 5
 
 [Ec 5:1-20](/bible/kjv/ecclesiastes/chapter-5).

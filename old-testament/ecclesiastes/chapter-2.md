@@ -1,3 +1,11 @@
+---
+title: "Ecclesiastes 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Ecclesiastes 2: He next tries pleasure and luxury, retaining however, his worldly \"wisdom\" (Ec 3:9), but all proves \"vanity\"."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Ecclesiastes — Chapter 2
 
 [Ec 2:1-26](/bible/kjv/ecclesiastes/chapter-2).

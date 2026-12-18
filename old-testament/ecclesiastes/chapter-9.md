@@ -1,3 +1,11 @@
+---
+title: "Ecclesiastes 9"
+linkTitle: "9"
+description: "A. R. Fausset's commentary on Ecclesiastes 9: declare—rather, explore; the result of my exploring is this, that \"the righteous, etc., are in the hand of God."
+author: "A. R. Fausset"
+weight: 10
+---
+
 # Ecclesiastes — Chapter 9
 
 [Ec 9:1-18](/bible/kjv/ecclesiastes/chapter-9).

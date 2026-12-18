@@ -1,3 +1,11 @@
+---
+title: "Ecclesiastes 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Ecclesiastes 1: Introduction. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Ecclesiastes — Chapter 1
 
 [Ec 1:1-18](/bible/kjv/ecclesiastes/chapter-1). Introduction.

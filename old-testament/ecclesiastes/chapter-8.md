@@ -1,3 +1,11 @@
+---
+title: "Ecclesiastes 8"
+linkTitle: "8"
+description: "A. R. Fausset's commentary on Ecclesiastes 8: Praise of true wisdom continued (Ec 7:11, etc.). \"Who\" is to be accounted \"equal to the wise man? … Who (like."
+author: "A. R. Fausset"
+weight: 9
+---
+
 # Ecclesiastes — Chapter 8
 
 [Ec 8:1-17](/bible/kjv/ecclesiastes/chapter-8).
