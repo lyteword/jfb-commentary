@@ -1,3 +1,11 @@
+---
+title: "Zechariah 6"
+linkTitle: "6"
+description: "A. R. Fausset's commentary on Zechariah 6: Eighth Vision. The Four Chariots. Ninth Vision. The Crowning of Joshua."
+author: "A. R. Fausset"
+weight: 7
+---
+
 # Zechariah — Chapter 6
 
 [Zec 6:1-8](/bible/kjv/zechariah/chapter-6). Eighth Vision. The Four Chariots.

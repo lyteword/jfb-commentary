@@ -1,3 +1,11 @@
+---
+title: "1 Kings 22"
+linkTitle: "22"
+description: "Robert Jamieson's commentary on 1 Kings 22: Ahab Slain at Ramoth-gilead. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 22
+---
+
 # First Kings — Chapter 22
 
 [1Ki 22:1-36](/bible/kjv/1-kings/chapter-22). Ahab Slain at Ramoth-gilead.

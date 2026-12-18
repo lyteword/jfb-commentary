@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 14"
+linkTitle: "14"
+description: "Robert Jamieson's commentary on 1 Chronicles 14: Hiram's Kindness to David; David's Felicity. His Wives. His Victories over the Philistines."
+author: "Robert Jamieson"
+weight: 14
+---
+
 # First Chronicles — Chapter 14
 
 [1Ch 14:1](/bible/kjv/1-chronicles/chapter-14), [2](/bible/kjv/1-chronicles/chapter-14). Hiram's Kindness to David; David's Felicity.

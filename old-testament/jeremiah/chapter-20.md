@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 20"
+linkTitle: "20"
+description: "A. R. Fausset's commentary on Jeremiah 20: Jeremiah's Incarceration by Pashur, the Principal Officer of the Temple, for Prophesying within Its Precincts."
+author: "A. R. Fausset"
+weight: 21
+---
+
 # Jeremiah — Chapter 20
 
 [Jer 20:1-18](/bible/kjv/jeremiah/chapter-20). Jeremiah's Incarceration by Pashur, the Principal Officer of the Temple, for Prophesying within Its Precincts; His Renewed Predictions against the City, &c., ON His Liberation.

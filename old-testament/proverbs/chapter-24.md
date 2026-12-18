@@ -1,3 +1,11 @@
+---
+title: "Proverbs 24"
+linkTitle: "24"
+description: "A. R. Fausset's commentary on Proverbs 24: 1, 2. (Compare Pr 23:3, 17; Ps 37:1). studieth—meditateth. talk … mischief—Their expressed purposes are to do evil."
+author: "A. R. Fausset"
+weight: 25
+---
+
 # Proverbs — Chapter 24
 
 [Pr 24:1-34](/bible/kjv/proverbs/chapter-24).

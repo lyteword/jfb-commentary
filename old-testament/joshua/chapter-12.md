@@ -1,3 +1,11 @@
+---
+title: "Joshua 12"
+linkTitle: "12"
+description: "Robert Jamieson's commentary on Joshua 12: The Two Kings Whose Countries Moses Took and Disposed of."
+author: "Robert Jamieson"
+weight: 12
+---
+
 # Joshua — Chapter 12
 
 [Jos 12:1-6](/bible/kjv/joshua/chapter-12). The Two Kings Whose Countries Moses Took and Disposed of.

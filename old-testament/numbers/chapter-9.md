@@ -1,3 +1,11 @@
+---
+title: "Numbers 9"
+linkTitle: "9"
+description: "Robert Jamieson's commentary on Numbers 9: The Passover Enjoined. A Second Passover Allowed. A Cloud Guides the Israelites."
+author: "Robert Jamieson"
+weight: 9
+---
+
 # Numbers — Chapter 9
 
 [Nu 9:1-5](/bible/kjv/numbers/chapter-9). The Passover Enjoined.

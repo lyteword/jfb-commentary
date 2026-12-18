@@ -1,3 +1,11 @@
+---
+title: "Job 28"
+linkTitle: "28"
+description: "A. R. Fausset's commentary on Job 28: Job's Speech Continued. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 29
+---
+
 # Job — Chapter 28
 
 [Job 28:1-28](/bible/kjv/job/chapter-28). Job's Speech Continued.

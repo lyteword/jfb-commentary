@@ -1,3 +1,11 @@
+---
+title: "Exodus 5"
+linkTitle: "5"
+description: "Robert Jamieson's commentary on Exodus 5: First Interview with Pharaoh. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 5
+---
+
 # Exodus — Chapter 5
 
 [Ex 5:1-23](/bible/kjv/exodus/chapter-5). First Interview with Pharaoh.

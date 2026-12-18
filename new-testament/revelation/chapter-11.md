@@ -1,3 +1,11 @@
+---
+title: "Revelation 11"
+linkTitle: "11"
+description: "A. R. Fausset's commentary on Revelation 11: Measurement of the Temple. The Two Witnesses' Testimony: Their Death, Resurrection, and Ascension."
+author: "A. R. Fausset"
+weight: 12
+---
+
 # Revelation — Chapter 11
 
 [Re 11:1-19](/bible/kjv/revelation/chapter-11). Measurement of the Temple. The Two Witnesses' Testimony: Their Death, Resurrection, and Ascension: The Earthquake: The Third Woe: The Seventh Trumpet Ushers in Christ's Kingdom. Thanksgiving of the Twenty-four Elders.

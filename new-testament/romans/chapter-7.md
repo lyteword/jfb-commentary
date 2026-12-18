@@ -1,3 +1,11 @@
+---
+title: "Romans 7"
+linkTitle: "7"
+description: "David Brown's commentary on Romans 7: Same Subject Continued. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 8
+---
+
 # Romans — Chapter 7
 
 [Ro 7:1-25](/bible/kjv/romans/chapter-7). Same Subject Continued.

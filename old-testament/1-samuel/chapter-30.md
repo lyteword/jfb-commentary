@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 30"
+linkTitle: "30"
+description: "Robert Jamieson's commentary on 1 Samuel 30: The Amalekites Spoil Ziklag. But David, Encouraged by God, Pursues Them."
+author: "Robert Jamieson"
+weight: 30
+---
+
 # First Samuel — Chapter 30
 
 [1Sa 30:1-5](/bible/kjv/1-samuel/chapter-30). The Amalekites Spoil Ziklag.

@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 23"
+linkTitle: "23"
+description: "A. R. Fausset's commentary on Ezekiel 23: Israel's and Judah's Sin and Punishment Are Parabolically Portrayed under the Names Aholah and Aholibah."
+author: "A. R. Fausset"
+weight: 24
+---
+
 # Ezekiel — Chapter 23
 
 [Eze 23:1-49](/bible/kjv/ezekiel/chapter-23). Israel's and Judah's Sin and Punishment Are Parabolically Portrayed under the Names Aholah and Aholibah.

@@ -1,3 +1,11 @@
+---
+title: "Joshua 10"
+linkTitle: "10"
+description: "Robert Jamieson's commentary on Joshua 10: Five Kings War against Gibeon. Joshua Rescues It. God Fights against Them with Hailstones."
+author: "Robert Jamieson"
+weight: 10
+---
+
 # Joshua — Chapter 10
 
 [Jos 10:1-5](/bible/kjv/joshua/chapter-10). Five Kings War against Gibeon.

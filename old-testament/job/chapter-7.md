@@ -1,3 +1,11 @@
+---
+title: "Job 7"
+linkTitle: "7"
+description: "A. R. Fausset's commentary on Job 7: Job Excuses His Desire for Death. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 8
+---
+
 # Job — Chapter 7
 
 [Job 7:1-21](/bible/kjv/job/chapter-7). Job Excuses His Desire for Death.

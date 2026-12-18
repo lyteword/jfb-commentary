@@ -1,3 +1,11 @@
+---
+title: "1 Timothy 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on 1 Timothy 4: Prediction of a Coming Departure from the Faith: Timothy's Duty as to It: General Directions to Him."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # First Timothy — Chapter 4
 
 [1Ti 4:1-16](/bible/kjv/1-timothy/chapter-4). Prediction of a Coming Departure from the Faith: Timothy's Duty as to It: General Directions to Him.

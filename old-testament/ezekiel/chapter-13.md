@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 13"
+linkTitle: "13"
+description: "A. R. Fausset's commentary on Ezekiel 13: Denunciation of False Prophets and Prophetesses; Their False Teachings, and God's Consequent Judgments."
+author: "A. R. Fausset"
+weight: 14
+---
+
 # Ezekiel — Chapter 13
 
 [Eze 13:1-23](/bible/kjv/ezekiel/chapter-13). Denunciation of False Prophets and Prophetesses; Their False Teachings, and God's Consequent Judgments.

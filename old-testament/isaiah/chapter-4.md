@@ -1,3 +1,11 @@
+---
+title: "Isaiah 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on Isaiah 4: that day—the calamitous period described in previous chapter. seven—indefinite number among the Jews."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Isaiah — Chapter 4
 
 [Isa 4:1-6](/bible/kjv/isaiah/chapter-4).

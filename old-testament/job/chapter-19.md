@@ -1,3 +1,11 @@
+---
+title: "Job 19"
+linkTitle: "19"
+description: "A. R. Fausset's commentary on Job 19: Job's Reply to Bildad. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 20
+---
+
 # Job — Chapter 19
 
 ## Second Series

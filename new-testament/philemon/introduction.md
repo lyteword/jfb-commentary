@@ -1,7 +1,13 @@
-# Philemon — Introduction
+---
+title: "Philemon — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Philemon explores its patristic testimony, link to Colossians, and Paul's appeal for the runaway slave Onesimus."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Epistle of Paul to Philemon**  
-> *Commentary by A. R. Faussett*
+# Philemon — Introduction
 
 The testimonies to its authenticity are—Origen [*Homily* 19, on *Jeremiah,* vol. 1., p. 185, *Edition Huetius*], cites it as the letter of Paul to Philemon concerning Onesimus; Tertullian [*Against Marcion,* 5.21]: "The brevity of this Epistle is the sole cause of its escaping the falsifying hands of Marcion." Eusebius [*Ecclesiastical History,* 3.25], mentions it among "the universally acknowledged Epistles of the canon"; Jerome [*Commentary on Philemon,* vol. 4, p. 442], argues for it against those who objected to its canonicity on the ground of its subject being beneath an apostle to write about. Ignatius [*Epistle to the Ephesians,* 2; *Epistle to the Magnesians,* 12], seems to allude to [Phm 20](/bible/kjv/philemon/chapter-1). Compare *Epistle to Polycarp* [1 and 6]. Its brevity is the cause of its not being often quoted by the Fathers. Paley [*Horæ Paulinæ*], has shown striking proofs of its authenticity in the undesigned coincidences between it and the Epistle to the Colossians.
 

@@ -1,3 +1,11 @@
+---
+title: "Proverbs 28"
+linkTitle: "28"
+description: "A. R. Fausset's commentary on Proverbs 28: A bad conscience makes men timid; the righteous are alone truly bold (Pr 14:26; Ps 27:1)."
+author: "A. R. Fausset"
+weight: 29
+---
+
 # Proverbs — Chapter 28
 
 [Pr 28:1-28](/bible/kjv/proverbs/chapter-28).

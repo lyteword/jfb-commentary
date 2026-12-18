@@ -1,3 +1,11 @@
+---
+title: "1 Corinthians 9"
+linkTitle: "9"
+description: "A. R. Fausset's commentary on 1 Corinthians 9: He Confirms His Teaching as to Not Putting a Stumbling-block in a Brother's Way (1Co 8:13) BY His Own Example."
+author: "A. R. Fausset"
+weight: 10
+---
+
 # First Corinthians — Chapter 9
 
 [1Co 9:1-27](/bible/kjv/1-corinthians/chapter-9). He Confirms His Teaching as to Not Putting a Stumbling-block in a Brother's Way ([1Co 8:13](/bible/kjv/1-corinthians/chapter-8)) BY His Own Example in Not Using His Undoubted Rights as an Apostle, so as to Win Men to Christ.

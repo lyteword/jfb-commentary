@@ -1,3 +1,11 @@
+---
+title: "1 Timothy 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on 1 Timothy 5: General Directions as to How Timothy Should Deal with Different Classes in the Church."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # First Timothy — Chapter 5
 
 [1Ti 5:1-25](/bible/kjv/1-timothy/chapter-5). General Directions as to How Timothy Should Deal with Different Classes in the Church.

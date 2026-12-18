@@ -1,3 +1,11 @@
+---
+title: "John 6"
+linkTitle: "6"
+description: "David Brown's commentary on John 6: Five Thousand Miraculously Fed. Jesus Walks on the Sea."
+author: "David Brown"
+weight: 7
+---
+
 # John — Chapter 6
 
 [Joh 6:1-13](/bible/kjv/john/chapter-6). Five Thousand Miraculously Fed.

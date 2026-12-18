@@ -1,3 +1,11 @@
+---
+title: "Zechariah 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on Zechariah 4: Fifth Vision. The golden candlestick and the two olive trees. The temple shall be completed by the aid of God's."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Zechariah — Chapter 4
 
 [Zec 4:1-14](/bible/kjv/zechariah/chapter-4). Fifth Vision. *The golden candlestick and the two olive trees. The temple shall be completed by the aid of God's Spirit.*

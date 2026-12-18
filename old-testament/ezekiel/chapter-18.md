@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 18"
+linkTitle: "18"
+description: "A. R. Fausset's commentary on Ezekiel 18: The Parable of the Sour Grapes Reproved. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 19
+---
+
 # Ezekiel — Chapter 18
 
 [Eze 18:1-32](/bible/kjv/ezekiel/chapter-18). The Parable of the Sour Grapes Reproved.

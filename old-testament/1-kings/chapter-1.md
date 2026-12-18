@@ -1,3 +1,11 @@
+---
+title: "1 Kings 1"
+linkTitle: "1"
+description: "Robert Jamieson's commentary on 1 Kings 1: Abishag Cherishes David in His Extreme Age. Adonijah Usurps the Kingdom."
+author: "Robert Jamieson"
+weight: 1
+---
+
 # First Kings — Chapter 1
 
 [1Ki 1:1-4](/bible/kjv/1-kings/chapter-1). Abishag Cherishes David in His Extreme Age.

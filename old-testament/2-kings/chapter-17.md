@@ -1,3 +1,11 @@
+---
+title: "2 Kings 17"
+linkTitle: "17"
+description: "Robert Jamieson's commentary on 2 Kings 17: Hoshea's Wicked Reign. Samaria Taken, and Israel for Their Sins Carried Captive."
+author: "Robert Jamieson"
+weight: 17
+---
+
 # Second Kings — Chapter 17
 
 [2Ki 17:1-6](/bible/kjv/2-kings/chapter-17). Hoshea's Wicked Reign.

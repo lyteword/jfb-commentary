@@ -1,3 +1,11 @@
+---
+title: "Isaiah 55"
+linkTitle: "55"
+description: "A. R. Fausset's commentary on Isaiah 55: The Call of the Gentile World to Faith the Result of God's Grace to the Jews First."
+author: "A. R. Fausset"
+weight: 56
+---
+
 # Isaiah — Chapter 55
 
 [Isa 55:1-13](/bible/kjv/isaiah/chapter-55). The Call of the Gentile World to Faith the Result of God's Grace to the Jews First.

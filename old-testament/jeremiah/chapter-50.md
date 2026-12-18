@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 50"
+linkTitle: "50"
+description: "A. R. Fausset's commentary on Jeremiah 50: Babylon's Coming Downfall; Israel's Redemption."
+author: "A. R. Fausset"
+weight: 51
+---
+
 # Jeremiah — Chapter 50
 
 [Jer 50:1-46](/bible/kjv/jeremiah/chapter-50). Babylon's Coming Downfall; Israel's Redemption.

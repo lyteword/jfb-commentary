@@ -1,3 +1,11 @@
+---
+title: "Hebrews 8"
+linkTitle: "8"
+description: "A. R. Fausset's commentary on Hebrews 8: Christ, the High Priest in the True Sanctuary, Superseding the Levitical Priesthood."
+author: "A. R. Fausset"
+weight: 9
+---
+
 # Hebrews — Chapter 8
 
 [Heb 8:1-13](/bible/kjv/hebrews/chapter-8). Christ, the High Priest in the True Sanctuary, Superseding the Levitical Priesthood; the New Renders Obsolete the Old Covenant.

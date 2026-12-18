@@ -1,3 +1,11 @@
+---
+title: "Romans 4"
+linkTitle: "4"
+description: "David Brown's commentary on Romans 4: The Foregoing Doctrine of Justification by Faith Illustrated from the Old Testament."
+author: "David Brown"
+weight: 5
+---
+
 # Romans — Chapter 4
 
 [Ro 4:1-25](/bible/kjv/romans/chapter-4). The Foregoing Doctrine of Justification by Faith Illustrated from the Old Testament.

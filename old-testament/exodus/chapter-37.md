@@ -1,3 +1,11 @@
+---
+title: "Exodus 37"
+linkTitle: "37"
+description: "Robert Jamieson's commentary on Exodus 37: Furniture of the Tabernacle. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 37
+---
+
 # Exodus — Chapter 37
 
 [Ex 37:1-29](/bible/kjv/exodus/chapter-37). Furniture of the Tabernacle.

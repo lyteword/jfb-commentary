@@ -1,3 +1,11 @@
+---
+title: "Leviticus 14"
+linkTitle: "14"
+description: "Robert Jamieson's commentary on Leviticus 14: The Rites and Sacrifices in Cleansing of the Leper."
+author: "Robert Jamieson"
+weight: 14
+---
+
 # Leviticus — Chapter 14
 
 [Le 14:1-57](/bible/kjv/leviticus/chapter-14). The Rites and Sacrifices in Cleansing of the Leper.

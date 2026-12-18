@@ -1,3 +1,11 @@
+---
+title: "Joshua 18"
+linkTitle: "18"
+description: "Robert Jamieson's commentary on Joshua 18: The Tabernacle Set Up at Shiloh. The Remainder of the Land Described. Divided by Lot."
+author: "Robert Jamieson"
+weight: 18
+---
+
 # Joshua — Chapter 18
 
 [Jos 18:1](/bible/kjv/joshua/chapter-18). The Tabernacle Set Up at Shiloh.

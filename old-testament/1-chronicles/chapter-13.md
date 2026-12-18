@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 13"
+linkTitle: "13"
+description: "Robert Jamieson's commentary on 1 Chronicles 13: David Fetches the Ark from Kirjath-jearim."
+author: "Robert Jamieson"
+weight: 13
+---
+
 # First Chronicles — Chapter 13
 
 [1Ch 13:1-8](/bible/kjv/1-chronicles/chapter-13). David Fetches the Ark from Kirjath-jearim.

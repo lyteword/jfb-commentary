@@ -1,3 +1,11 @@
+---
+title: "Isaiah 58"
+linkTitle: "58"
+description: "A. R. Fausset's commentary on Isaiah 58: Reproof of the Jews for Their Dependence on Mere Outward Forms of Worship."
+author: "A. R. Fausset"
+weight: 59
+---
+
 # Isaiah — Chapter 58
 
 [Isa 58:1-14](/bible/kjv/isaiah/chapter-58). Reproof of the Jews for Their Dependence on Mere Outward Forms of Worship.

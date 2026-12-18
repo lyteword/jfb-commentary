@@ -1,3 +1,11 @@
+---
+title: "Leviticus 16"
+linkTitle: "16"
+description: "Robert Jamieson's commentary on Leviticus 16: How the High Priest Must Enter into the Holy Place."
+author: "Robert Jamieson"
+weight: 16
+---
+
 # Leviticus — Chapter 16
 
 [Le 16:1-34](/bible/kjv/leviticus/chapter-16). How the High Priest Must Enter into the Holy Place.

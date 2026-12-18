@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 28"
+linkTitle: "28"
+description: "A. R. Fausset's commentary on Jeremiah 28: Prophecies Immediately Following Those in the Twenty-seventh Chapter."
+author: "A. R. Fausset"
+weight: 29
+---
+
 # Jeremiah — Chapter 28
 
 [Jer 28:1-17](/bible/kjv/jeremiah/chapter-28). Prophecies Immediately Following Those in the Twenty-seventh Chapter. Hananiah Breaks the Yokes to Signify that Nebuchadnezzar's Yoke Shall Be Broken. Jeremiah Foretells that Yokes of Iron Are to Succeed Those of Wood, and that Hananiah Shall Die.

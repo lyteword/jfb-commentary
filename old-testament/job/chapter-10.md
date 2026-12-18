@@ -1,3 +1,11 @@
+---
+title: "Job 10"
+linkTitle: "10"
+description: "A. R. Fausset's commentary on Job 10: Job's Reply to Bildad Continued. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 11
+---
+
 # Job — Chapter 10
 
 [Job 10:1-22](/bible/kjv/job/chapter-10). Job's Reply to Bildad Continued.

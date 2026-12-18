@@ -1,3 +1,11 @@
+---
+title: "Isaiah 63"
+linkTitle: "63"
+description: "A. R. Fausset's commentary on Isaiah 63: Messiah Coming as the Avenger, in Answer to His People's Prayers."
+author: "A. R. Fausset"
+weight: 64
+---
+
 # Isaiah — Chapter 63
 
 [Isa 63:1-19](/bible/kjv/isaiah/chapter-63). Messiah Coming as the Avenger, in Answer to His People's Prayers.

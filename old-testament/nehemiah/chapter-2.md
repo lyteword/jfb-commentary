@@ -1,3 +1,11 @@
+---
+title: "Nehemiah 2"
+linkTitle: "2"
+description: "Robert Jamieson's commentary on Nehemiah 2: Artaxerxes, Understanding the Cause of Nehemiah's Sadness, Sends Him with Letters and a Commission to Build Again."
+author: "Robert Jamieson"
+weight: 2
+---
+
 # Nehemiah — Chapter 2
 
 [Ne 2:1-20](/bible/kjv/nehemiah/chapter-2). Artaxerxes, Understanding the Cause of Nehemiah's Sadness, Sends Him with Letters and a Commission to Build Again the Walls of Jerusalem.

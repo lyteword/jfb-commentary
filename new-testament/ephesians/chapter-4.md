@@ -1,3 +1,11 @@
+---
+title: "Ephesians 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on Ephesians 4: Exhortations to Christian Duties Resting on Our Christian Privileges, as United in One Body, though Varying."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Ephesians — Chapter 4
 
 [Eph 4:1-32](/bible/kjv/ephesians/chapter-4). Exhortations to Christian Duties Resting on Our Christian Privileges, as United in One Body, though Varying in the Graces Given to the Several Members, that We May Come unto a Perfect Man in Christ.

@@ -1,3 +1,11 @@
+---
+title: "Genesis 39"
+linkTitle: "39"
+description: "Robert Jamieson's commentary on Genesis 39: Joseph in Potiphar's House. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 39
+---
+
 # Genesis — Chapter 39
 
 [Ge 39:1-23](/bible/kjv/genesis/chapter-39). Joseph in Potiphar's House.

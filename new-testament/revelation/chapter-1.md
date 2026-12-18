@@ -1,3 +1,11 @@
+---
+title: "Revelation 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Revelation 1: Title: Source and Object of This Revelation: Blessing on the Reader and Keeper of It, as the Time Is Near."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Revelation — Chapter 1
 
 [Re 1:1-20](/bible/kjv/revelation/chapter-1). Title: Source and Object of This Revelation: Blessing on the Reader and Keeper of It, as the Time Is Near: Inscription to the Seven Churches: Apostolic Greeting: Keynote, "Behold He Cometh" (Compare at the close, [Re 22:20](/bible/kjv/revelation/chapter-22), "Surely I come quickly"): Introductory Vision of the Son of Man in Glory, amidst the Seven Candlesticks, with Seven Stars in His Right Hand.

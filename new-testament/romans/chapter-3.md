@@ -1,3 +1,11 @@
+---
+title: "Romans 3"
+linkTitle: "3"
+description: "David Brown's commentary on Romans 3: Jewish Objections Answered. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 4
+---
+
 # Romans — Chapter 3
 
 [Ro 3:1-8](/bible/kjv/romans/chapter-3). Jewish Objections Answered.

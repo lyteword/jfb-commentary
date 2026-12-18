@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 28"
+linkTitle: "28"
+description: "Robert Jamieson's commentary on 1 Chronicles 28: David Exhorts the People to Fear God. He Encourages Solomon to Build the Temple."
+author: "Robert Jamieson"
+weight: 28
+---
+
 # First Chronicles — Chapter 28
 
 [1Ch 28:1-8](/bible/kjv/1-chronicles/chapter-28). David Exhorts the People to Fear God.

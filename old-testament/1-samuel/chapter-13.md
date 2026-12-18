@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 13"
+linkTitle: "13"
+description: "Robert Jamieson's commentary on 1 Samuel 13: Saul's Selected Band. He Calls the Hebrews to Gilgal against the Philistines."
+author: "Robert Jamieson"
+weight: 13
+---
+
 # First Samuel — Chapter 13
 
 [1Sa 13:1](/bible/kjv/1-samuel/chapter-13), [2](/bible/kjv/1-samuel/chapter-13). Saul's Selected Band.

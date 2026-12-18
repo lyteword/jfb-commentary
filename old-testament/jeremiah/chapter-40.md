@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 40"
+linkTitle: "40"
+description: "A. R. Fausset's commentary on Jeremiah 40: Jeremiah Is Set Free at Ramah, and Goes to Gedaliah, to Whom the Remnant of Jews Repair."
+author: "A. R. Fausset"
+weight: 41
+---
+
 # Jeremiah — Chapter 40
 
 [Jer 40:1-16](/bible/kjv/jeremiah/chapter-40). Jeremiah Is Set Free at Ramah, and Goes to Gedaliah, to Whom the Remnant of Jews Repair. Johanan Warns Gedaliah of Ishmael's Conspiracy in Vain.

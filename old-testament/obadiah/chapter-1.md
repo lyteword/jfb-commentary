@@ -1,3 +1,11 @@
+---
+title: "Obadiah 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Obadiah 1: Doom of Edom for Cruelty to Judah, Edom's Brother; Restoration of the Jews."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Obadiah — Chapter 1
 
 [Ob 1-21](/bible/kjv/obadiah/chapter-1). Doom of Edom for Cruelty to Judah, Edom's Brother; Restoration of the Jews.

@@ -1,3 +1,11 @@
+---
+title: "Acts 28"
+linkTitle: "28"
+description: "David Brown's commentary on Acts 28: The Wintering at Malta, and Notable Occurrences There—Prosecution of the Voyage to Italy as Far as Puteoli, and Land."
+author: "David Brown"
+weight: 29
+---
+
 # Acts — Chapter 28
 
 [Ac 28:1-31](/bible/kjv/acts/chapter-28). The Wintering at Malta, and Notable Occurrences There—Prosecution of the Voyage to Italy as Far as Puteoli, and Land Journey Thence to Rome—Summary of the Apostle's Labors There for the Two Following Years.

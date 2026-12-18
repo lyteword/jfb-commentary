@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 1"
+linkTitle: "1"
+description: "Robert Jamieson's commentary on Deuteronomy 1: Moses' Speech at the End of the Fortieth Year."
+author: "Robert Jamieson"
+weight: 1
+---
+
 # Deuteronomy — Chapter 1
 
 [De 1:1-46](/bible/kjv/deuteronomy/chapter-1). Moses' Speech at the End of the Fortieth Year.

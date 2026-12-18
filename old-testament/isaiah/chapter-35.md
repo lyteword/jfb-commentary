@@ -1,3 +1,11 @@
+---
+title: "Isaiah 35"
+linkTitle: "35"
+description: "A. R. Fausset's commentary on Isaiah 35: Continuation of the Prophecy in the Thirty-fourth Chapter."
+author: "A. R. Fausset"
+weight: 36
+---
+
 # Isaiah — Chapter 35
 
 [Isa 35:1-10](/bible/kjv/isaiah/chapter-35). Continuation of the Prophecy in the Thirty-fourth Chapter.

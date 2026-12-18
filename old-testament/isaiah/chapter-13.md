@@ -1,3 +1,11 @@
+---
+title: "Isaiah 13"
+linkTitle: "13"
+description: "A. R. Fausset's commentary on Isaiah 13: The Thirteenth through Twenty-third Chapters Contain Prophecies as to Foreign Nations.—The Thirteenth, Fourteenth."
+author: "A. R. Fausset"
+weight: 14
+---
+
 # Isaiah — Chapter 13
 
 [Isa 13:1-22](/bible/kjv/isaiah/chapter-13). The Thirteenth through Twenty-third Chapters Contain Prophecies as to Foreign Nations.—The Thirteenth, Fourteenth, and Twenty-seventh Chapters as to Babylon and Assyria.

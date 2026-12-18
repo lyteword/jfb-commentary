@@ -1,3 +1,11 @@
+---
+title: "Numbers 8"
+linkTitle: "8"
+description: "Robert Jamieson's commentary on Numbers 8: How the Lamps Are to Be Lighted. The Consecration of the Levites."
+author: "Robert Jamieson"
+weight: 8
+---
+
 # Numbers — Chapter 8
 
 [Nu 8:1-4](/bible/kjv/numbers/chapter-8). How the Lamps Are to Be Lighted.

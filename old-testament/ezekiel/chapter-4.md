@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on Ezekiel 4: Symbolical Vision of the Siege and the Iniquity-bearing."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Ezekiel — Chapter 4
 
 [Eze 4:1-17](/bible/kjv/ezekiel/chapter-4). Symbolical Vision of the Siege and the Iniquity-bearing.

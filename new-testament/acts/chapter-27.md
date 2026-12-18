@@ -1,3 +1,11 @@
+---
+title: "Acts 27"
+linkTitle: "27"
+description: "David Brown's commentary on Acts 27: The Voyage to Italy—The Shipwreck and Safe Landing at Malta."
+author: "David Brown"
+weight: 28
+---
+
 # Acts — Chapter 27
 
 [Ac 27:1-44](/bible/kjv/acts/chapter-27). The Voyage to Italy—The Shipwreck and Safe Landing at Malta.

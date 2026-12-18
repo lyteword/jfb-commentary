@@ -1,3 +1,11 @@
+---
+title: "Luke 19"
+linkTitle: "19"
+description: "David Brown's commentary on Luke 19: Zaccheus the Publican. Parable of the Pounds. Christ's Triumphant Entry into Jerusalem and Tears over It."
+author: "David Brown"
+weight: 20
+---
+
 # Luke — Chapter 19
 
 [Lu 19:1-10](/bible/kjv/luke/chapter-19). Zaccheus the Publican.

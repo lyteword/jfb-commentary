@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 1"
+linkTitle: "1"
+description: "Robert Jamieson's commentary on 1 Samuel 1: Of Elkanah and His Two Wives. Hannah's Prayer. Samuel Born."
+author: "Robert Jamieson"
+weight: 1
+---
+
 # First Samuel — Chapter 1
 
 [1Sa 1:1-8](/bible/kjv/1-samuel/chapter-1). Of Elkanah and His Two Wives.

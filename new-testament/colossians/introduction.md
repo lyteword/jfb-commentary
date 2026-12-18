@@ -1,7 +1,13 @@
-# Colossians — Introduction
+---
+title: "Colossians — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Colossians examines the city of Colosse, early testimonies, false philosophies, and Paul's prison letter via Tychicus."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Epistle of Paul the Apostle to the Colossians**  
-> *Commentary by A. R. Faussett*
+# Colossians — Introduction
 
 The *genuineness* of this Epistle is attested by Justin Martyr [*Dialogue with Trypho,* p. 311, B.], who quotes "the first-born of every creature," in reference to Christ, from [Col 1:15](/bible/kjv/colossians/chapter-1). Theophilus of Antioch [*To Autolychus,* 2, p. 100]. Irenæus [*Against Heresies,* 3.14.1], quotes expressly from this "Epistle to the Colossians" ([Col 4:14](/bible/kjv/colossians/chapter-4)). Clement of Alexandria [*Miscellanies,* 1. p. 325], quotes [Col 1:28](/bible/kjv/colossians/chapter-1); also elsewhere he quotes [Col 1:9-11](/bible/kjv/colossians/chapter-1), [28](/bible/kjv/colossians/chapter-1); [2:2](/bible/kjv/colossians/chapter-2), &c.; [Col 2:8](/bible/kjv/colossians/chapter-2); [3:12](/bible/kjv/colossians/chapter-3), [14](/bible/kjv/colossians/chapter-3); [4:2](/bible/kjv/colossians/chapter-4), [3](/bible/kjv/colossians/chapter-4), &c. Tertullian [*The Prescription against Heretics,* 7], quotes [Col 2:8](/bible/kjv/colossians/chapter-2); [*On the Resurrection of the Flesh,* 23], and quotes [Col 2:12](/bible/kjv/colossians/chapter-2), [20](/bible/kjv/colossians/chapter-2); [3:1](/bible/kjv/colossians/chapter-3), [2](/bible/kjv/colossians/chapter-3). Origen [*Against Celsus,* 5.8], quotes [Col 2:18](/bible/kjv/colossians/chapter-2), [19](/bible/kjv/colossians/chapter-2).
 

@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 36"
+linkTitle: "36"
+description: "A. R. Fausset's commentary on Ezekiel 36: Israel Avenged of Her Foes, and Restored, First to Inward Holiness, Then to Outward Prosperity."
+author: "A. R. Fausset"
+weight: 37
+---
+
 # Ezekiel — Chapter 36
 
 [Eze 36:1-38](/bible/kjv/ezekiel/chapter-36). Israel Avenged of Her Foes, and Restored, First to Inward Holiness, Then to Outward Prosperity.

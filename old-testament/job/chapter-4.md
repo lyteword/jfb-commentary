@@ -1,3 +1,11 @@
+---
+title: "Job 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on Job 4: First Speech of Eliphaz. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Job — Chapter 4
 
 [Job 4:1-21](/bible/kjv/job/chapter-4). First Speech of Eliphaz.

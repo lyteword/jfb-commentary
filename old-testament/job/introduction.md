@@ -1,7 +1,13 @@
-# Job — Introduction
+---
+title: "Job — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Job examines Job's historical reality, patriarchal setting, poetic structure, authorship, and the problem of suffering."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Book of Job**  
-> *Commentary by A. R. Faussett*
+# Job — Introduction
 
 Job a Real Person.—It has been supposed by some that the book of Job is an allegory, not a real narrative, on account of the artificial character of many of its statements. Thus the sacred numbers, *three* and *seven,* often occur. He had *seven* thousand sheep, *seven* sons, both before and after his trials; his *three* friends sit down with him *seven* days and *seven* nights; both before and after his trials he had *three* daughters. So also the number and form of the speeches of the several speakers seem to be artificial. The name of Job, too, is derived from an Arabic word signifying *repentance.*
 

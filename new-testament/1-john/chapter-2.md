@@ -1,3 +1,11 @@
+---
+title: "1 John 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on 1 John 2: The Advocacy of Christ Is Our Antidote to Sin While Walking in the Light."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # First John — Chapter 2
 
 [1Jo 2:1-29](/bible/kjv/1-john/chapter-2). The Advocacy of Christ Is Our Antidote to Sin While Walking in the Light; for to Know God, We Must Keep His Commandments and Love the Brethren, and Not Love the World, Nor Give Heed to Antichrists, against Whom Our Safety Is through the Inward Anointing of God to Abide in God: So at Christ's Coming We Shall Not Be Ashamed.

@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 23"
+linkTitle: "23"
+description: "A. R. Fausset's commentary on Jeremiah 23: The Wicked Rulers to Be Superseded by the King, Who Should Reign over the Again United Peoples, Israel and Judah."
+author: "A. R. Fausset"
+weight: 24
+---
+
 # Jeremiah — Chapter 23
 
 [Jer 23:1-40](/bible/kjv/jeremiah/chapter-23). The Wicked Rulers to Be Superseded by the King, Who Should Reign over the Again United Peoples, Israel and Judah.

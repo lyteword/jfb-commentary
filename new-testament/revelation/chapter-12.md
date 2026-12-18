@@ -1,3 +1,11 @@
+---
+title: "Revelation 12"
+linkTitle: "12"
+description: "A. R. Fausset's commentary on Revelation 12: Vision of the Woman, Her Child, and the Persecuting Dragon."
+author: "A. R. Fausset"
+weight: 13
+---
+
 # Revelation — Chapter 12
 
 [Re 12:1-17](/bible/kjv/revelation/chapter-12). Vision of the Woman, Her Child, and the Persecuting Dragon.

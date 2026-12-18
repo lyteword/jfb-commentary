@@ -1,3 +1,11 @@
+---
+title: "Isaiah 57"
+linkTitle: "57"
+description: "A. R. Fausset's commentary on Isaiah 57: The Peaceful Death of the Righteous Few: the Ungodliness of the Many: a Believing Remnant Shall Survive the General."
+author: "A. R. Fausset"
+weight: 58
+---
+
 # Isaiah — Chapter 57
 
 [Isa 57:1-21](/bible/kjv/isaiah/chapter-57). The Peaceful Death of the Righteous Few: the Ungodliness of the Many: a Believing Remnant Shall Survive the General Judgments of the Nation, and Be Restored by Him Who Creates Peace.

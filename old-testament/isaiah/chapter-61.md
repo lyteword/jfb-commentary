@@ -1,3 +1,11 @@
+---
+title: "Isaiah 61"
+linkTitle: "61"
+description: "A. R. Fausset's commentary on Isaiah 61: Messiah's Offices: Restoration of Israel. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 62
+---
+
 # Isaiah — Chapter 61
 
 [Isa 61:1-11](/bible/kjv/isaiah/chapter-61). Messiah's Offices: Restoration of Israel.

@@ -1,3 +1,11 @@
+---
+title: "Exodus 19"
+linkTitle: "19"
+description: "Robert Jamieson's commentary on Exodus 19: Arrival at Sinai. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 19
+---
+
 # Exodus — Chapter 19
 
 [Ex 19:1-25](/bible/kjv/exodus/chapter-19). Arrival at Sinai.

@@ -1,3 +1,11 @@
+---
+title: "Exodus 2"
+linkTitle: "2"
+description: "Robert Jamieson's commentary on Exodus 2: Birth and Preservation of Moses. His Sympathy with the Hebrews."
+author: "Robert Jamieson"
+weight: 2
+---
+
 # Exodus — Chapter 2
 
 [Ex 2:1-10](/bible/kjv/exodus/chapter-2). Birth and Preservation of Moses.

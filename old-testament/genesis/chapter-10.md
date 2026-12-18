@@ -1,3 +1,11 @@
+---
+title: "Genesis 10"
+linkTitle: "10"
+description: "Robert Jamieson's commentary on Genesis 10: Genealogies. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 10
+---
+
 # Genesis — Chapter 10
 
 [Ge 10:1-32](/bible/kjv/genesis/chapter-10). Genealogies.

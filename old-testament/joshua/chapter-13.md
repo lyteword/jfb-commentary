@@ -1,3 +1,11 @@
+---
+title: "Joshua 13"
+linkTitle: "13"
+description: "Robert Jamieson's commentary on Joshua 13: Bounds of the Land Not Yet Conquered. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 13
+---
+
 # Joshua — Chapter 13
 
 [Jos 13:1-33](/bible/kjv/joshua/chapter-13). Bounds of the Land Not Yet Conquered.

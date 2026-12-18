@@ -1,3 +1,11 @@
+---
+title: "Matthew 17"
+linkTitle: "17"
+description: "David Brown's commentary on Matthew 17: Jesus Is Transfigured—Conversation about Elias. ( = Mr 9:2-13; Lu 9:28-36)."
+author: "David Brown"
+weight: 18
+---
+
 # Matthew — Chapter 17
 
 [Mt 17:1-13](/bible/kjv/matthew/chapter-17). Jesus Is Transfigured—Conversation about Elias. ( = [Mr 9:2-13](/bible/kjv/mark/chapter-9); [Lu 9:28-36](/bible/kjv/luke/chapter-9)).

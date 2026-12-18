@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 23"
+linkTitle: "23"
+description: "Robert Jamieson's commentary on 2 Samuel 23: David Professes His Faith in God's Promises. A Catalogue of His Mighty Men."
+author: "Robert Jamieson"
+weight: 23
+---
+
 # Second Samuel — Chapter 23
 
 [2Sa 23:1-7](/bible/kjv/2-samuel/chapter-23). David Professes His Faith in God's Promises.

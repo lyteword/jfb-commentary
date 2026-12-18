@@ -1,3 +1,11 @@
+---
+title: "Joshua 5"
+linkTitle: "5"
+description: "Robert Jamieson's commentary on Joshua 5: The Canaanites Afraid. Circumcision Is Renewed. An Angel Appears to Joshua."
+author: "Robert Jamieson"
+weight: 5
+---
+
 # Joshua — Chapter 5
 
 [Jos 5:1](/bible/kjv/joshua/chapter-5). The Canaanites Afraid.

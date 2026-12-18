@@ -1,3 +1,11 @@
+---
+title: "Numbers 34"
+linkTitle: "34"
+description: "Robert Jamieson's commentary on Numbers 34: The Borders of the Land of Canaan. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 34
+---
+
 # Numbers — Chapter 34
 
 [Nu 34:1-29](/bible/kjv/numbers/chapter-34). The Borders of the Land of Canaan.

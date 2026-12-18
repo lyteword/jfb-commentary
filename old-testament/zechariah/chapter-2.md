@@ -1,3 +1,11 @@
+---
+title: "Zechariah 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Zechariah 2: Third Vision. The man with the measuring-line. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Zechariah — Chapter 2
 
 [Zec 2:1-13](/bible/kjv/zechariah/chapter-2). Third Vision. *The man with the measuring-line.*

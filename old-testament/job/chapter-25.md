@@ -1,3 +1,11 @@
+---
+title: "Job 25"
+linkTitle: "25"
+description: "A. R. Fausset's commentary on Job 25: Bildad's Reply. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 26
+---
+
 # Job — Chapter 25
 
 ## Third Series

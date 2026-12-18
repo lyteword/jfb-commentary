@@ -1,3 +1,11 @@
+---
+title: "Numbers 6"
+linkTitle: "6"
+description: "Robert Jamieson's commentary on Numbers 6: The Law of the Nazarite in His Separation. The Form of Blessing the People."
+author: "Robert Jamieson"
+weight: 6
+---
+
 # Numbers — Chapter 6
 
 [Nu 6:1-22](/bible/kjv/numbers/chapter-6). The Law of the Nazarite in His Separation.

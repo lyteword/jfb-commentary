@@ -1,3 +1,11 @@
+---
+title: "2 John 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on 2 John 1: Address: Greeting: Thanksgiving for the Elect Lady's Faithfulness in the Truth: Enjoins Love: Warns against Deceivers."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Second John — Chapter 1
 
 [2Jo 1-13](/bible/kjv/2-john/chapter-1). Address: Greeting: Thanksgiving for the Elect Lady's Faithfulness in the Truth: Enjoins Love: Warns against Deceivers, Lest We Lose Our Reward: Conclusion.

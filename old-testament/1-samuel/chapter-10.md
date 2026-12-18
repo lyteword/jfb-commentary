@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 10"
+linkTitle: "10"
+description: "Robert Jamieson's commentary on 1 Samuel 10: Samuel Anoints Saul, and Confirms Him by the Prediction of Three Signs."
+author: "Robert Jamieson"
+weight: 10
+---
+
 # First Samuel — Chapter 10
 
 [1Sa 10:1-27](/bible/kjv/1-samuel/chapter-10). Samuel Anoints Saul, and Confirms Him by the Prediction of Three Signs.

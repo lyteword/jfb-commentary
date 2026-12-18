@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 15"
+linkTitle: "15"
+description: "Robert Jamieson's commentary on 2 Samuel 15: Absalom Steals the Hearts of Israel. He Forms a Conspiracy. David Flees from Jerusalem."
+author: "Robert Jamieson"
+weight: 15
+---
+
 # Second Samuel — Chapter 15
 
 [2Sa 15:1-9](/bible/kjv/2-samuel/chapter-15). Absalom Steals the Hearts of Israel.

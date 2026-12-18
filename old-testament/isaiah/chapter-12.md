@@ -1,3 +1,11 @@
+---
+title: "Isaiah 12"
+linkTitle: "12"
+description: "A. R. Fausset's commentary on Isaiah 12: Thanksgiving Hymn of the Restored and Converted Jews."
+author: "A. R. Fausset"
+weight: 13
+---
+
 # Isaiah — Chapter 12
 
 [Isa 12:1-6](/bible/kjv/isaiah/chapter-12). Thanksgiving Hymn of the Restored and Converted Jews.

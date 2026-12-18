@@ -1,3 +1,11 @@
+---
+title: "Genesis 42"
+linkTitle: "42"
+description: "Robert Jamieson's commentary on Genesis 42: Journey into Egypt. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 42
+---
+
 # Genesis — Chapter 42
 
 [Ge 42:1-38](/bible/kjv/genesis/chapter-42). Journey into Egypt.

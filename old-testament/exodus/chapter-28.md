@@ -1,3 +1,11 @@
+---
+title: "Exodus 28"
+linkTitle: "28"
+description: "Robert Jamieson's commentary on Exodus 28: Appointment to the Priesthood. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 28
+---
+
 # Exodus — Chapter 28
 
 [Ex 28:1-43](/bible/kjv/exodus/chapter-28). Appointment to the Priesthood.

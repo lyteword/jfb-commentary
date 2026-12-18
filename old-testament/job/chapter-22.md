@@ -1,3 +1,11 @@
+---
+title: "Job 22"
+linkTitle: "22"
+description: "A. R. Fausset's commentary on Job 22: As Before, Eliphaz Begins. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 23
+---
+
 # Job — Chapter 22
 
 ## Third Series

@@ -1,7 +1,13 @@
-# Romans — Introduction
+---
+title: "Romans — Introduction"
+linkTitle: "Intro"
+description: "David Brown's introduction to Romans establishes Paul's authorship, date and writing from Corinth, the Roman church's origin, and the epistle's plan."
+author: "David Brown"
+weight: 1
+toc: true
+---
 
-> **The Epistle of Paul the Apostle to the Romans**  
-> *Commentary by David Brown*
+# Romans — Introduction
 
 The Genuineness of the Epistle to the Romans has never been questioned. It has the unbroken testimony of all antiquity, up to Clement of Rome, the apostle's "fellow laborer in the Gospel, whose name was in the Book of Life" ([Php 4:3](/bible/kjv/philippians/chapter-4)), and who quotes from it in his undoubted Epistle to the Corinthians, written before the close of the first century. The most searching investigations of modern criticism have left it untouched.
 

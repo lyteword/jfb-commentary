@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 17"
+linkTitle: "17"
+description: "Robert Jamieson's commentary on 1 Samuel 17: The Israelites and Philistines Being Ready to Battle. Goliath Challenges a Combat."
+author: "Robert Jamieson"
+weight: 17
+---
+
 # First Samuel — Chapter 17
 
 [1Sa 17:1-3](/bible/kjv/1-samuel/chapter-17). The Israelites and Philistines Being Ready to Battle.

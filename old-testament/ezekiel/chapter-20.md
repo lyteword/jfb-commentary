@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 20"
+linkTitle: "20"
+description: "A. R. Fausset's commentary on Ezekiel 20: Rejection of the Elders' Application to the Prophet: Exposure of Israel's Protracted Rebellions, notwithstanding."
+author: "A. R. Fausset"
+weight: 21
+---
+
 # Ezekiel — Chapter 20
 
 [Eze 20:1-49](/bible/kjv/ezekiel/chapter-20). Rejection of the Elders' Application to the Prophet: Exposure of Israel's Protracted Rebellions, notwithstanding God's Long-suffering Goodness: Yet Will God Restore His People at Last.

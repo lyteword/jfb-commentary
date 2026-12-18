@@ -1,3 +1,11 @@
+---
+title: "Isaiah 8"
+linkTitle: "8"
+description: "A. R. Fausset's commentary on Isaiah 8: The first seven verses of the ninth chapter belong to this section."
+author: "A. R. Fausset"
+weight: 9
+---
+
 # Isaiah — Chapter 8
 
 [Isa 8:1-9:7](/bible/kjv/isaiah/chapter-8).

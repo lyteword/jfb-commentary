@@ -1,3 +1,11 @@
+---
+title: "2 Kings 12"
+linkTitle: "12"
+description: "Robert Jamieson's commentary on 2 Kings 12: Jehoash Reigns Well while Jehoiada Lived. He Is Slain."
+author: "Robert Jamieson"
+weight: 12
+---
+
 # Second Kings — Chapter 12
 
 [2Ki 12:1-18](/bible/kjv/2-kings/chapter-12). Jehoash Reigns Well while Jehoiada Lived.

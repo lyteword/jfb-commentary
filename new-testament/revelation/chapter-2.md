@@ -1,3 +1,11 @@
+---
+title: "Revelation 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Revelation 2: Epistles to Ephesus, Smyrna, Pergamos, Thyatira."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Revelation — Chapter 2
 
 [Re 2:1-29](/bible/kjv/revelation/chapter-2). Epistles to Ephesus, Smyrna, Pergamos, Thyatira.

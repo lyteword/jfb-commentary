@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 21"
+linkTitle: "21"
+description: "Robert Jamieson's commentary on 2 Chronicles 21: Jehoram Succeeds Jehoshaphat. His Wicked Reign. Edom and Libnah Revolt."
+author: "Robert Jamieson"
+weight: 21
+---
+
 # Second Chronicles — Chapter 21
 
 [2Ch 21:1-4](/bible/kjv/2-chronicles/chapter-21). Jehoram Succeeds Jehoshaphat.

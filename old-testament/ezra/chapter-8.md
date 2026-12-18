@@ -1,3 +1,11 @@
+---
+title: "Ezra 8"
+linkTitle: "8"
+description: "Robert Jamieson's commentary on Ezra 8: Ezra's Companions from Babylon. He Sends to Iddo for Ministers for the Temple Service."
+author: "Robert Jamieson"
+weight: 8
+---
+
 # Ezra — Chapter 8
 
 [Ezr 8:1-14](/bible/kjv/ezra/chapter-8). Ezra's Companions from Babylon.

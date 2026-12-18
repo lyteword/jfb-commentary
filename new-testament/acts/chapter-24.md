@@ -1,3 +1,11 @@
+---
+title: "Acts 24"
+linkTitle: "24"
+description: "David Brown's commentary on Acts 24: Paul, Accused by a Professional Pleader before Felix, Makes His Defense, and Is Remanded for a Further Hearing."
+author: "David Brown"
+weight: 25
+---
+
 # Acts — Chapter 24
 
 [Ac 24:1-27](/bible/kjv/acts/chapter-24). Paul, Accused by a Professional Pleader before Felix, Makes His Defense, and Is Remanded for a Further Hearing. At a Private Interview Felix Trembles under Paul's Preaching, but Keeps Him Prisoner for Two Years, When He Was Succeeded by Festus.

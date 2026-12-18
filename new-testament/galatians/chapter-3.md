@@ -1,3 +1,11 @@
+---
+title: "Galatians 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Galatians 3: Reproof of the Galatians for Abandoning Faith for Legalism. Justification by Faith Vindicated: The Law Shown."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Galatians — Chapter 3
 
 [Ga 3:1-29](/bible/kjv/galatians/chapter-3). Reproof of the Galatians for Abandoning Faith for Legalism. Justification by Faith Vindicated: The Law Shown to Be Subsequent to the Promise: Believers Are the Spiritual Seed of Abraham, Who Was Justified by Faith. The Law Was Our Schoolmaster to Bring Us to Christ, that We Might Become Children of God by Faith.

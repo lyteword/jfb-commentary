@@ -1,3 +1,11 @@
+---
+title: "Genesis 26"
+linkTitle: "26"
+description: "Robert Jamieson's commentary on Genesis 26: Sojourn in Gerar. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 26
+---
+
 # Genesis — Chapter 26
 
 [Ge 26:1-35](/bible/kjv/genesis/chapter-26). Sojourn in Gerar.

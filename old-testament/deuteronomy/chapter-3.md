@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 3"
+linkTitle: "3"
+description: "Robert Jamieson's commentary on Deuteronomy 3: Conquest of Og, King of Bashan. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 3
+---
+
 # Deuteronomy — Chapter 3
 
 [De 3:1-20](/bible/kjv/deuteronomy/chapter-3). Conquest of Og, King of Bashan.

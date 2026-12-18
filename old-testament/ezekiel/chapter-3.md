@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Ezekiel 3: Ezekiel Eats the Roll. Is Commissioned to Go to Them of the Captivity and Goes to Tel-abib by the Chebar: Again."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Ezekiel — Chapter 3
 
 [Eze 3:1-27](/bible/kjv/ezekiel/chapter-3). Ezekiel Eats the Roll. Is Commissioned to Go to Them of the Captivity and Goes to Tel-abib by the Chebar: Again Beholds the Shekinah Glory: Is Told to Retire to His House, and Only Speak when God Opens His Mouth.

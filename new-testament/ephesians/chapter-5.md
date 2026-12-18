@@ -1,3 +1,11 @@
+---
+title: "Ephesians 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on Ephesians 5: Exhortations to Love: And against Carnal Lusts and Communications."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # Ephesians — Chapter 5
 
 [Eph 5:1-33](/bible/kjv/ephesians/chapter-5). Exhortations to Love: And against Carnal Lusts and Communications. Circumspection in Walk: Redeeming the Time: Being Filled with the Spirit: Singing to the Lord with Thankfulness: The Wife's Duty to the Husband Rests on that of the Church to Christ.

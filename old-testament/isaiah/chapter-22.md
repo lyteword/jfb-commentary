@@ -1,3 +1,11 @@
+---
+title: "Isaiah 22"
+linkTitle: "22"
+description: "A. R. Fausset's commentary on Isaiah 22: Prophecy as to an Attack on Jerusalem. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 23
+---
+
 # Isaiah — Chapter 22
 
 [Isa 22:1-14](/bible/kjv/isaiah/chapter-22). Prophecy as to an Attack on Jerusalem.

@@ -1,7 +1,13 @@
-# Song of Solomon — Introduction
+---
+title: "Song of Solomon — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Song of Solomon explores its Solomonic authorship, dramatic structure, and spiritual typology of Christ and His Church."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Song of Solomon**  
-> *Commentary by A. R. Faussett*
+# Song of Solomon — Introduction
 
 The Song of Solomon, called in the *Vulgate* and *Septuagint,* "The Song of Songs," from the opening words. This *title* denotes its *superior excellence,* according to the *Hebrew* idiom; so *holy of holies,* equivalent to "most holy" ([Ex 29:37](/bible/kjv/exodus/chapter-29)); *the heaven of heavens,* equivalent to the highest heavens ([De 10:14](/bible/kjv/deuteronomy/chapter-10)). It is one of the five volumes (*megilloth*) placed immediately after the Pentateuch in manuscripts of the Jewish Scriptures. It is also fourth of the Hagiographa (*Cetubim, writings*) or the third division of the Old Testament, the other two being the Law and the Prophets. The Jewish enumeration of the *Cetubim* is Psalms, Proverbs, Job, Canticles, Ruth, Lamentations, Ecclesiastes, Esther, Daniel, Ezra (including Nehemiah), and Chronicles. Its *canonicity* is certain; it is found in all *Hebrew* manuscripts of Scripture; also in the *Greek Septuagint;* in the catalogues of Melito, bishop of Sardis, A.D. 170 (Eusebius, *Ecclesiastical History,* 4.26), and of others of the ancient Church.
 

@@ -1,3 +1,11 @@
+---
+title: "Ecclesiastes 10"
+linkTitle: "10"
+description: "A. R. Fausset's commentary on Ecclesiastes 10: Following up Ec 9:18. him that is in reputation—for example, David (2Sa 12:14); Solomon (1Ki 11:1-43)."
+author: "A. R. Fausset"
+weight: 11
+---
+
 # Ecclesiastes — Chapter 10
 
 [Ec 10:1-20](/bible/kjv/ecclesiastes/chapter-10).

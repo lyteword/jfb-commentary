@@ -1,3 +1,11 @@
+---
+title: "Proverbs 27"
+linkTitle: "27"
+description: "A. R. Fausset's commentary on Proverbs 27: Do not confide implicitly in your plans (Pr 16:9; 19:21; Jas 4:13-15). Avoid self-praise."
+author: "A. R. Fausset"
+weight: 28
+---
+
 # Proverbs — Chapter 27
 
 [Pr 27:1-27](/bible/kjv/proverbs/chapter-27).

@@ -1,3 +1,11 @@
+---
+title: "Matthew 23"
+linkTitle: "23"
+description: "David Brown's commentary on Matthew 23: Denunciation of the Scribes and Pharisees—Lamentation over Jerusalem, and Farewell to the Temple."
+author: "David Brown"
+weight: 24
+---
+
 # Matthew — Chapter 23
 
 [Mt 23:1-39](/bible/kjv/matthew/chapter-23). Denunciation of the Scribes and Pharisees—Lamentation over Jerusalem, and Farewell to the Temple. ( = [Mr 12:38-40](/bible/kjv/mark/chapter-12); [Lu 20:45-47](/bible/kjv/luke/chapter-20)).

@@ -1,3 +1,11 @@
+---
+title: "Proverbs 11"
+linkTitle: "11"
+description: "A. R. Fausset's commentary on Proverbs 11: (Compare Margin). The Hebrews used stones for weights. just—complete in measure."
+author: "A. R. Fausset"
+weight: 12
+---
+
 # Proverbs — Chapter 11
 
 [Pr 11:1-31](/bible/kjv/proverbs/chapter-11).

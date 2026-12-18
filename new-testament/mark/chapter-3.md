@@ -1,3 +1,11 @@
+---
+title: "Mark 3"
+linkTitle: "3"
+description: "David Brown's commentary on Mark 3: The Healing of a Withered Hand on the Sabbath Day, and Retirement of Jesus to Avoid Danger. ( = Mt 12:9-21; Lu 6:6-11)."
+author: "David Brown"
+weight: 4
+---
+
 # Mark — Chapter 3
 
 [Mr 3:1-12](/bible/kjv/mark/chapter-3). The Healing of a Withered Hand on the Sabbath Day, and Retirement of Jesus to Avoid Danger. ( = [Mt 12:9-21](/bible/kjv/matthew/chapter-12); [Lu 6:6-11](/bible/kjv/luke/chapter-6)).

@@ -1,3 +1,11 @@
+---
+title: "2 Kings 1"
+linkTitle: "1"
+description: "Robert Jamieson's commentary on 2 Kings 1: Moab Rebels. Ahaziah's Judgment by Elijah. Elijah Brings Fire from Heaven on Ahaziah's Messengers."
+author: "Robert Jamieson"
+weight: 1
+---
+
 # Second Kings — Chapter 1
 
 [2Ki 1:1](/bible/kjv/2-kings/chapter-1). Moab Rebels.

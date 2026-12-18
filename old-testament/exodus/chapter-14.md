@@ -1,3 +1,11 @@
+---
+title: "Exodus 14"
+linkTitle: "14"
+description: "Robert Jamieson's commentary on Exodus 14: God Instructs the Israelites as to Their Journey."
+author: "Robert Jamieson"
+weight: 14
+---
+
 # Exodus — Chapter 14
 
 [Ex 14:1-31](/bible/kjv/exodus/chapter-14). God Instructs the Israelites as to Their Journey.

@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on Jeremiah 5: The Cause of the Judgments to Be Inflicted Is the Universal Corruption of the People."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # Jeremiah — Chapter 5
 
 [Jer 5:1-31](/bible/kjv/jeremiah/chapter-5). The Cause of the Judgments to Be Inflicted Is the Universal Corruption of the People.

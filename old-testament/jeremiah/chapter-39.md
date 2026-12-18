@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 39"
+linkTitle: "39"
+description: "A. R. Fausset's commentary on Jeremiah 39: Jerusalem Taken. Zedekiah's Fate. Jeremiah Cared for. Ebed-melech Assured."
+author: "A. R. Fausset"
+weight: 40
+---
+
 # Jeremiah — Chapter 39
 
 [Jer 39:1-18](/bible/kjv/jeremiah/chapter-39). Jerusalem Taken. Zedekiah's Fate. Jeremiah Cared for. Ebed-melech Assured.

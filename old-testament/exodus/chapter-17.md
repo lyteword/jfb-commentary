@@ -1,3 +1,11 @@
+---
+title: "Exodus 17"
+linkTitle: "17"
+description: "Robert Jamieson's commentary on Exodus 17: The People Murmur for Water. Attack of Amalek. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 17
+---
+
 # Exodus — Chapter 17
 
 [Ex 17:1-7](/bible/kjv/exodus/chapter-17). The People Murmur for Water.

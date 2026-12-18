@@ -1,3 +1,11 @@
+---
+title: "Hosea 14"
+linkTitle: "14"
+description: "A. R. Fausset's commentary on Hosea 14: God's Promise of Blessing, on Their Repentance: Their Abandonment of Idolatry Foretold: The Conclusion of the Whole."
+author: "A. R. Fausset"
+weight: 15
+---
+
 # Hosea — Chapter 14
 
 [Ho 14:1-9](/bible/kjv/hosea/chapter-14). God's Promise of Blessing, on Their Repentance: Their Abandonment of Idolatry Foretold: The Conclusion of the Whole, the Just Shall Walk in God's Ways, but the Transgressor Shall Fall Therein.

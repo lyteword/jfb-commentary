@@ -1,3 +1,11 @@
+---
+title: "Hosea 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on Hosea 5: God's Judgments on the Priests, People, and Princes of Israel for Their Sins."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # Hosea — Chapter 5
 
 [Ho 5:1-5](/bible/kjv/hosea/chapter-5). God's Judgments on the Priests, People, and Princes of Israel for Their Sins.

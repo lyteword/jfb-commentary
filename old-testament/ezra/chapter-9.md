@@ -1,3 +1,11 @@
+---
+title: "Ezra 9"
+linkTitle: "9"
+description: "Robert Jamieson's commentary on Ezra 9: Ezra Mourns for the Affinity of the People with Strangers. Prays to God."
+author: "Robert Jamieson"
+weight: 9
+---
+
 # Ezra — Chapter 9
 
 [Ezr 9:1-4](/bible/kjv/ezra/chapter-9). Ezra Mourns for the Affinity of the People with Strangers.

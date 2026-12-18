@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 30"
+linkTitle: "30"
+description: "A. R. Fausset's commentary on Jeremiah 30: Restoration of the Jews from Babylon after Its Capture, and Raising Up of Messiah."
+author: "A. R. Fausset"
+weight: 31
+---
+
 # Jeremiah — Chapter 30
 
 [Jer 30:1-24](/bible/kjv/jeremiah/chapter-30). Restoration of the Jews from Babylon after Its Capture, and Raising Up of Messiah.

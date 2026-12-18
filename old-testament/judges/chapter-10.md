@@ -1,3 +1,11 @@
+---
+title: "Judges 10"
+linkTitle: "10"
+description: "Robert Jamieson's commentary on Judges 10: Tola Judges Israel in Shamir. Israel Oppressed by the Philistines and Ammonites."
+author: "Robert Jamieson"
+weight: 10
+---
+
 # Judges — Chapter 10
 
 [Jud 10:1-5](/bible/kjv/judges/chapter-10). Tola Judges Israel in Shamir.

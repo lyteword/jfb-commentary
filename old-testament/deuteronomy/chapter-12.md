@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 12"
+linkTitle: "12"
+description: "Robert Jamieson's commentary on Deuteronomy 12: Monuments of Idolatry to Be Destroyed. Blood Prohibited. Holy Things to Be Eaten in the Holy Place."
+author: "Robert Jamieson"
+weight: 12
+---
+
 # Deuteronomy — Chapter 12
 
 [De 12:1-15](/bible/kjv/deuteronomy/chapter-12). Monuments of Idolatry to Be Destroyed.

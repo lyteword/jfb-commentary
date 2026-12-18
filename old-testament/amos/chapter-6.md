@@ -1,3 +1,11 @@
+---
+title: "Amos 6"
+linkTitle: "6"
+description: "A. R. Fausset's commentary on Amos 6: Denunciation of Both the Sister Nations (Especially Their Nobles) For Wanton Security—Zion, as Well as Samaria: Threat."
+author: "A. R. Fausset"
+weight: 7
+---
+
 # Amos — Chapter 6
 
 [Am 6:1-14](/bible/kjv/amos/chapter-6). Denunciation of Both the Sister Nations (Especially Their Nobles) For Wanton Security—Zion, as Well as Samaria: Threat of the Exile: Ruin of Their Palaces and Slaughter of the People: Their Perverse Injustice.

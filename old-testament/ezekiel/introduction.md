@@ -1,7 +1,13 @@
-# Ezekiel — Introduction
+---
+title: "Ezekiel — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Ezekiel details the priest-prophet's exile in Babylon, symbolic visions, chronological structure, and prophetic style."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Book of the Prophet Ezekiel**  
-> *Commentary by A. R. Faussett*
+# Ezekiel — Introduction
 
 The name Ezekiel means "(whom) God will strengthen" [Gesenius]; or, "God will prevail" [Rosenmuller]. His father was Buzi ([Eze 1:3](/bible/kjv/ezekiel/chapter-1)), a priest, and he probably exercised the priestly office himself at Jerusalem, previous to his captivity, as appears from the matured priestly character to be seen in his prophecies, a circumstance which much increased his influence with his captive fellow countrymen at Babylon. Tradition represents Sarera as the land of his nativity. His call to prophesy was in the fifth year from the date of his being carried away with Jehoiachin (see [2Ki 24:11-15](/bible/kjv/2-kings/chapter-24)) by Nebuchadnezzar, 599 B.C. The best portions of the people seem to have been among the first carried away ([Eze 11:16](/bible/kjv/ezekiel/chapter-11); [Jer 24:2-7](/bible/kjv/jeremiah/chapter-24), [8](/bible/kjv/jeremiah/chapter-24), [10](/bible/kjv/jeremiah/chapter-24)). The ungodly were willing to do anything to remain in their native land; whereas the godly believed the prophets and obeyed the first summons to surrender, as the only path of safety. These latter, as adhering to the theocratic principle, were among the earliest to be removed by the Chaldeans, who believed that, if they were out of the way, the nation would fall to pieces of itself. They were despised by their brethren in the Holy Land not yet captives, as having no share in the temple sacrifices. Thus Ezekiel's sphere of labor was one happier and less impeded by his countrymen than that of Jeremiah at home. The vicinity of the river Chebar, which flows into the Euphrates near Circeslum, was the first scene of his prophecies ([Eze 1:1](/bible/kjv/ezekiel/chapter-1)). Tel-Abib there (now Thallaba) was his place of residence ([Eze 3:15](/bible/kjv/ezekiel/chapter-3)), whither the elders used to come to inquire as to God's messages through him. They were eager to return to Jerusalem, but he taught them that they must first return to their God. He continued to prophesy for at least twenty-two years, that is, to the twenty-seventh year of the captivity ([Eze 29:17](/bible/kjv/ezekiel/chapter-29)), and probably remained with the captives by the Chebar the rest of his life. A treatise, falsely attributed to Epiphanius, states a tradition that he was killed at Babylon by a prince of his people whom he had reproved for idolatry.
 

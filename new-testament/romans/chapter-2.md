@@ -1,3 +1,11 @@
+---
+title: "Romans 2"
+linkTitle: "2"
+description: "David Brown's commentary on Romans 2: The Jew under Like Condemnation with the Gentile. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 3
+---
+
 # Romans — Chapter 2
 
 [Ro 2:1-29](/bible/kjv/romans/chapter-2). The Jew under Like Condemnation with the Gentile.

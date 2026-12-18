@@ -1,3 +1,11 @@
+---
+title: "Numbers 17"
+linkTitle: "17"
+description: "Robert Jamieson's commentary on Numbers 17: Aaron's Rod Flourishes. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 17
+---
+
 # Numbers — Chapter 17
 
 [Nu 17:1-13](/bible/kjv/numbers/chapter-17). Aaron's Rod Flourishes.

@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 25"
+linkTitle: "25"
+description: "A. R. Fausset's commentary on Jeremiah 25: Prophecy of the Seventy Years' Captivity; and after That the Destruction of Babylon, and of All the Nations."
+author: "A. R. Fausset"
+weight: 26
+---
+
 # Jeremiah — Chapter 25
 
 [Jer 25:1-38](/bible/kjv/jeremiah/chapter-25). Prophecy of the Seventy Years' Captivity; and after That the Destruction of Babylon, and of All the Nations That Oppressed the Jews.

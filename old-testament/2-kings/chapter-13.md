@@ -1,3 +1,11 @@
+---
+title: "2 Kings 13"
+linkTitle: "13"
+description: "Robert Jamieson's commentary on 2 Kings 13: Jehoahaz's Wicked Reign over Israel. Joash Succeeds Him."
+author: "Robert Jamieson"
+weight: 13
+---
+
 # Second Kings — Chapter 13
 
 [2Ki 13:1-7](/bible/kjv/2-kings/chapter-13). Jehoahaz's Wicked Reign over Israel.

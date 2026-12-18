@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 11"
+linkTitle: "11"
+description: "Robert Jamieson's commentary on Deuteronomy 11: An Exhortation to Obedience. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 11
+---
+
 # Deuteronomy — Chapter 11
 
 [De 11:1-32](/bible/kjv/deuteronomy/chapter-11). An Exhortation to Obedience.

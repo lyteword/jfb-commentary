@@ -1,3 +1,11 @@
+---
+title: "Amos 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Amos 1: God's Judgments on Syria, Philistia, Tyre, Edom, and Ammon."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Amos — Chapter 1
 
 [Am 1:1-15](/bible/kjv/amos/chapter-1). God's Judgments on Syria, Philistia, Tyre, Edom, and Ammon.

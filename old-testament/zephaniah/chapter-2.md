@@ -1,3 +1,11 @@
+---
+title: "Zephaniah 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Zephaniah 2: Exhortation to Repent before the Chaldean Invaders Come. Doom of Judah's Foes, the Philistines, Moab, Ammon."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Zephaniah — Chapter 2
 
 [Zep 2:1-15](/bible/kjv/zephaniah/chapter-2). Exhortation to Repent before the Chaldean Invaders Come. Doom of Judah's Foes, the Philistines, Moab, Ammon, with Their Idols, and Ethiopia and Assyria.

@@ -1,3 +1,11 @@
+---
+title: "Luke 11"
+linkTitle: "11"
+description: "David Brown's commentary on Luke 11: The Disciples Taught to Pray. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 12
+---
+
 # Luke — Chapter 11
 
 [Lu 11:1-13](/bible/kjv/luke/chapter-11). The Disciples Taught to Pray.

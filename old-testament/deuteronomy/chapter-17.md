@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 17"
+linkTitle: "17"
+description: "Robert Jamieson's commentary on Deuteronomy 17: Things Sacrificed Must Be Sound. Idolaters Must Be Slain. The Priests and Judges to Determine Controversies."
+author: "Robert Jamieson"
+weight: 17
+---
+
 # Deuteronomy — Chapter 17
 
 [De 17:1](/bible/kjv/deuteronomy/chapter-17). Things Sacrificed Must Be Sound.

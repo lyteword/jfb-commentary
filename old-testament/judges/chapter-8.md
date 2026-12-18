@@ -1,3 +1,11 @@
+---
+title: "Judges 8"
+linkTitle: "8"
+description: "Robert Jamieson's commentary on Judges 8: The Ephraimites Offended, but Pacified. Zebah and Zalmunna Taken. Midian Subdued."
+author: "Robert Jamieson"
+weight: 8
+---
+
 # Judges — Chapter 8
 
 [Jud 8:1-9](/bible/kjv/judges/chapter-8). The Ephraimites Offended, but Pacified.

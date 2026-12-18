@@ -1,3 +1,11 @@
+---
+title: "Malachi 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Malachi 2: Reproof of the Priests for Violating the Covenant; and the People Also for Mixed Marriages and Unfaithfulness."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Malachi — Chapter 2
 
 [Mal 2:1-17](/bible/kjv/malachi/chapter-2). Reproof of the Priests for Violating the Covenant; and the People Also for Mixed Marriages and Unfaithfulness.

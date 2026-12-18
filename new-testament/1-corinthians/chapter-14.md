@@ -1,3 +1,11 @@
+---
+title: "1 Corinthians 14"
+linkTitle: "14"
+description: "A. R. Fausset's commentary on 1 Corinthians 14: Superiority of Prophecy over Tongues. Rules for the Exercise of Gifts in the Congregation."
+author: "A. R. Fausset"
+weight: 15
+---
+
 # First Corinthians — Chapter 14
 
 [1Co 14:1-25](/bible/kjv/1-corinthians/chapter-14). Superiority of Prophecy over Tongues.

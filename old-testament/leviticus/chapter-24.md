@@ -1,3 +1,11 @@
+---
+title: "Leviticus 24"
+linkTitle: "24"
+description: "Robert Jamieson's commentary on Leviticus 24: Oil for the Lamps. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 24
+---
+
 # Leviticus — Chapter 24
 
 [Le 24:1-23](/bible/kjv/leviticus/chapter-24). Oil for the Lamps.

@@ -1,3 +1,11 @@
+---
+title: "Colossians 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on Colossians 4: Exhortations Continued. To Prayer: Wisdom in Relation to the Unconverted: As to the Bearers of the Epistle."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Colossians — Chapter 4
 
 [Col 4:1-18](/bible/kjv/colossians/chapter-4). Exhortations Continued. To Prayer: Wisdom in Relation to the Unconverted: As to the Bearers of the Epistle, Tychicus and Onesimus: Closing Salutations.

@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 11"
+linkTitle: "11"
+description: "Robert Jamieson's commentary on 2 Chronicles 11: Rehoboam, Raising an Army to Subdue Israel, Is Forbidden by Shemaiah. His Wives and Children."
+author: "Robert Jamieson"
+weight: 11
+---
+
 # Second Chronicles — Chapter 11
 
 [2Ch 11:1-17](/bible/kjv/2-chronicles/chapter-11). Rehoboam, Raising an Army to Subdue Israel, Is Forbidden by Shemaiah.

@@ -1,3 +1,11 @@
+---
+title: "2 Kings 9"
+linkTitle: "9"
+description: "Robert Jamieson's commentary on 2 Kings 9: Jehu Is Anointed. Ahaziah Is Slain. Jezebel Eaten by Dogs."
+author: "Robert Jamieson"
+weight: 9
+---
+
 # Second Kings — Chapter 9
 
 [2Ki 9:1-23](/bible/kjv/2-kings/chapter-9). Jehu Is Anointed.

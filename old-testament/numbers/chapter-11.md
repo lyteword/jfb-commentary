@@ -1,3 +1,11 @@
+---
+title: "Numbers 11"
+linkTitle: "11"
+description: "Robert Jamieson's commentary on Numbers 11: Manna Loathed. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 11
+---
+
 # Numbers — Chapter 11
 
 [Nu 11:1-35](/bible/kjv/numbers/chapter-11). Manna Loathed.

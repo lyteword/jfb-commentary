@@ -1,3 +1,11 @@
+---
+title: "Acts 3"
+linkTitle: "3"
+description: "David Brown's commentary on Acts 3: Peter Heals a Lame Man at the Temple Gate—Hs Address to the Wondering Multitude."
+author: "David Brown"
+weight: 4
+---
+
 # Acts — Chapter 3
 
 [Ac 3:1-26](/bible/kjv/acts/chapter-3). Peter Heals a Lame Man at the Temple Gate—Hs Address to the Wondering Multitude.

@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 16"
+linkTitle: "16"
+description: "Robert Jamieson's commentary on 2 Chronicles 16: Asa, by a League with the Syrians, Diverts Baasha from Building Ramah."
+author: "Robert Jamieson"
+weight: 16
+---
+
 # Second Chronicles — Chapter 16
 
 [2Ch 16:1-14](/bible/kjv/2-chronicles/chapter-16). Asa, by a League with the Syrians, Diverts Baasha from Building Ramah.

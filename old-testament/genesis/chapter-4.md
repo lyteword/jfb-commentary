@@ -1,3 +1,11 @@
+---
+title: "Genesis 4"
+linkTitle: "4"
+description: "Robert Jamieson's commentary on Genesis 4: Birth of Cain and Abel. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 4
+---
+
 # Genesis — Chapter 4
 
 [Ge 4:1-26](/bible/kjv/genesis/chapter-4). Birth of Cain and Abel.

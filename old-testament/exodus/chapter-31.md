@@ -1,3 +1,11 @@
+---
+title: "Exodus 31"
+linkTitle: "31"
+description: "Robert Jamieson's commentary on Exodus 31: Bezaleel and Aholiab. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 31
+---
+
 # Exodus — Chapter 31
 
 [Ex 31:1-18](/bible/kjv/exodus/chapter-31). Bezaleel and Aholiab.

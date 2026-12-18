@@ -1,3 +1,11 @@
+---
+title: "Hebrews 13"
+linkTitle: "13"
+description: "A. R. Fausset's commentary on Hebrews 13: Exhortation to Various Graces, Especially Constancy in Faith, Following Jesus amidst Reproaches."
+author: "A. R. Fausset"
+weight: 14
+---
+
 # Hebrews — Chapter 13
 
 [Heb 13:1-25](/bible/kjv/hebrews/chapter-13). Exhortation to Various Graces, Especially Constancy in Faith, Following Jesus amidst Reproaches. Conclusion, with Pieces of Intelligence and Salutations.

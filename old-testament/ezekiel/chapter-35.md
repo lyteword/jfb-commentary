@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 35"
+linkTitle: "35"
+description: "A. R. Fausset's commentary on Ezekiel 35: Judgment on Edom. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 36
+---
+
 # Ezekiel — Chapter 35
 
 [Eze 35:1-15](/bible/kjv/ezekiel/chapter-35). Judgment on Edom.

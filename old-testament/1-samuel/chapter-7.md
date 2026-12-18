@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 7"
+linkTitle: "7"
+description: "Robert Jamieson's commentary on 1 Samuel 7: The Ark at Kirjath-jearim. The Israelites, through Samuel's Influence, Solemnly Repent at Mizpeh."
+author: "Robert Jamieson"
+weight: 7
+---
+
 # First Samuel — Chapter 7
 
 [1Sa 7:1](/bible/kjv/1-samuel/chapter-7), [2](/bible/kjv/1-samuel/chapter-7). The Ark at Kirjath-jearim.

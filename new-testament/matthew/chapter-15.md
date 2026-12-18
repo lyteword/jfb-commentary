@@ -1,3 +1,11 @@
+---
+title: "Matthew 15"
+linkTitle: "15"
+description: "David Brown's commentary on Matthew 15: Discourse on Ceremonial Pollution. ( = Mr 7:1, 23). The Woman of Canaan and Her Daughter."
+author: "David Brown"
+weight: 16
+---
+
 # Matthew — Chapter 15
 
 [Mt 15:1-20](/bible/kjv/matthew/chapter-15). Discourse on Ceremonial Pollution. ( = [Mr 7:1](/bible/kjv/mark/chapter-7), [23](/bible/kjv/mark/chapter-7)).

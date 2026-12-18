@@ -1,3 +1,11 @@
+---
+title: "Matthew 10"
+linkTitle: "10"
+description: "David Brown's commentary on Matthew 10: Mission of the Twelve Apostles. ( = Mr 6:7-13; Lu 9:1-6). The Twelve Receive Their Instructions."
+author: "David Brown"
+weight: 11
+---
+
 # Matthew — Chapter 10
 
 [Mt 10:1-5](/bible/kjv/matthew/chapter-10). Mission of the Twelve Apostles. ( = [Mr 6:7-13](/bible/kjv/mark/chapter-6); [Lu 9:1-6](/bible/kjv/luke/chapter-9)).

@@ -1,3 +1,11 @@
+---
+title: "Luke 18"
+linkTitle: "18"
+description: "David Brown's commentary on Luke 18: Parable of the Importunate Widow. Parable of the Pharisee and the Publican."
+author: "David Brown"
+weight: 19
+---
+
 # Luke — Chapter 18
 
 [Lu 18:1-8](/bible/kjv/luke/chapter-18). Parable of the Importunate Widow.

@@ -1,3 +1,11 @@
+---
+title: "Leviticus 8"
+linkTitle: "8"
+description: "Robert Jamieson's commentary on Leviticus 8: Moses Consecrates Aaron and His Sons. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 8
+---
+
 # Leviticus — Chapter 8
 
 [Le 8:1-36](/bible/kjv/leviticus/chapter-8). Moses Consecrates Aaron and His Sons.

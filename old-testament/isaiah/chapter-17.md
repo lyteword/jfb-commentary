@@ -1,3 +1,11 @@
+---
+title: "Isaiah 17"
+linkTitle: "17"
+description: "A. R. Fausset's commentary on Isaiah 17: Prophecy Concerning Damascus and Its Ally Samaria, that is, Syria and Israel, which had leagued together (seventh."
+author: "A. R. Fausset"
+weight: 18
+---
+
 # Isaiah — Chapter 17
 
 [Isa 17:1-11](/bible/kjv/isaiah/chapter-17). Prophecy Concerning Damascus and Its Ally Samaria, that is, Syria and Israel, which had leagued together (seventh and eighth chapters).

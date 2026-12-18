@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 16"
+linkTitle: "16"
+description: "Robert Jamieson's commentary on Deuteronomy 16: The Feast of the Passover. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 16
+---
+
 # Deuteronomy — Chapter 16
 
 [De 16:1-22](/bible/kjv/deuteronomy/chapter-16). The Feast of the Passover.

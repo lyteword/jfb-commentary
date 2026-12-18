@@ -1,3 +1,11 @@
+---
+title: "Zechariah 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on Zechariah 5: Sixth Vision. The Flying Roll. The fraudulent and perjuring transgressors of the law shall be extirpated from Judea."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # Zechariah — Chapter 5
 
 [Zec 5:1-4](/bible/kjv/zechariah/chapter-5). Sixth Vision. The Flying Roll. *The fraudulent and perjuring transgressors of the law shall be extirpated from Judea.*

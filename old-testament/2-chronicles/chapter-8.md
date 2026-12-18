@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 8"
+linkTitle: "8"
+description: "Robert Jamieson's commentary on 2 Chronicles 8: Solomon's Buildings. The Canaanites Made Tributaries. Solomon's Festival Sacrifices."
+author: "Robert Jamieson"
+weight: 8
+---
+
 # Second Chronicles — Chapter 8
 
 [2Ch 8:1-6](/bible/kjv/2-chronicles/chapter-8). Solomon's Buildings.

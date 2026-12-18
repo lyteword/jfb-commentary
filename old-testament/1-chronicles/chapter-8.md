@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 8"
+linkTitle: "8"
+description: "Robert Jamieson's commentary on 1 Chronicles 8: Sons and Chief Men of Benjamin. Stock of Saul and Jonathan."
+author: "Robert Jamieson"
+weight: 8
+---
+
 # First Chronicles — Chapter 8
 
 [1Ch 8:1-32](/bible/kjv/1-chronicles/chapter-8). Sons and Chief Men of Benjamin.

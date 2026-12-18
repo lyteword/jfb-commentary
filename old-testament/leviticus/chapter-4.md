@@ -1,3 +1,11 @@
+---
+title: "Leviticus 4"
+linkTitle: "4"
+description: "Robert Jamieson's commentary on Leviticus 4: Sin Offering of Ignorance. Sin Offering for the Priest."
+author: "Robert Jamieson"
+weight: 4
+---
+
 # Leviticus — Chapter 4
 
 [Le 4:1](/bible/kjv/leviticus/chapter-4), [2](/bible/kjv/leviticus/chapter-4). Sin Offering of Ignorance.

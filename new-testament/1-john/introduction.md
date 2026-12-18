@@ -1,7 +1,13 @@
-# First John — Introduction
+---
+title: "1 John — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to 1 John explores early church testimonies, Johannine authorship, its link to the Fourth Gospel, and anti-Gnostic purpose."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The First General Epistle of John**  
-> *Commentary by A. R. Faussett*
+# First John — Introduction
 
 Authorship.—Polycarp, the disciple of John [*Epistle to the Philippians,* 7], quotes [1Jo 4:3](/bible/kjv/1-john/chapter-4). Eusebius [*Ecclesiastical History,* 3.39] says of Papias, a hearer of John, and a friend of Polycarp, "He used testimonies from the First Epistle of John." Irenæus, according to Eusebius [*Ecclesiastical History,* 5.8], often quoted this Epistle. So in his work *Against Heresies* [3.15; 5, 8] he quotes from John by name, [1Jo 2:18](/bible/kjv/1-john/chapter-2), &c.; and in [3.16,7], he quotes [1Jo 4:1-3](/bible/kjv/1-john/chapter-4); [5:1](/bible/kjv/1-john/chapter-5), and [2Jo 7, 8](/bible/kjv/2-john/chapter-1). Clement of Alexandria [*Miscellanies,* 2.66, p. 464] refers to [1Jo 5:16](/bible/kjv/1-john/chapter-5), as in John's *larger Epistle.* See other quotations [*Miscellanies,* 3.32,42; 4.102]. Tertullian [*Against Marcion,* 5.16] refers to [1Jo 4:1](/bible/kjv/1-john/chapter-4), &c.; [*Against Praxeas,* 15], to [1Jo 1:1](/bible/kjv/1-john/chapter-1). See his other quotations [*Against Praxeas,* 28; *Against the Gnostics,* 12]. Cyprian [*Epistles,* 28 (24)], quotes as John's, [1Jo 2:3](/bible/kjv/1-john/chapter-2), [4](/bible/kjv/1-john/chapter-2); and [*On the Lord's Prayer,* 5] quotes [1Jo 2:15-17](/bible/kjv/1-john/chapter-2); and [*On Works and Alms,* 3], [1Jo 1:8](/bible/kjv/1-john/chapter-1); and [*On the Advantage of Patience,* 2] quotes [1Jo 2:6](/bible/kjv/1-john/chapter-2). Muratori's *Fragment on the Canon of Scripture* states, "There are two of John (the Gospel and Epistle?) esteemed Catholic," and quotes [1Jo 1:3](/bible/kjv/1-john/chapter-1). The *Peschito Syriac* contains it. Origen (in Eusebius [*Ecclesiastical History,* 6.25]) speaks of the First Epistle as genuine, and "probably the second and third, though all do not recognize the latter two"; on the Gospel of John, [*Commentary on John,* 13.2], he quotes [1Jo 1:5](/bible/kjv/1-john/chapter-1). Dionysius of Alexandria, Origen's scholar, cites the words of this Epistle as those of the Evangelist John. Eusebius [*Ecclesiastical History,* 3.24], says, John's first Epistle and Gospel are *acknowledged without question* by those of the present day, as well as by the ancients. So also Jerome [*On Illustrious Men*]. The opposition of Cosmas Indicopleustes, in the sixth century, and that of Marcion because our Epistle was inconsistent with his views, are of no weight against such irrefragable testimony.
 

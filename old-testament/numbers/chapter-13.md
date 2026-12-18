@@ -1,3 +1,11 @@
+---
+title: "Numbers 13"
+linkTitle: "13"
+description: "Robert Jamieson's commentary on Numbers 13: The Names of the Men Who Were Sent to Search the Land."
+author: "Robert Jamieson"
+weight: 13
+---
+
 # Numbers — Chapter 13
 
 [Nu 13:1-33](/bible/kjv/numbers/chapter-13). The Names of the Men Who Were Sent to Search the Land.

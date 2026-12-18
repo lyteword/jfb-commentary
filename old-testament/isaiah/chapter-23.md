@@ -1,3 +1,11 @@
+---
+title: "Isaiah 23"
+linkTitle: "23"
+description: "A. R. Fausset's commentary on Isaiah 23: Prophecy Respecting Tyre. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 24
+---
+
 # Isaiah — Chapter 23
 
 [Isa 23:1-18](/bible/kjv/isaiah/chapter-23). Prophecy Respecting Tyre.

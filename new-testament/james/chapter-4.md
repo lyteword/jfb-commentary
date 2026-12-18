@@ -1,3 +1,11 @@
+---
+title: "James 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on James 4: Against Fightings and Their Source; Worldly Lusts; Uncharitable Judgments, and Presumptuous Reckoning on the Future."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # James — Chapter 4
 
 [Jas 4:1-17](/bible/kjv/james/chapter-4). Against Fightings and Their Source; Worldly Lusts; Uncharitable Judgments, and Presumptuous Reckoning on the Future.

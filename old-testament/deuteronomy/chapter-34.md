@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 34"
+linkTitle: "34"
+description: "Robert Jamieson's commentary on Deuteronomy 34: Moses from Mount Nebo Views the Land. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 34
+---
+
 # Deuteronomy — Chapter 34
 
 [De 34:1-12](/bible/kjv/deuteronomy/chapter-34). Moses from Mount Nebo Views the Land.

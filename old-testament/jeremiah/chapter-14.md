@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 14"
+linkTitle: "14"
+description: "A. R. Fausset's commentary on Jeremiah 14: Prophecies on the Occasion of a Drought Sent in Judgment on Judea."
+author: "A. R. Fausset"
+weight: 15
+---
+
 # Jeremiah — Chapter 14
 
 [Jer 14:1-22](/bible/kjv/jeremiah/chapter-14). Prophecies on the Occasion of a Drought Sent in Judgment on Judea.

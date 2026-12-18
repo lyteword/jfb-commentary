@@ -1,7 +1,13 @@
-# Ecclesiastes — Introduction
+---
+title: "Ecclesiastes — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Ecclesiastes examines the Hebrew title Koheleth, Solomonic authorship, historical setting, and the book's unifying design."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **Ecclesiastes; or, the Preacher — The Greek title in the LXX**  
-> *Commentary by A. R. Faussett*
+# Ecclesiastes — Introduction
 
 The Hebrew *title* is *Koheleth,* which the speaker in it applies to himself ([Ec 1:12](/bible/kjv/ecclesiastes/chapter-1)), "I, *Koheleth,* was king over Israel." It means an *Assembler* or *Convener of a meeting* and a *Preacher* to such a meeting. The feminine form of the Hebrew noun, and its construction once ([Ec 7:27](/bible/kjv/ecclesiastes/chapter-7)) with a feminine verb, show that it not only signifies *Solomon,* the Preacher to assemblies (in which case it is construed with the verb or noun masculine), but also *Divine Wisdom* (feminine in *Hebrew*) speaking by the mouth of the inspired king. In six cases out of seven it is construed with the masculine. Solomon was endowed with inspired wisdom ([1Ki 3:5-14](/bible/kjv/1-kings/chapter-3); [6:11](/bible/kjv/1-kings/chapter-6), [12](/bible/kjv/1-kings/chapter-6); [9:1-9](/bible/kjv/1-kings/chapter-9); [11:9-11](/bible/kjv/1-kings/chapter-11)), specially fitting him for the task. The Orientals delight in such meetings for grave discourse. Thus the Arabs formerly had an assembly yearly, at Ocadh, for hearing and reciting poems. Compare "Masters of assemblies" (see on [Ec 12:11](/bible/kjv/ecclesiastes/chapter-12), also [Ec 12:9](/bible/kjv/ecclesiastes/chapter-12)). "The Preacher taught the people knowledge," probably *viva voce* ("orally"); [1Ki 4:34](/bible/kjv/1-kings/chapter-4); [10:2](/bible/kjv/1-kings/chapter-10), [8](/bible/kjv/1-kings/chapter-10), [24](/bible/kjv/1-kings/chapter-10); [2Ch 9:1](/bible/kjv/2-chronicles/chapter-9), [7](/bible/kjv/2-chronicles/chapter-9), [23](/bible/kjv/2-chronicles/chapter-9), plainly refer to a somewhat public divan met for literary discussion. So "spake," thrice repeated ([1Ki 4:32](/bible/kjv/1-kings/chapter-4), [33](/bible/kjv/1-kings/chapter-4)), refers not to *written* compositions, but to addresses *spoken* in assemblies convened for the purpose. The Holy Ghost, no doubt, signifies also by the term that Solomon's doctrine is intended for the "great congregation," the Church of all places and ages ([Ps 22:25](/bible/kjv/psalms/psalm-22); [49:2-4](/bible/kjv/psalms/psalm-49)).
 

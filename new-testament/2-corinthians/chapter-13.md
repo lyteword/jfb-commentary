@@ -1,3 +1,11 @@
+---
+title: "2 Corinthians 13"
+linkTitle: "13"
+description: "A. R. Fausset's commentary on 2 Corinthians 13: He Threatens a Severe Proof of His Apostolic Authority, but Prefers They Would Spare Him the Necessity for It."
+author: "A. R. Fausset"
+weight: 14
+---
+
 # Second Corinthians — Chapter 13
 
 [2Co 13:1-14](/bible/kjv/2-corinthians/chapter-13). He Threatens a Severe Proof of His Apostolic Authority, but Prefers They Would Spare Him the Necessity for It.

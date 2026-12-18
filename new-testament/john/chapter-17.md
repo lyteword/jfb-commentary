@@ -1,3 +1,11 @@
+---
+title: "John 17"
+linkTitle: "17"
+description: "David Brown's commentary on John 17: The Intercessory Prayer. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 18
+---
+
 # John — Chapter 17
 
 [Joh 17:1-26](/bible/kjv/john/chapter-17). The Intercessory Prayer.

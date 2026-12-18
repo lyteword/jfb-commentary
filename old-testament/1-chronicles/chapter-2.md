@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 2"
+linkTitle: "2"
+description: "Robert Jamieson's commentary on 1 Chronicles 2: Sons of Israel. Posterity of Judah. Children of Jesse."
+author: "Robert Jamieson"
+weight: 2
+---
+
 # First Chronicles — Chapter 2
 
 [1Ch 2:1](/bible/kjv/1-chronicles/chapter-2), [2](/bible/kjv/1-chronicles/chapter-2). Sons of Israel.

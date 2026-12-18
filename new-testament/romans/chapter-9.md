@@ -1,3 +1,11 @@
+---
+title: "Romans 9"
+linkTitle: "9"
+description: "David Brown's commentary on Romans 9: The Bearing of the Foregoing Truths upon the Condition and Destiny of the Chosen People—Election—The Calling."
+author: "David Brown"
+weight: 10
+---
+
 # Romans — Chapter 9
 
 [Ro 9:1-33](/bible/kjv/romans/chapter-9). The Bearing of the Foregoing Truths upon the Condition and Destiny of the Chosen People—Election—The Calling of the Gentiles.

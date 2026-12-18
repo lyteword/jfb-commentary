@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 6"
+linkTitle: "6"
+description: "Robert Jamieson's commentary on 2 Samuel 6: David Fetches the Ark from Kirjath-jearim on a New Cart. Uzzah Smitten. David Afterwards Brings the Ark to Zion."
+author: "Robert Jamieson"
+weight: 6
+---
+
 # Second Samuel — Chapter 6
 
 [2Sa 6:1-5](/bible/kjv/2-samuel/chapter-6). David Fetches the Ark from Kirjath-jearim on a New Cart.

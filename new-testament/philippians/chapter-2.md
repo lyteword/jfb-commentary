@@ -1,3 +1,11 @@
+---
+title: "Philippians 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Philippians 2: Continued Exhortation: To Unity: To Humility after Christ's Example, Whose Glory Followed His Humiliation."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Philippians — Chapter 2
 
 [Php 2:1-30](/bible/kjv/philippians/chapter-2). Continued Exhortation: To Unity: To Humility after Christ's Example, Whose Glory Followed His Humiliation: To Earnestness in Seeking Perfection, that They May Be His Joy in the Day of Christ: His Joyful Readiness to Be Offered Now by Death, so as to Promote Their Faith. His Intention to Send Timothy: His Sending Epaphroditus Meantime.

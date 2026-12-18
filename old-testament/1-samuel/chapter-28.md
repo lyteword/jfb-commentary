@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 28"
+linkTitle: "28"
+description: "Robert Jamieson's commentary on 1 Samuel 28: Achish's Confidence in David. Saul Seeks a Witch, Who, Being Encouraged by Him, Raises Up Samuel."
+author: "Robert Jamieson"
+weight: 28
+---
+
 # First Samuel — Chapter 28
 
 [1Sa 28:1-6](/bible/kjv/1-samuel/chapter-28). Achish's Confidence in David.

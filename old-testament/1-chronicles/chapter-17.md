@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 17"
+linkTitle: "17"
+description: "Robert Jamieson's commentary on 1 Chronicles 17: David Forbidden to Build God a House. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 17
+---
+
 # First Chronicles — Chapter 17
 
 [1Ch 17:1-10](/bible/kjv/1-chronicles/chapter-17). David Forbidden to Build God a House.

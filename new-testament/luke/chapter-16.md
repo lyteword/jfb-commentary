@@ -1,3 +1,11 @@
+---
+title: "Luke 16"
+linkTitle: "16"
+description: "David Brown's commentary on Luke 16: Parables of the Unjust Steward and of the Rich Man and Lazarus, or, the Right Use of Money."
+author: "David Brown"
+weight: 17
+---
+
 # Luke — Chapter 16
 
 [Lu 16:1-31](/bible/kjv/luke/chapter-16). Parables of the Unjust Steward and of the Rich Man and Lazarus, or, the Right Use of Money.

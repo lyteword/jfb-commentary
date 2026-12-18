@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 14"
+linkTitle: "14"
+description: "A. R. Fausset's commentary on Ezekiel 14: Hypocritical Inquirers Are Answered According to Their Hypocrisy."
+author: "A. R. Fausset"
+weight: 15
+---
+
 # Ezekiel — Chapter 14
 
 [Eze 14:1-23](/bible/kjv/ezekiel/chapter-14). Hypocritical Inquirers Are Answered According to Their Hypocrisy. The Calamities Coming on the People; but a Remnant Is to Escape.

@@ -1,3 +1,12 @@
+---
+title: "Chronological Table of the Miracles of Christ"
+linkTitle: "Miracles of Christ"
+description: "David Brown's chronological reference table of the miracles of Jesus Christ, showing where each miracle was wrought and recorded across the four Gospels."
+author: "David Brown"
+weight: 6
+toc: true
+---
+
 # Chronological Table of the Miracles of Christ
 
 *By David Brown*

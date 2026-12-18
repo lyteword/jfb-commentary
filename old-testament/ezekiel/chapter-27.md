@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 27"
+linkTitle: "27"
+description: "A. R. Fausset's commentary on Ezekiel 27: Tyre's Former Greatness, Suggesting a Lamentation over Her Sad Downfall."
+author: "A. R. Fausset"
+weight: 28
+---
+
 # Ezekiel — Chapter 27
 
 [Eze 27:1-36](/bible/kjv/ezekiel/chapter-27). Tyre's Former Greatness, Suggesting a Lamentation over Her Sad Downfall.

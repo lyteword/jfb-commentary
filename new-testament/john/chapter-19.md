@@ -1,3 +1,11 @@
+---
+title: "John 19"
+linkTitle: "19"
+description: "David Brown's commentary on John 19: Jesus before Pilate—Scourged—Treated with Other Severities and Insults—Delivered Up, and Led Away to Be Crucified."
+author: "David Brown"
+weight: 20
+---
+
 # John — Chapter 19
 
 [Joh 19:1-16](/bible/kjv/john/chapter-19). Jesus before Pilate—Scourged—Treated with Other Severities and Insults—Delivered Up, and Led Away to Be Crucified.

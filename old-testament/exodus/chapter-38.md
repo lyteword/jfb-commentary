@@ -1,3 +1,11 @@
+---
+title: "Exodus 38"
+linkTitle: "38"
+description: "Robert Jamieson's commentary on Exodus 38: Furniture of the Tabernacle. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 38
+---
+
 # Exodus — Chapter 38
 
 [Ex 38:1-31](/bible/kjv/exodus/chapter-38). Furniture of the Tabernacle.

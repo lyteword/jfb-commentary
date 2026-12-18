@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 21"
+linkTitle: "21"
+description: "Robert Jamieson's commentary on Deuteronomy 21: Expiation of Uncertain Murder. The Treatment of a Captive Taken to Wife."
+author: "Robert Jamieson"
+weight: 21
+---
+
 # Deuteronomy — Chapter 21
 
 [De 21:1-9](/bible/kjv/deuteronomy/chapter-21). Expiation of Uncertain Murder.

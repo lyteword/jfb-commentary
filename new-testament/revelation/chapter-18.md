@@ -1,3 +1,11 @@
+---
+title: "Revelation 18"
+linkTitle: "18"
+description: "A. R. Fausset's commentary on Revelation 18: Babylon's Fall: God's People Called Out of Her: The Kings and Merchants of the Earth Mourn, While the Saints."
+author: "A. R. Fausset"
+weight: 19
+---
+
 # Revelation — Chapter 18
 
 [Re 18:1-24](/bible/kjv/revelation/chapter-18). Babylon's Fall: God's People Called Out of Her: The Kings and Merchants of the Earth Mourn, While the Saints Rejoice at Her Fall.

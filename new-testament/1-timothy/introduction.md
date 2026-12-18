@@ -1,7 +1,13 @@
-# First Timothy — Introduction
+---
+title: "1 Timothy — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to 1 Timothy and the Pastoral Epistles defends Pauline authorship, chronology, and their response to early heresies."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Pastoral Epistles of Paul the Apostle to Timothy and Titus**  
-> *Commentary by A. R. Faussett*
+# First Timothy — Introduction
 
 Genuineness.—The ancient Church never doubted of their being canonical and written by Paul. They are in the *Peschito Syriac* version of the second century. Muratori's *Fragment on the Canon of Scripture,* at the close of the second century, acknowledges them as such. Irenæus [*Against Heresies,* 1; 3.3.3; 4.16.3; 2.14.8; 3.11.1; 1.16.3], quotes [1Ti 1:4](/bible/kjv/1-timothy/chapter-1), [9](/bible/kjv/1-timothy/chapter-1); [6:20](/bible/kjv/1-timothy/chapter-6); [2Ti 4:9-11](/bible/kjv/2-timothy/chapter-4); [Tit 3:10](/bible/kjv/titus/chapter-3). Clement of Alexandria [*Miscellanies,* 2, p. 457; 3, pp. 534, 536; 1, p. 350], quotes [1Ti 6:1](/bible/kjv/1-timothy/chapter-6), [20](/bible/kjv/1-timothy/chapter-6); Second Timothy, as to *deaconesses;* [Tit 1:12](/bible/kjv/titus/chapter-1). Tertullian [*The Prescription against Heretics,* 25; 6], quotes [1Ti 6:20](/bible/kjv/1-timothy/chapter-6); [2Ti 1:14](/bible/kjv/2-timothy/chapter-1); [1Ti 1:18](/bible/kjv/1-timothy/chapter-1); [6:13](/bible/kjv/1-timothy/chapter-6), &c.; [2Ti 2:2](/bible/kjv/2-timothy/chapter-2); [Tit 3:10](/bible/kjv/titus/chapter-3), [11](/bible/kjv/titus/chapter-3). Eusebius includes the three in the "universally acknowledged" Scriptures. Also Theophilus of Antioch [*To Autolychus,* 3.14], quotes [1Ti 2:1](/bible/kjv/1-timothy/chapter-2), [2](/bible/kjv/1-timothy/chapter-2); [Tit 3:1](/bible/kjv/titus/chapter-3), and Caius (in Eusebius [*Ecclesiastical History,* 6.20]) recognizes their authenticity. Clement of Rome, in the end of the first century, in his first *Epistle to the Corinthians* [29], quotes [1Ti 2:8](/bible/kjv/1-timothy/chapter-2). Ignatius, in the beginning of the second century, in *Epistle to Polycarp,* [6], alludes to [2Ti 2:4](/bible/kjv/2-timothy/chapter-2). Polycarp, in the beginning of the second century [*Epistle to the Philippians,* 4], alludes to [2Ti 2:4](/bible/kjv/2-timothy/chapter-2); and in the ninth chapter to [2Ti 4:10](/bible/kjv/2-timothy/chapter-4). Hegisippus, in the end of the second century, in Eusebius [*Ecclesiastical History,* 3.32], alludes to [1Ti 6:3](/bible/kjv/1-timothy/chapter-6), [20](/bible/kjv/1-timothy/chapter-6). Athenagoras, in the end of the second century, alludes to [1Ti 6:16](/bible/kjv/1-timothy/chapter-6). Justin Martyr, in the middle of the second century [*Dialogue with Trypho,* 47], alludes to [Tit 3:4](/bible/kjv/titus/chapter-3). The Gnostic Marcion alone rejected these Epistles.
 

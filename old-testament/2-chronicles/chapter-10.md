@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 10"
+linkTitle: "10"
+description: "Robert Jamieson's commentary on 2 Chronicles 10: Rehoboam Refusing the Old Men's Good Counsel."
+author: "Robert Jamieson"
+weight: 10
+---
+
 # Second Chronicles — Chapter 10
 
 [2Ch 10:1-15](/bible/kjv/2-chronicles/chapter-10). Rehoboam Refusing the Old Men's Good Counsel.

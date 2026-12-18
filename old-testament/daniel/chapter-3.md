@@ -1,3 +1,11 @@
+---
+title: "Daniel 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Daniel 3: Nebuchadnezzar's Idolatrous Image; Shadrach, Meshach, and Abed-nego Are Delivered from the Furnace."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Daniel — Chapter 3
 
 [Da 3:1-30](/bible/kjv/daniel/chapter-3). Nebuchadnezzar's Idolatrous Image; Shadrach, Meshach, and Abed-nego Are Delivered from the Furnace.

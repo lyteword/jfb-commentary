@@ -1,3 +1,11 @@
+---
+title: "Amos 7"
+linkTitle: "7"
+description: "A. R. Fausset's commentary on Amos 7: The seventh, eighth, and ninth chapters contain Visions, with Their Explanations."
+author: "A. R. Fausset"
+weight: 8
+---
+
 # Amos — Chapter 7
 
 [Am. 7:1-9](/bible/kjv/amos/chapter-7). The seventh, eighth, and ninth chapters contain Visions, with Their Explanations. The seventh chapter consists of two parts. First ([Am 7:1-9](/bible/kjv/amos/chapter-7)): Prophecies Illustrated by Three Symbols: (1) A vision of *grasshoppers* or young locusts, which devour the grass, but are removed at Amos' entreaty; (2) *Fire* drying up even the deep, and withering part of the land, but removed at Amos' entreaty; (3) A *plumb-line* to mark the buildings for destruction. Secondly ([Am 7:10-17](/bible/kjv/amos/chapter-7)): Narrative of Amaziah's Interruption of Amos in Consequence of the Foregoing Prophecies, and Prediction of His Doom.

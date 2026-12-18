@@ -1,3 +1,11 @@
+---
+title: "Numbers 30"
+linkTitle: "30"
+description: "Robert Jamieson's commentary on Numbers 30: Vows Are Not to Be Broken. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 30
+---
+
 # Numbers — Chapter 30
 
 [Nu 30:1-16](/bible/kjv/numbers/chapter-30). Vows Are Not to Be Broken.

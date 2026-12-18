@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 8"
+linkTitle: "8"
+description: "A. R. Fausset's commentary on Jeremiah 8: The Jew's Coming Punishment; Their Universal and Incurable Impenitence."
+author: "A. R. Fausset"
+weight: 9
+---
+
 # Jeremiah — Chapter 8
 
 [Jer 8:1-22](/bible/kjv/jeremiah/chapter-8). The Jew's Coming Punishment; Their Universal and Incurable Impenitence.

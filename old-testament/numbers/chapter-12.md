@@ -1,3 +1,11 @@
+---
+title: "Numbers 12"
+linkTitle: "12"
+description: "Robert Jamieson's commentary on Numbers 12: Miriam's and Aaron's Sedition. Miriam's Leprosy."
+author: "Robert Jamieson"
+weight: 12
+---
+
 # Numbers — Chapter 12
 
 [Nu 12:1-9](/bible/kjv/numbers/chapter-12). Miriam's and Aaron's Sedition.

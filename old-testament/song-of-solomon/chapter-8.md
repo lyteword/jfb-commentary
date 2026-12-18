@@ -1,3 +1,11 @@
+---
+title: "Song of Solomon 8"
+linkTitle: "8"
+description: "A. R. Fausset's commentary on Song of Solomon 8: He had been a brother already. Why, then, this prayer here? It refers to the time after His resurrection."
+author: "A. R. Fausset"
+weight: 9
+---
+
 # Song of Solomon — Chapter 8
 
 [So 8:1-14](/bible/kjv/song-of-solomon/chapter-8).

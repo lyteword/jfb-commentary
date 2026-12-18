@@ -1,3 +1,11 @@
+---
+title: "Genesis 2"
+linkTitle: "2"
+description: "Robert Jamieson's commentary on Genesis 2: The Narrative of the Six Days' Creation Continued. The course of the narrative is improperly broken by the division."
+author: "Robert Jamieson"
+weight: 2
+---
+
 # Genesis — Chapter 2
 
 [Ge 2:1](/bible/kjv/genesis/chapter-2). The Narrative of the Six Days' Creation Continued. The course of the narrative is improperly broken by the division of the chapter.

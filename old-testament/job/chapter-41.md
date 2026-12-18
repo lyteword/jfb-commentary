@@ -1,3 +1,11 @@
+---
+title: "Job 41"
+linkTitle: "41"
+description: "A. R. Fausset's commentary on Job 41: leviathan—literally, \"the twisted animal,\" gathering itself in folds: a synonym to the Thannin (Job 3:8, Margin."
+author: "A. R. Fausset"
+weight: 42
+---
+
 # Job — Chapter 41
 
 [Job 41:1-34](/bible/kjv/job/chapter-41).

@@ -1,3 +1,11 @@
+---
+title: "Nehemiah 6"
+linkTitle: "6"
+description: "Robert Jamieson's commentary on Nehemiah 6: Sanballat Practises against Nehemiah by Insidious Attempts."
+author: "Robert Jamieson"
+weight: 6
+---
+
 # Nehemiah — Chapter 6
 
 [Ne 6:1-19](/bible/kjv/nehemiah/chapter-6). Sanballat Practises against Nehemiah by Insidious Attempts.

@@ -1,3 +1,11 @@
+---
+title: "Numbers 20"
+linkTitle: "20"
+description: "Robert Jamieson's commentary on Numbers 20: The Death of Miriam. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 20
+---
+
 # Numbers — Chapter 20
 
 [Nu 20:1-29](/bible/kjv/numbers/chapter-20). The Death of Miriam.

@@ -1,3 +1,11 @@
+---
+title: "Leviticus 23"
+linkTitle: "23"
+description: "Robert Jamieson's commentary on Leviticus 23: Of Sundry Feasts. The Passover. The Sheaf of First Fruits."
+author: "Robert Jamieson"
+weight: 23
+---
+
 # Leviticus — Chapter 23
 
 [Le 23:1-4](/bible/kjv/leviticus/chapter-23). Of Sundry Feasts.

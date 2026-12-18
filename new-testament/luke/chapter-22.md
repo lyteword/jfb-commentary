@@ -1,3 +1,11 @@
+---
+title: "Luke 22"
+linkTitle: "22"
+description: "David Brown's commentary on Luke 22: Conspiracy of the Jewish Authorities to Put Jesus to Death—Compact with Judas."
+author: "David Brown"
+weight: 23
+---
+
 # Luke — Chapter 22
 
 [Lu 22:1-6](/bible/kjv/luke/chapter-22). Conspiracy of the Jewish Authorities to Put Jesus to Death—Compact with Judas.

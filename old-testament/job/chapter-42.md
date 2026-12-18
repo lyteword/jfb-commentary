@@ -1,3 +1,11 @@
+---
+title: "Job 42"
+linkTitle: "42"
+description: "A. R. Fausset's commentary on Job 42: Job's Penitent Reply. Epilogue, in prose. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 43
+---
+
 # Job — Chapter 42
 
 [Job 42:1-6](/bible/kjv/job/chapter-42). Job's Penitent Reply.

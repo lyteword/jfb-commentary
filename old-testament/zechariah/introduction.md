@@ -1,7 +1,13 @@
-# Zechariah — Introduction
+---
+title: "Zechariah — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Zechariah details the prophet's post-exilic ministry alongside Haggai, the book's unity, and its Messianic visions."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Book of Zechariah**  
-> *Commentary by A. R. Faussett*
+# Zechariah — Introduction
 
 The name *Zechariah* means *one whom Jehovah remembers:* a common name, four others of the same name occurring in the Old Testament. Like Jeremiah and Ezekiel, he was a priest as well as a prophet, which adapts him for the sacerdotal character of some of his prophecies ([Zec 6:13](/bible/kjv/zechariah/chapter-6)). He is called "the son of Berechiah the son of Iddo" ([Zec 1:1](/bible/kjv/zechariah/chapter-1)); but simply "the son of Iddo" in [Ezr 5:1](/bible/kjv/ezra/chapter-5); [6:14](/bible/kjv/ezra/chapter-6). Probably his father died when he was young; and hence, as sometimes occurs in Jewish genealogies, he is called "the son of Iddo," his grandfather. Iddo was one of the priests who returned to Zerubbabel and Joshua from Babylon ([Ne 12:4](/bible/kjv/nehemiah/chapter-12)).
 

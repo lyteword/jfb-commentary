@@ -1,3 +1,11 @@
+---
+title: "Exodus 11"
+linkTitle: "11"
+description: "Robert Jamieson's commentary on Exodus 11: Death of the First-born Threatened. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 11
+---
+
 # Exodus — Chapter 11
 
 [Ex 11:1-10](/bible/kjv/exodus/chapter-11). Death of the First-born Threatened.

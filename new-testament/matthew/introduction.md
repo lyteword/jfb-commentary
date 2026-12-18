@@ -1,7 +1,13 @@
-# Matthew — Introduction
+---
+title: "Matthew — Introduction"
+linkTitle: "Intro"
+description: "David Brown's introduction to Matthew examines the apostle's authorship, date, original language, and purpose in presenting Jesus to Jewish readers."
+author: "David Brown"
+weight: 1
+toc: true
+---
 
-> **The Gospel According to Matthew**  
-> *Commentary by David Brown*
+# Matthew — Introduction
 
 The *author* of this Gospel was a publican or tax gatherer, residing at Capernaum, on the western shore of the Sea of Galilee. As to his identity with the "Levi" of the second and third Gospels, and other particulars, see on [Mt 9:9](/bible/kjv/matthew/chapter-9). Hardly anything is known of his apostolic labors. That, after preaching to his countrymen in Palestine, he went to the East, is the general testimony of antiquity; but the precise scene or scenes of his ministry cannot be determined. That he died a natural death may be concluded from the belief of the best-informed of the Fathers—that of the apostles only three, James the Greater, Peter, and Paul, suffered martyrdom. That the first Gospel was written by this apostle is the testimony of all antiquity.
 

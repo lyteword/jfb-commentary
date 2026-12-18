@@ -1,3 +1,11 @@
+---
+title: "Ephesians 6"
+linkTitle: "6"
+description: "A. R. Fausset's commentary on Ephesians 6: Mutual Duties of Parents and Children: Masters and Servants: Our Life a Warfare: The Spiritual Armour Needed."
+author: "A. R. Fausset"
+weight: 7
+---
+
 # Ephesians — Chapter 6
 
 [Eph 6:1-24](/bible/kjv/ephesians/chapter-6). Mutual Duties of Parents and Children: Masters and Servants: Our Life a Warfare: The Spiritual Armour Needed against Spiritual Foes. Conclusion.

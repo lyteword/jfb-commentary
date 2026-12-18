@@ -1,3 +1,11 @@
+---
+title: "Nehemiah 12"
+linkTitle: "12"
+description: "Robert Jamieson's commentary on Nehemiah 12: Priests and Levites Who Came Up with Zerubbabel. Succession of the High Priests."
+author: "Robert Jamieson"
+weight: 12
+---
+
 # Nehemiah — Chapter 12
 
 [Ne 12:1-9](/bible/kjv/nehemiah/chapter-12). Priests and Levites Who Came Up with Zerubbabel.

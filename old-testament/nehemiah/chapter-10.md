@@ -1,3 +1,11 @@
+---
+title: "Nehemiah 10"
+linkTitle: "10"
+description: "Robert Jamieson's commentary on Nehemiah 10: The Names of Those Who Sealed the Covenant. The Rest of the People Bound Themselves to Observe It."
+author: "Robert Jamieson"
+weight: 10
+---
+
 # Nehemiah — Chapter 10
 
 [Ne 10:1-27](/bible/kjv/nehemiah/chapter-10). The Names of Those Who Sealed the Covenant.

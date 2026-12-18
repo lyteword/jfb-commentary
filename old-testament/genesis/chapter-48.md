@@ -1,3 +1,11 @@
+---
+title: "Genesis 48"
+linkTitle: "48"
+description: "Robert Jamieson's commentary on Genesis 48: Joseph's Visit to His Sick Father. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 48
+---
+
 # Genesis — Chapter 48
 
 [Ge 48:1-22](/bible/kjv/genesis/chapter-48). Joseph's Visit to His Sick Father.

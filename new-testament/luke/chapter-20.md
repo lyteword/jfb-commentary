@@ -1,3 +1,11 @@
+---
+title: "Luke 20"
+linkTitle: "20"
+description: "David Brown's commentary on Luke 20: The Authority of Jesus Questioned, and His Reply—Parable of the Wicked Husbandmen."
+author: "David Brown"
+weight: 21
+---
+
 # Luke — Chapter 20
 
 [Lu 20:1-19](/bible/kjv/luke/chapter-20). The Authority of Jesus Questioned, and His Reply—Parable of the Wicked Husbandmen.

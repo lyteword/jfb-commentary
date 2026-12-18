@@ -1,3 +1,11 @@
+---
+title: "Judges 19"
+linkTitle: "19"
+description: "Robert Jamieson's commentary on Judges 19: A Levite Going to Bethlehem to Fetch His Wife. An Old Man Entertains Him at Gibeah."
+author: "Robert Jamieson"
+weight: 19
+---
+
 # Judges — Chapter 19
 
 [Jud 19:1-15](/bible/kjv/judges/chapter-19). A Levite Going to Bethlehem to Fetch His Wife.

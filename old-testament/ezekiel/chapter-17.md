@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 17"
+linkTitle: "17"
+description: "A. R. Fausset's commentary on Ezekiel 17: Parable of the Two Great Eagles, and the Cropping of the Cedar of Lebanon."
+author: "A. R. Fausset"
+weight: 18
+---
+
 # Ezekiel — Chapter 17
 
 [Eze 17:1-24](/bible/kjv/ezekiel/chapter-17). Parable of the Two Great Eagles, and the Cropping of the Cedar of Lebanon. Judah Is to Be Judged for Revolting from Babylon, Which Had Set Up Zedekiah instead of Jehoiachin, to Egypt; God Himself, as the Rival of the Babylonian King, Is to Plant the Gospel Cedar of Messiah.

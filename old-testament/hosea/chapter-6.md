@@ -1,3 +1,11 @@
+---
+title: "Hosea 6"
+linkTitle: "6"
+description: "A. R. Fausset's commentary on Hosea 6: The Israelites' Exhortation to One Another to Seek the Lord."
+author: "A. R. Fausset"
+weight: 7
+---
+
 # Hosea — Chapter 6
 
 [Ho 6:1-11](/bible/kjv/hosea/chapter-6). The Israelites' Exhortation to One Another to Seek the Lord.

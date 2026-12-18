@@ -1,3 +1,11 @@
+---
+title: "Philippians 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Philippians 3: Warning against Judaizers: He Has Greater Cause than They to Trust in Legal Righteousness, but Renounced It."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Philippians — Chapter 3
 
 [Php 3:1-21](/bible/kjv/philippians/chapter-3). Warning against Judaizers: He Has Greater Cause than They to Trust in Legal Righteousness, but Renounced It for Christ's Righteousness, in Which He Presses after Perfection: Warning against Carnal Persons: Contrast of the Believer's Life and Hope.

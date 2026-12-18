@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 19"
+linkTitle: "19"
+description: "Robert Jamieson's commentary on 2 Chronicles 19: Jehoshaphat Visits His Kingdom. His Instructions to the Judges. To the Priests and Levites."
+author: "Robert Jamieson"
+weight: 19
+---
+
 # Second Chronicles — Chapter 19
 
 [2Ch 19:1-4](/bible/kjv/2-chronicles/chapter-19). Jehoshaphat Visits His Kingdom.

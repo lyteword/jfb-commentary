@@ -1,3 +1,11 @@
+---
+title: "Ecclesiastes 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on Ecclesiastes 4: returned—namely, to the thought set forth (Ec 3:16; Job 35:9). power—Maurer, not so well, \"violence.\"."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Ecclesiastes — Chapter 4
 
 [Ec 4:1-16](/bible/kjv/ecclesiastes/chapter-4).

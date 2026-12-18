@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 42"
+linkTitle: "42"
+description: "A. R. Fausset's commentary on Ezekiel 42: Chambers of the Priests: Measurements of the Temple."
+author: "A. R. Fausset"
+weight: 43
+---
+
 # Ezekiel — Chapter 42
 
 [Eze 42:1-20](/bible/kjv/ezekiel/chapter-42). Chambers of the Priests: Measurements of the Temple.

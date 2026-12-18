@@ -1,3 +1,11 @@
+---
+title: "Nahum 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Nahum 2: The Advance of the Destroying Forces against Nineveh, after It Was Used as God's Rod for a Time to Chastise His People."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Nahum — Chapter 2
 
 [Na 2:1-13](/bible/kjv/nahum/chapter-2). The Advance of the Destroying Forces against Nineveh, after It Was Used as God's Rod for a Time to Chastise His People: The Capture of That Lion's Dwelling, According to the Sure Word of Jehovah.

@@ -1,3 +1,11 @@
+---
+title: "Nehemiah 9"
+linkTitle: "9"
+description: "Robert Jamieson's commentary on Nehemiah 9: A Solemn Fast and Repentance of the People. The Levites Confess God's Manifold Goodness, and Their Own Wickedness."
+author: "Robert Jamieson"
+weight: 9
+---
+
 # Nehemiah — Chapter 9
 
 [Ne 9:1-3](/bible/kjv/nehemiah/chapter-9). A Solemn Fast and Repentance of the People.

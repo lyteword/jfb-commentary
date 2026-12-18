@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 22"
+linkTitle: "22"
+description: "Robert Jamieson's commentary on 1 Chronicles 22: David Prepares for Building the Temple. He Instructs Solomon."
+author: "Robert Jamieson"
+weight: 22
+---
+
 # First Chronicles — Chapter 22
 
 [1Ch 22:1-5](/bible/kjv/1-chronicles/chapter-22). David Prepares for Building the Temple.

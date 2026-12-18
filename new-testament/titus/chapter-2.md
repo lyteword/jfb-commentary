@@ -1,3 +1,11 @@
+---
+title: "Titus 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Titus 2: Directions to Titus: How to Exhort Various Classes of Believers: The Grace of God in Christ Our Grand Incentive to Live."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Titus — Chapter 2
 
 [Tit 2:1-15](/bible/kjv/titus/chapter-2). Directions to Titus: How to Exhort Various Classes of Believers: The Grace of God in Christ Our Grand Incentive to Live Godly.

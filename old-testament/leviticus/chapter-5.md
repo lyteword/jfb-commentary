@@ -1,3 +1,11 @@
+---
+title: "Leviticus 5"
+linkTitle: "5"
+description: "Robert Jamieson's commentary on Leviticus 5: Trespass Offerings for Concealing Knowledge. Touching Any Thing Unclean. For Swearing."
+author: "Robert Jamieson"
+weight: 5
+---
+
 # Leviticus — Chapter 5
 
 [Le 5:1](/bible/kjv/leviticus/chapter-5). Trespass Offerings for Concealing Knowledge.

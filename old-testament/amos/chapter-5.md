@@ -1,3 +1,11 @@
+---
+title: "Amos 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on Amos 5: Elegy over the Prostrate Kingdom: Renewed Exhortations to Repentance: God Declares that the Coming Day of Judgment Shall."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # Amos — Chapter 5
 
 [Am 5:1-27](/bible/kjv/amos/chapter-5). Elegy over the Prostrate Kingdom: Renewed Exhortations to Repentance: God Declares that the Coming Day of Judgment Shall Be Terrible to the Scorners Who Despise It: Ceremonial Services Are Not Acceptable to Him Where True Piety Exists Not: Israel Shall Therefore Be Removed Far Eastward.

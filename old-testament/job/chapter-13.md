@@ -1,3 +1,11 @@
+---
+title: "Job 13"
+linkTitle: "13"
+description: "A. R. Fausset's commentary on Job 13: Job's Reply to Zophar Continued. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 14
+---
+
 # Job — Chapter 13
 
 [Job 13:1-28](/bible/kjv/job/chapter-13). Job's Reply to Zophar Continued.

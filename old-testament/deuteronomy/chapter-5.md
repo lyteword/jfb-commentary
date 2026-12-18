@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 5"
+linkTitle: "5"
+description: "Robert Jamieson's commentary on Deuteronomy 5: A Commemoration of the Covenant in Horeb. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 5
+---
+
 # Deuteronomy — Chapter 5
 
 [De 5:1-29](/bible/kjv/deuteronomy/chapter-5). A Commemoration of the Covenant in Horeb.

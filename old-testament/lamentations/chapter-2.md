@@ -1,3 +1,11 @@
+---
+title: "Lamentations 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Lamentations 2: Aleph. How—The title of the collection repeated here, and in La 4:1."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Lamentations — Chapter (Elegy) 2
 
 [La 2:1-22](/bible/kjv/lamentations/chapter-2).

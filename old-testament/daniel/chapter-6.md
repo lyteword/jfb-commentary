@@ -1,3 +1,11 @@
+---
+title: "Daniel 6"
+linkTitle: "6"
+description: "A. R. Fausset's commentary on Daniel 6: Darius' Decree: Daniel's Disobedience, and Consequent Exposure to the Lions: His Deliverance by God, and Darius' Decree."
+author: "A. R. Fausset"
+weight: 7
+---
+
 # Daniel — Chapter 6
 
 [Da 6:1-28](/bible/kjv/daniel/chapter-6). Darius' Decree: Daniel's Disobedience, and Consequent Exposure to the Lions: His Deliverance by God, and Darius' Decree.

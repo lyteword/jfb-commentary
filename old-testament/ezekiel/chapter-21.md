@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 21"
+linkTitle: "21"
+description: "A. R. Fausset's commentary on Ezekiel 21: Prophecy against Israel and Jerusalem, and against Ammon."
+author: "A. R. Fausset"
+weight: 22
+---
+
 # Ezekiel — Chapter 21
 
 [Eze 21:1-32](/bible/kjv/ezekiel/chapter-21). Prophecy against Israel and Jerusalem, and against Ammon.

@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 7"
+linkTitle: "7"
+description: "Robert Jamieson's commentary on 2 Samuel 7: Nathan Approves the Purpose of David to Build God A House. God Appoints His Successor to Build It."
+author: "Robert Jamieson"
+weight: 7
+---
+
 # Second Samuel — Chapter 7
 
 [2Sa 7:1-3](/bible/kjv/2-samuel/chapter-7). Nathan Approves the Purpose of David to Build God A House.

@@ -1,3 +1,11 @@
+---
+title: "Matthew 8"
+linkTitle: "8"
+description: "David Brown's commentary on Matthew 8: Healing of a Leper. ( = Mr 1:40-45; Lu 5:12-16). Healing of the Centurion's Servant. ( = Lu 7:1-10)."
+author: "David Brown"
+weight: 9
+---
+
 # Matthew — Chapter 8
 
 [Mt 8:1-4](/bible/kjv/matthew/chapter-8). Healing of a Leper. ( = [Mr 1:40-45](/bible/kjv/mark/chapter-1); [Lu 5:12-16](/bible/kjv/luke/chapter-5)).

@@ -1,3 +1,11 @@
+---
+title: "Leviticus 18"
+linkTitle: "18"
+description: "Robert Jamieson's commentary on Leviticus 18: Unlawful Marriages. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 18
+---
+
 # Leviticus — Chapter 18
 
 [Le 18:1-30](/bible/kjv/leviticus/chapter-18). Unlawful Marriages.

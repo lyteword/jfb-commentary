@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 16"
+linkTitle: "16"
+description: "A. R. Fausset's commentary on Jeremiah 16: Continuation of the Previous Prophecy. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 17
+---
+
 # Jeremiah — Chapter 16
 
 [Jer 16:1-21](/bible/kjv/jeremiah/chapter-16). Continuation of the Previous Prophecy.

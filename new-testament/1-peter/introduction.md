@@ -1,7 +1,13 @@
-# First Peter — Introduction
+---
+title: "1 Peter — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to 1 Peter reviews its genuineness, Peter's personal history, the scattered churches of Asia Minor, and its date and design."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The First Epistle General of Peter**  
-> *Commentary by A. R. Faussett*
+# First Peter — Introduction
 
 Its genuineness is attested by [2Pe 3:1](/bible/kjv/2-peter/chapter-3). On the authority of Second Peter, see the *Introduction.* Also by Polycarp (in Eusebius [*Ecclesiastical History,* 4.14]), who, in writing to the Philippians, quotes many passages: in the second chapter he quotes [1Pe 1:13](/bible/kjv/1-peter/chapter-1), [21](/bible/kjv/1-peter/chapter-1); [3:9](/bible/kjv/1-peter/chapter-3); in the fifth chapter, [1Pe 2:11](/bible/kjv/1-peter/chapter-2). Eusebius says of Papias [*Ecclesiastical History,* 3.39] that he, too, quotes Peter's First Epistle. Irenæus [*Against Heresies,* 4.9.2] expressly mentions it; and in [4.16.5], [1Pe 2:16](/bible/kjv/1-peter/chapter-2). Clement of Alexandria [*Miscellanies,* 1.3, p. 544], quotes [1Pe 2:11](/bible/kjv/1-peter/chapter-2), [12](/bible/kjv/1-peter/chapter-2), [15](/bible/kjv/1-peter/chapter-2), [16](/bible/kjv/1-peter/chapter-2); and [p. 562], [1Pe 1:21](/bible/kjv/1-peter/chapter-1), [22](/bible/kjv/1-peter/chapter-1); and [4, p. 584], [1Pe 3:14-17](/bible/kjv/1-peter/chapter-3); and [p. 585], [1Pe 4:12-14](/bible/kjv/1-peter/chapter-4). Origen (in Eusebius [*Ecclesiastical History,* 6.25]) mentions this Epistle; in [*Homily 7,* on Joshua, vol. 2, p. 63], he mentions *both* Epistles; and [*Commentary* on [Psalm 3](/bible/kjv/psalms/psalm-3) and on John], he mentions [1Pe 3:18-21](/bible/kjv/1-peter/chapter-3). Tertullian [*Antidote to the Scorpion's Sting,* 12], quotes expressly [1Pe 2:20](/bible/kjv/1-peter/chapter-2), [21](/bible/kjv/1-peter/chapter-2); and [*Antidote to the Scorpion's Sting,* 14], [1Pe 2:13](/bible/kjv/1-peter/chapter-2), [17](/bible/kjv/1-peter/chapter-2). Eusebius states it as the opinion of those before him that this was among *the universally acknowledged* Epistles. The *Peschito Syriac Version* contains it. The fragment of the canon called Muratori's omits it. Excepting this, and the Paulician heretics, who rejected it, all ancient testimony is on its side. The *internal evidence* is equally strong. The author calls himself the apostle Peter, [1Pe 1:1](/bible/kjv/1-peter/chapter-1), and "a witness of Christ's sufferings," and an "elder," [1Pe 5:1](/bible/kjv/1-peter/chapter-5). The energy of the style harmonizes with the warmth of Peter's character; and, as Erasmus says, this Epistle is full of apostolic dignity and authority and is worthy of the leader among the apostles.
 

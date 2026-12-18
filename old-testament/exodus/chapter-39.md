@@ -1,3 +1,11 @@
+---
+title: "Exodus 39"
+linkTitle: "39"
+description: "Robert Jamieson's commentary on Exodus 39: Garments of the Priests. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 39
+---
+
 # Exodus — Chapter 39
 
 [Ex 39:1-43](/bible/kjv/exodus/chapter-39). Garments of the Priests.

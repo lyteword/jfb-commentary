@@ -1,3 +1,11 @@
+---
+title: "Isaiah 48"
+linkTitle: "48"
+description: "A. R. Fausset's commentary on Isaiah 48: The Things That Befall Babylon Jehovah Predicted Long before, lest Israel Should Attribute Them, in Its \"Obstinate\"."
+author: "A. R. Fausset"
+weight: 49
+---
+
 # Isaiah — Chapter 48
 
 [Isa 48:1-22](/bible/kjv/isaiah/chapter-48). The Things That Befall Babylon Jehovah Predicted Long before, lest Israel Should Attribute Them, in Its "Obstinate" Perversity, to Strange Gods ([Isa 48:1-5](/bible/kjv/isaiah/chapter-48)).

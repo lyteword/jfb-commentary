@@ -1,3 +1,11 @@
+---
+title: "Esther 1"
+linkTitle: "1"
+description: "Robert Jamieson's commentary on Esther 1: Ahasuerus Makes Royal Feasts. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 1
+---
+
 # Esther — Chapter 1
 
 [Es 1:1-22](/bible/kjv/esther/chapter-1). Ahasuerus Makes Royal Feasts.

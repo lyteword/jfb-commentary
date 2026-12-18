@@ -1,3 +1,11 @@
+---
+title: "1 Kings 18"
+linkTitle: "18"
+description: "Robert Jamieson's commentary on 1 Kings 18: Elijah Meets Obadiah. Elijah, by Prayer, Obtains Rain."
+author: "Robert Jamieson"
+weight: 18
+---
+
 # First Kings — Chapter 18
 
 [1Ki 18:1-16](/bible/kjv/1-kings/chapter-18). Elijah Meets Obadiah.

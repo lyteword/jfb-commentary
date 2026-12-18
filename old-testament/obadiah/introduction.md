@@ -1,7 +1,13 @@
-# Obadiah — Introduction
+---
+title: "Obadiah — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Obadiah examines the shortest Old Testament book, its date, its oracle against Edom, and its parallels with Jeremiah."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Book of Obadiah**  
-> *Commentary by A. R. Faussett*
+# Obadiah — Introduction
 
 This is the shortest book in the Old Testament. The name means "servant of Jehovah." Obadiah stands fourth among the minor prophets according to the Hebrew arrangement of the canon, the fifth according to the Greek. Some consider him to be the same as the Obadiah who superintended the restoration of the temple under Josiah, 627 B.C. ([2Ch 34:12](/bible/kjv/2-chronicles/chapter-34)). But [Ob 11-16, 20](/bible/kjv/obadiah/chapter-1) imply that Jerusalem was by this time overthrown by the Chaldeans, and that he refers to the cruelty of Edom towards the Jews on that occasion, which is referred to also in [La 4:21](/bible/kjv/lamentations/chapter-4), [22](/bible/kjv/lamentations/chapter-4); [Eze 25:12-14](/bible/kjv/ezekiel/chapter-25); [35:1-15](/bible/kjv/ezekiel/chapter-35); [Ps 137:7](/bible/kjv/psalms/psalm-137). From comparing [Ob 5](/bible/kjv/obadiah/chapter-1) with [Jer 49:9](/bible/kjv/jeremiah/chapter-49), [Ob 6](/bible/kjv/obadiah/chapter-1) with [Jer 49:10](/bible/kjv/jeremiah/chapter-49), [Ob 8](/bible/kjv/obadiah/chapter-1) with [Jer 49:7](/bible/kjv/jeremiah/chapter-49), it appears that Jeremiah embodied in his prophecies part of Obadiah's, as he had done in the case of other prophets also (compare [Isa 15:1-16:14](/bible/kjv/isaiah/chapter-15) with [Jer 48:1-47](/bible/kjv/jeremiah/chapter-48)). The reason for the present position of Obadiah before other of the minor prophets anterior in date is: Amos at the close of his prophecies foretells the subjugation of Edom hereafter by the Jews; the arranger of the minor prophets in one volume, therefore, placed Obadiah next, as being a fuller statement, and, as it were, a commentary on the foregoing briefer prophecy of Amos as to Edom [Maurer]. (Compare [Am 1:11](/bible/kjv/amos/chapter-1)). The date of Obadiah's prophecies was probably immediately after the taking of Jerusalem by Nebuchadnezzar, 588 B.C. Five years afterwards (583 B.C.) Edom was conquered by Nebuchadnezzar. Jeremiah must have incorporated part of Obadiah's prophecies with his own immediately after they were uttered, thus stamping his canonicity.
 

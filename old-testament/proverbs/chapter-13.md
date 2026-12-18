@@ -1,3 +1,11 @@
+---
+title: "Proverbs 13"
+linkTitle: "13"
+description: "A. R. Fausset's commentary on Proverbs 13: (Compare Pr 6:1-5; 10:1, 17). shall eat—that is, obtain (Pr 12:14). transgressors—as in Pr 2:22."
+author: "A. R. Fausset"
+weight: 14
+---
+
 # Proverbs — Chapter 13
 
 [Pr 13:1-25](/bible/kjv/proverbs/chapter-13).

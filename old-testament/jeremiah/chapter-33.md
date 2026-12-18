@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 33"
+linkTitle: "33"
+description: "A. R. Fausset's commentary on Jeremiah 33: Prophecy of the Restoration from Babylon, and of Messiah as King and Priest."
+author: "A. R. Fausset"
+weight: 34
+---
+
 # Jeremiah — Chapter 33
 
 [Jer 33:1-26](/bible/kjv/jeremiah/chapter-33). Prophecy of the Restoration from Babylon, and of Messiah as King and Priest.

@@ -1,3 +1,11 @@
+---
+title: "1 John 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on 1 John 5: Who Are the Brethren Especially to Be Loved (1Jo 4:21); Obedience, the Test of Love, Easy through Faith."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # First John — Chapter 5
 
 [1Jo 5:1-21](/bible/kjv/1-john/chapter-5). Who Are the Brethren Especially to Be Loved ([1Jo 4:21](/bible/kjv/1-john/chapter-4)); Obedience, the Test of Love, Easy through Faith, which Overcomes the World. Last Portion of the Epistle. The Spirit's Witness to the Believer's Spiritual Life. Truths Repeated at the Close: Farewell Warning.

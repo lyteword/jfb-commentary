@@ -1,3 +1,11 @@
+---
+title: "Judges 9"
+linkTitle: "9"
+description: "Robert Jamieson's commentary on Judges 9: Abimelech Is Made King by the Shechemites. Jotham by a Parable Reproaches Them."
+author: "Robert Jamieson"
+weight: 9
+---
+
 # Judges — Chapter 9
 
 [Jud 9:1-6](/bible/kjv/judges/chapter-9). Abimelech Is Made King by the Shechemites.

@@ -1,3 +1,11 @@
+---
+title: "Acts 2"
+linkTitle: "2"
+description: "David Brown's commentary on Acts 2: Descent of the Spirit—The Disciples Speak with Tongues—Amazement of the Multitude."
+author: "David Brown"
+weight: 3
+---
+
 # Acts — Chapter 2
 
 [Ac 2:1-13](/bible/kjv/acts/chapter-2). Descent of the Spirit—The Disciples Speak with Tongues—Amazement of the Multitude.

@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 29"
+linkTitle: "29"
+description: "Robert Jamieson's commentary on 1 Samuel 29: David Marching with the Philistines to Fight with Israel."
+author: "Robert Jamieson"
+weight: 29
+---
+
 # First Samuel — Chapter 29
 
 [1Sa 29:1-5](/bible/kjv/1-samuel/chapter-29). David Marching with the Philistines to Fight with Israel.

@@ -1,3 +1,11 @@
+---
+title: "Revelation 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on Revelation 4: Vision of God's Throne in Heaven; the Four and Twenty Elders; the Four Living Creatures."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Revelation — Chapter 4
 
 [Re 4:1-11](/bible/kjv/revelation/chapter-4). Vision of God's Throne in Heaven; the Four and Twenty Elders; the Four Living Creatures.

@@ -1,3 +1,11 @@
+---
+title: "Exodus 36"
+linkTitle: "36"
+description: "Robert Jamieson's commentary on Exodus 36: Offerings Delivered to the Workmen. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 36
+---
+
 # Exodus — Chapter 36
 
 [Ex 36:1-38](/bible/kjv/exodus/chapter-36). Offerings Delivered to the Workmen.

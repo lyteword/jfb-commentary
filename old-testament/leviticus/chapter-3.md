@@ -1,3 +1,11 @@
+---
+title: "Leviticus 3"
+linkTitle: "3"
+description: "Robert Jamieson's commentary on Leviticus 3: The Peace Offering of the Herd. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 3
+---
+
 # Leviticus — Chapter 3
 
 [Le 3:1-17](/bible/kjv/leviticus/chapter-3). The Peace Offering of the Herd.

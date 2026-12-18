@@ -1,3 +1,11 @@
+---
+title: "Isaiah 33"
+linkTitle: "33"
+description: "A. R. Fausset's commentary on Isaiah 33: The Last of Isaiah's Prophecies as to Sennacherib's Overthrow."
+author: "A. R. Fausset"
+weight: 34
+---
+
 # Isaiah — Chapter 33
 
 [Isa 33:1-24](/bible/kjv/isaiah/chapter-33). The Last of Isaiah's Prophecies as to Sennacherib's Overthrow.

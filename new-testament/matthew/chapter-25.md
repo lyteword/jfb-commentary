@@ -1,3 +1,11 @@
+---
+title: "Matthew 25"
+linkTitle: "25"
+description: "David Brown's commentary on Matthew 25: Parable of the Ten Virgins. Parable of the Talents. The Last Judgment."
+author: "David Brown"
+weight: 26
+---
+
 # Matthew — Chapter 25
 
 [Mt 25:1-13](/bible/kjv/matthew/chapter-25). Parable of the Ten Virgins.

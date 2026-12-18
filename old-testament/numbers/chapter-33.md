@@ -1,3 +1,11 @@
+---
+title: "Numbers 33"
+linkTitle: "33"
+description: "Robert Jamieson's commentary on Numbers 33: Two and Forty Journeys of the Israelites—from Egypt to Sinai. From Sinai to Kadesh and Plains of Moab."
+author: "Robert Jamieson"
+weight: 33
+---
+
 # Numbers — Chapter 33
 
 [Nu 33:1-15](/bible/kjv/numbers/chapter-33). Two and Forty Journeys of the Israelites—from Egypt to Sinai.

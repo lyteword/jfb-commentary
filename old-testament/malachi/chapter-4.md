@@ -1,3 +1,11 @@
+---
+title: "Malachi 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on Malachi 4: God's Coming Judgment: Triumph of the Godly: Return to the law the Best Preparation for Jehovah's Coming: Elijah's."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Malachi — Chapter 4
 
 [Mal 4:1-6](/bible/kjv/malachi/chapter-4). God's Coming Judgment: Triumph of the Godly: Return to the law the Best Preparation for Jehovah's Coming: Elijah's Preparatory Mission of Reformation.

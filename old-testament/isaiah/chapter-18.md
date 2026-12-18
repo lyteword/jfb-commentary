@@ -1,3 +1,11 @@
+---
+title: "Isaiah 18"
+linkTitle: "18"
+description: "A. R. Fausset's commentary on Isaiah 18: Isaiah announces the overthrow of Sennacherib's hosts and desires the Ethiopian ambassadors, now in Jerusalem."
+author: "A. R. Fausset"
+weight: 19
+---
+
 # Isaiah — Chapter 18
 
 [Isa 18:1-7](/bible/kjv/isaiah/chapter-18).

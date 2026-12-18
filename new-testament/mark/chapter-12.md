@@ -1,3 +1,11 @@
+---
+title: "Mark 12"
+linkTitle: "12"
+description: "David Brown's commentary on Mark 12: Parable of the Wicked Husbandmen. ( = Mt 21:33-46; Lu 20:9-18)."
+author: "David Brown"
+weight: 13
+---
+
 # Mark — Chapter 12
 
 [Mr 12:1-12](/bible/kjv/mark/chapter-12). Parable of the Wicked Husbandmen. ( = [Mt 21:33-46](/bible/kjv/matthew/chapter-21); [Lu 20:9-18](/bible/kjv/luke/chapter-20)).

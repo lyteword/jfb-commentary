@@ -1,3 +1,11 @@
+---
+title: "Job 39"
+linkTitle: "39"
+description: "A. R. Fausset's commentary on Job 39: Even wild beasts, cut off from all care of man, are cared for by God at their seasons of greatest need."
+author: "A. R. Fausset"
+weight: 40
+---
+
 # Job — Chapter 39
 
 [Job 39:1-30](/bible/kjv/job/chapter-39).

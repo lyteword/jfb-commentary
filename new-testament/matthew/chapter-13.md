@@ -1,3 +1,11 @@
+---
+title: "Matthew 13"
+linkTitle: "13"
+description: "David Brown's commentary on Matthew 13: Jesus Teaches by Parables. ( = Mr 4:1-34; Lu 8:4-18; 13:18-20)."
+author: "David Brown"
+weight: 14
+---
+
 # Matthew — Chapter 13
 
 [Mt 13:1-52](/bible/kjv/matthew/chapter-13). Jesus Teaches by Parables. ( = [Mr 4:1-34](/bible/kjv/mark/chapter-4); [Lu 8:4-18](/bible/kjv/luke/chapter-8); [13:18-20](/bible/kjv/luke/chapter-13)).

@@ -1,3 +1,11 @@
+---
+title: "2 Kings 16"
+linkTitle: "16"
+description: "Robert Jamieson's commentary on 2 Kings 16: Ahaz' Wicked Reign over Judah. He Spoils the Temple."
+author: "Robert Jamieson"
+weight: 16
+---
+
 # Second Kings — Chapter 16
 
 [2Ki 16:1-16](/bible/kjv/2-kings/chapter-16). Ahaz' Wicked Reign over Judah.

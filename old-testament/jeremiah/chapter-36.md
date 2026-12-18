@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 36"
+linkTitle: "36"
+description: "A. R. Fausset's commentary on Jeremiah 36: Baruch Writes, and Reads Publicly Jeremiah's Prophecies Collected in a Volume."
+author: "A. R. Fausset"
+weight: 37
+---
+
 # Jeremiah — Chapter 36
 
 [Jer 36:1-32](/bible/kjv/jeremiah/chapter-36). Baruch Writes, and Reads Publicly Jeremiah's Prophecies Collected in a Volume. The Roll Is Burnt by Jehoiakim, and Written Again by Baruch at Jeremiah's Dictation.

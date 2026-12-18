@@ -1,3 +1,11 @@
+---
+title: "Joshua 14"
+linkTitle: "14"
+description: "Robert Jamieson's commentary on Joshua 14: The Nine Tribes and a Half to Have Their Inheritance by Lot. Caleb by Privilege Requests and Obtains Hebron."
+author: "Robert Jamieson"
+weight: 14
+---
+
 # Joshua — Chapter 14
 
 [Jos 14:1-5](/bible/kjv/joshua/chapter-14). The Nine Tribes and a Half to Have Their Inheritance by Lot.

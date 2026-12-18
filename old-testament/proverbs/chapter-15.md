@@ -1,3 +1,11 @@
+---
+title: "Proverbs 15"
+linkTitle: "15"
+description: "A. R. Fausset's commentary on Proverbs 15: soft—tender or gentle. turneth … wrath—from any one. stir up—as a smouldering fire is excited."
+author: "A. R. Fausset"
+weight: 16
+---
+
 # Proverbs — Chapter 15
 
 [Pr 15:1-33](/bible/kjv/proverbs/chapter-15).

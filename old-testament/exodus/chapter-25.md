@@ -1,3 +1,11 @@
+---
+title: "Exodus 25"
+linkTitle: "25"
+description: "Robert Jamieson's commentary on Exodus 25: Concerning an Offering. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 25
+---
+
 # Exodus — Chapter 25
 
 [Ex 25:1-40](/bible/kjv/exodus/chapter-25). Concerning an Offering.

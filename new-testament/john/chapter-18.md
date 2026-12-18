@@ -1,3 +1,11 @@
+---
+title: "John 18"
+linkTitle: "18"
+description: "David Brown's commentary on John 18: Betrayal and Apprehension of Jesus. Jesus before Annas and Caiaphas—Fall of Peter."
+author: "David Brown"
+weight: 19
+---
+
 # John — Chapter 18
 
 [Joh 18:1-13](/bible/kjv/john/chapter-18). Betrayal and Apprehension of Jesus.

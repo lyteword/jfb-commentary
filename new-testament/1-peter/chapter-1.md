@@ -1,3 +1,11 @@
+---
+title: "1 Peter 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on 1 Peter 1: Address to the Elected of the Godhead: Thanksgiving for the Living Hope to Which We Are Begotten, Producing Joy."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # First Peter — Chapter 1
 
 [1Pe 1:1-25](/bible/kjv/1-peter/chapter-1). Address to the Elected of the Godhead: Thanksgiving for the Living Hope to Which We Are Begotten, Producing Joy Amidst Sufferings: This Salvation an Object of Deepest Interest to Prophets and to Angels: Its Costly Price a Motive to Holiness and Love, as We Are Born Again of the Ever-abiding Word of God.

@@ -1,3 +1,11 @@
+---
+title: "Genesis 22"
+linkTitle: "22"
+description: "Robert Jamieson's commentary on Genesis 22: Offering Isaac. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 22
+---
+
 # Genesis — Chapter 22
 
 [Ge 22:1-19](/bible/kjv/genesis/chapter-22). Offering Isaac.

@@ -1,3 +1,11 @@
+---
+title: "Isaiah 21"
+linkTitle: "21"
+description: "A. R. Fausset's commentary on Isaiah 21: Repetition of the Assurance Given in the Thirteenth and Fourteenth Chapters to the Jews About to Be Captives."
+author: "A. R. Fausset"
+weight: 22
+---
+
 # Isaiah — Chapter 21
 
 [Isa 21:1-10](/bible/kjv/isaiah/chapter-21). Repetition of the Assurance Given in the Thirteenth and Fourteenth Chapters to the Jews About to Be Captives in Babylon, that Their Enemy Should Be Destroyed and They Be Delivered.

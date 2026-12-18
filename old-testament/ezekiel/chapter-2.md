@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Ezekiel 2: Ezekiel's Commission. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Ezekiel — Chapter 2
 
 [Eze 2:1-10](/bible/kjv/ezekiel/chapter-2). Ezekiel's Commission.

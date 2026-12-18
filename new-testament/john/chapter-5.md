@@ -1,3 +1,11 @@
+---
+title: "John 5"
+linkTitle: "5"
+description: "David Brown's commentary on John 5: The Impotent Man Healed—Discourse Occasioned by the Persecution Arising Thereupon."
+author: "David Brown"
+weight: 6
+---
+
 # John — Chapter 5
 
 [Joh 5:1-47](/bible/kjv/john/chapter-5). The Impotent Man Healed—Discourse Occasioned by the Persecution Arising Thereupon.

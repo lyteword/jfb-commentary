@@ -1,3 +1,11 @@
+---
+title: "Jonah 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Jonah 2: Jonah's Prayer of Faith and Deliverance. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Jonah — Chapter 2
 
 [Jon 2:1-10](/bible/kjv/jonah/chapter-2). Jonah's Prayer of Faith and Deliverance.

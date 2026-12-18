@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 10"
+linkTitle: "10"
+description: "Robert Jamieson's commentary on 2 Samuel 10: David's Messengers, Sent to Comfort Hanun, Are Disgracefully Treated. The Ammonites Overcome."
+author: "Robert Jamieson"
+weight: 10
+---
+
 # Second Samuel — Chapter 10
 
 [2Sa 10:1-5](/bible/kjv/2-samuel/chapter-10). David's Messengers, Sent to Comfort Hanun, Are Disgracefully Treated.

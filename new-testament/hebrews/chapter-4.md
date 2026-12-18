@@ -1,3 +1,11 @@
+---
+title: "Hebrews 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on Hebrews 4: The Promise of God's Rest Is Fully Realized through Christ: Let Us Strive to Obtain It by Him, Our Sympathizing High."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Hebrews — Chapter 4
 
 [Heb 4:1-16](/bible/kjv/hebrews/chapter-4). The Promise of God's Rest Is Fully Realized through Christ: Let Us Strive to Obtain It by Him, Our Sympathizing High Priest.

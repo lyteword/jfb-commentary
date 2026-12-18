@@ -1,3 +1,11 @@
+---
+title: "Romans 13"
+linkTitle: "13"
+description: "David Brown's commentary on Romans 13: Same Subject Continued—Political and Social Relations—Motives."
+author: "David Brown"
+weight: 14
+---
+
 # Romans — Chapter 13
 
 [Ro 13:1-14](/bible/kjv/romans/chapter-13). Same Subject Continued—Political and Social Relations—Motives.

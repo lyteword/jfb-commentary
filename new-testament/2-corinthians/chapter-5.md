@@ -1,3 +1,11 @@
+---
+title: "2 Corinthians 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on 2 Corinthians 5: The Hope (2Co 4:17, 18) OF Eternal Glory in the Resurrection Body."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # Second Corinthians — Chapter 5
 
 [2Co 5:1-21](/bible/kjv/2-corinthians/chapter-5). The Hope ([2Co 4:17](/bible/kjv/2-corinthians/chapter-4), [18](/bible/kjv/2-corinthians/chapter-4)) OF Eternal Glory in the Resurrection Body.

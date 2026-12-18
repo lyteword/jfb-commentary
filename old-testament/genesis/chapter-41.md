@@ -1,3 +1,11 @@
+---
+title: "Genesis 41"
+linkTitle: "41"
+description: "Robert Jamieson's commentary on Genesis 41: Pharaoh's Dream. Joseph Interprets Pharaoh's Dreams. Joseph Made Ruler of Egypt."
+author: "Robert Jamieson"
+weight: 41
+---
+
 # Genesis — Chapter 41
 
 [Ge 41:1-24](/bible/kjv/genesis/chapter-41). Pharaoh's Dream.

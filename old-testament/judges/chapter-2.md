@@ -1,3 +1,11 @@
+---
+title: "Judges 2"
+linkTitle: "2"
+description: "Robert Jamieson's commentary on Judges 2: An Angel Sent to Rebuke the People at Bochim. Wickedness of the New Generation after Joshua."
+author: "Robert Jamieson"
+weight: 2
+---
+
 # Judges — Chapter 2
 
 [Jud 2:1-10](/bible/kjv/judges/chapter-2). An Angel Sent to Rebuke the People at Bochim.

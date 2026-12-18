@@ -1,7 +1,13 @@
-# Zephaniah — Introduction
+---
+title: "Zephaniah — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Zephaniah covers the prophet's lineage, ministry during Josiah's reign, and warnings of the coming Day of the Lord."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Book of Zephaniah**  
-> *Commentary by A. R. Faussett*
+# Zephaniah — Introduction
 
 Zephaniah, ninth in order of the minor prophets, prophesied "in the days of Josiah" ([Zep 1:1](/bible/kjv/zephaniah/chapter-1)), that is, between 642 and 611 B.C. The name means "Jehovah hath guarded," literally, "hidden" ([Ps 27:5](/bible/kjv/psalms/psalm-27); [83:3](/bible/kjv/psalms/psalm-83)). The specification in the introductory heading, of not only his father, but also his grandfather, and great-grandfather, and great-great-grandfather, implies that the latter were persons of note, or else the design was to distinguish him from another Zephaniah of note at the time of the captivity. The Jews' supposition, that persons recorded as a prophet's ancestors were themselves endowed with the prophetic spirit, seems groundless. There is no impossibility of the Hezekiah, who was Zephaniah's great-great-grandfather, being King Hezekiah as to the number of generations; for Hezekiah's reign of twenty-nine years, and his successor's reign of fifty-five years, admit of *four* generations interposing between. Yet the omission of the designation, "king of Judah," is fatal to the theory (compare [Pr 25:1](/bible/kjv/proverbs/chapter-25); [Isa 38:9](/bible/kjv/isaiah/chapter-38)).
 

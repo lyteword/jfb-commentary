@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 19"
+linkTitle: "19"
+description: "A. R. Fausset's commentary on Jeremiah 19: The Desolation of the Jews for Their Sins Foretold in the Valley of Hinnom; the Symbol of Breaking a Bottle."
+author: "A. R. Fausset"
+weight: 20
+---
+
 # Jeremiah — Chapter 19
 
 [Jer 19:1-15](/bible/kjv/jeremiah/chapter-19). The Desolation of the Jews for Their Sins Foretold in the Valley of Hinnom; the Symbol of Breaking a Bottle.

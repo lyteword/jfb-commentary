@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 42"
+linkTitle: "42"
+description: "A. R. Fausset's commentary on Jeremiah 42: The Jews and Johanan Inquire of God, through Jeremiah, as to Going to Egypt, Promising Obedience to His Will."
+author: "A. R. Fausset"
+weight: 43
+---
+
 # Jeremiah — Chapter 42
 
 [Jer 42:1-22](/bible/kjv/jeremiah/chapter-42). The Jews and Johanan Inquire of God, through Jeremiah, as to Going to Egypt, Promising Obedience to His Will. Their Safety on Condition of Staying in Judea, and Their Destruction in the Event of Going to Egypt, Are Foretold. Their Hypocrisy in Asking for Counsel Which They Meant Not to Follow, if Contrary to Their Own Determination, Is Reproved.

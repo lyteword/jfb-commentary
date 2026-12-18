@@ -1,3 +1,12 @@
+---
+title: "Introduction to the Poetical Books"
+linkTitle: "Poetical Books"
+description: "A. R. Fausset's introduction to the Old Testament poetical books, exploring Hebrew parallelism, poetic forms, and the wisdom literature of Scripture."
+author: "A. R. Fausset"
+weight: 2
+toc: true
+---
+
 # Introduction to the Poetical Books
 
 *By A. R. Faussett*

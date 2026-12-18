@@ -1,3 +1,11 @@
+---
+title: "Romans 5"
+linkTitle: "5"
+description: "David Brown's commentary on Romans 5: The Blessed Effects of Justification by Faith. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 6
+---
+
 # Romans — Chapter 5
 
 [Ro 5:1-11](/bible/kjv/romans/chapter-5). The Blessed Effects of Justification by Faith.

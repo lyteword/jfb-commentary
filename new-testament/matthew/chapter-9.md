@@ -1,3 +1,11 @@
+---
+title: "Matthew 9"
+linkTitle: "9"
+description: "David Brown's commentary on Matthew 9: Healing of a Paralytic. ( = Mr 2:1-12; Lu 5:17-26). Matthew's Call and Feast. ( = Mr 2:14-17; Lu 5:27-32)."
+author: "David Brown"
+weight: 10
+---
+
 # Matthew — Chapter 9
 
 [Mt 9:1-8](/bible/kjv/matthew/chapter-9). Healing of a Paralytic. ( = [Mr 2:1-12](/bible/kjv/mark/chapter-2); [Lu 5:17-26](/bible/kjv/luke/chapter-5)).

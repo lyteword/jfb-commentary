@@ -1,3 +1,11 @@
+---
+title: "1 Peter 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on 1 Peter 2: Exhortations. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # First Peter — Chapter 2
 
 [1Pe 2:1-25](/bible/kjv/1-peter/chapter-2). Exhortations.

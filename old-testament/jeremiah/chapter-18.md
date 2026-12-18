@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 18"
+linkTitle: "18"
+description: "A. R. Fausset's commentary on Jeremiah 18: God, as the Sole Sovereign, Has an Absolute Right to Deal with Nations According to Their Conduct towards Him."
+author: "A. R. Fausset"
+weight: 19
+---
+
 # Jeremiah — Chapter 18
 
 [Jer 18:1-23](/bible/kjv/jeremiah/chapter-18). God, as the Sole Sovereign, Has an Absolute Right to Deal with Nations According to Their Conduct towards Him; Illustrated in a Tangible Form by the Potter's Moulding of Vessels from Clay.

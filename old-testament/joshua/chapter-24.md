@@ -1,3 +1,11 @@
+---
+title: "Joshua 24"
+linkTitle: "24"
+description: "Robert Jamieson's commentary on Joshua 24: Joshua Assembling the Tribes. Relates God's Benefits. His Age and Death."
+author: "Robert Jamieson"
+weight: 24
+---
+
 # Joshua — Chapter 24
 
 [Jos 24:1](/bible/kjv/joshua/chapter-24). Joshua Assembling the Tribes.

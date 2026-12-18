@@ -1,3 +1,11 @@
+---
+title: "Exodus 32"
+linkTitle: "32"
+description: "Robert Jamieson's commentary on Exodus 32: The Golden Calf. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 32
+---
+
 # Exodus — Chapter 32
 
 [Ex 32:1-35](/bible/kjv/exodus/chapter-32). The Golden Calf.

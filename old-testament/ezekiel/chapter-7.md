@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 7"
+linkTitle: "7"
+description: "A. R. Fausset's commentary on Ezekiel 7: Lamentation over the Coming Ruin of Israel; the Penitent Reformation of a Remnant; the Chain Symbolizing the Captivity."
+author: "A. R. Fausset"
+weight: 8
+---
+
 # Ezekiel — Chapter 7
 
 [Eze 7:1-27](/bible/kjv/ezekiel/chapter-7). Lamentation over the Coming Ruin of Israel; the Penitent Reformation of a Remnant; the Chain Symbolizing the Captivity.

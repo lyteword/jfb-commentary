@@ -1,3 +1,11 @@
+---
+title: "Daniel 11"
+linkTitle: "11"
+description: "A. R. Fausset's commentary on Daniel 11: This chapter is an enlargement of the eighth: The Overthrow of Persia by Grecia: The Four Divisions of Alexander's."
+author: "A. R. Fausset"
+weight: 12
+---
+
 # Daniel — Chapter 11
 
 [Da 11:1-45](/bible/kjv/daniel/chapter-11). This chapter is an enlargement of the eighth: The Overthrow of Persia by Grecia: The Four Divisions of Alexander's Kingdom: Conflicts between the Kings of the South and of the North, the Ptolemies and Seleucidæ: Antiochus Epiphanes.

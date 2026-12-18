@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 18"
+linkTitle: "18"
+description: "Robert Jamieson's commentary on 1 Chronicles 18: David Subdues the Philistines and Moabites. David Smites Hadadezer and the Syrians."
+author: "Robert Jamieson"
+weight: 18
+---
+
 # First Chronicles — Chapter 18
 
 [1Ch 18:1](/bible/kjv/1-chronicles/chapter-18), [2](/bible/kjv/1-chronicles/chapter-18). David Subdues the Philistines and Moabites.

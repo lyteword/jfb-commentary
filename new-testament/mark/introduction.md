@@ -1,7 +1,13 @@
-# Mark — Introduction
+---
+title: "Mark — Introduction"
+linkTitle: "Intro"
+description: "David Brown's introduction to Mark explores the Evangelist's identity, his close association with Peter, Roman audience, and vivid narrative style."
+author: "David Brown"
+weight: 1
+toc: true
+---
 
-> **The Gospel According to Mark**  
-> *Commentary by David Brown*
+# Mark — Introduction
 
 That the Second Gospel was written by Mark is universally agreed, though by what Mark, not so. The great majority of critics take the writer to be "John whose surname was Mark," of whom we read in the Acts, and who was "sister's son to Barnabas" ([Col 4:10](/bible/kjv/colossians/chapter-4)). But no reason whatever is assigned for this opinion, for which the tradition, though ancient, is not uniform; and one cannot but wonder how it is so easily taken for granted by Wetstein, Hug, Meyer, Ebrard, Lange, Ellicott, Davidson, Tregelles, &c. Alford goes the length of saying it "has been universally believed that he was the same person with the John Mark of the Gospels." But Grotius thought differently, and so did Schleiermacher, Campbell, Burton, and Da Costa; and the grounds on which it is concluded that they were two different persons appear to us quite unanswerable. "Of John, surnamed Mark," says Campbell, in his Preface to this Gospel, "one of the first things we learn is, that he attended Paul and Barnabas in their apostolical journeys, when these two travelled together ([Ac 12:25](/bible/kjv/acts/chapter-12); [13:5](/bible/kjv/acts/chapter-13)). And when afterwards there arose a dispute between them concerning him, insomuch that they separated, Mark accompanied his uncle Barnabas, and Silas attended Paul. When Paul was reconciled to Mark, which was probably soon after, we find Paul again employing Mark's assistance, recommending him, and giving him a very honorable testimony ([Col 4:10](/bible/kjv/colossians/chapter-4); [2Ti 4:11](/bible/kjv/2-timothy/chapter-4); [Phm 24](/bible/kjv/philemon/chapter-1)). But we hear not a syllable of his attending Peter as his minister, or assisting him in any capacity." And yet, as we shall presently see, no tradition is more ancient, more uniform, and better sustained by internal evidence, than that Mark, in his Gospel, was but "the interpreter of Peter," who, at the close of his first Epistle speaks of him as "Marcus my son" ([1Pe 5:13](/bible/kjv/1-peter/chapter-5)), that is, without doubt, his son in the Gospel—converted to Christ through his instrumentality. And when we consider how little the Apostles Peter and Paul were together—how seldom they even met—how different were their tendencies, and how separate their spheres of labor, is there not, in the absence of all evidence of the fact, something approaching to violence in the supposition that the same Mark was the intimate associate of both? "In brief," adds Campbell, "the accounts given of Paul's attendant, and those of Peter's interpreter, concur in nothing but the name, Mark or Marcus; too slight a circumstance to conclude the sameness of the person from, especially when we consider how common the name was at Rome, and how customary it was for the Jews in that age to assume some Roman name when they went thither."
 

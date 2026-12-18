@@ -1,3 +1,11 @@
+---
+title: "1 Corinthians 13"
+linkTitle: "13"
+description: "A. R. Fausset's commentary on 1 Corinthians 13: Charity or Love Superior to All Gifts. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 14
+---
+
 # First Corinthians — Chapter 13
 
 [1Co 13:1-13](/bible/kjv/1-corinthians/chapter-13). Charity or Love Superior to All Gifts.

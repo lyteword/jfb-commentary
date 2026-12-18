@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 18"
+linkTitle: "18"
+description: "Robert Jamieson's commentary on Deuteronomy 18: The Lord Is the Priests' and the Levites' Inheritance. The Abominations of the Nations Are to Be Avoided."
+author: "Robert Jamieson"
+weight: 18
+---
+
 # Deuteronomy — Chapter 18
 
 [De 18:1-8](/bible/kjv/deuteronomy/chapter-18). The Lord Is the Priests' and the Levites' Inheritance.

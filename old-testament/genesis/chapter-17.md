@@ -1,3 +1,11 @@
+---
+title: "Genesis 17"
+linkTitle: "17"
+description: "Robert Jamieson's commentary on Genesis 17: Renewal of the Covenant. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 17
+---
+
 # Genesis — Chapter 17
 
 [Ge 17:1-27](/bible/kjv/genesis/chapter-17). Renewal of the Covenant.

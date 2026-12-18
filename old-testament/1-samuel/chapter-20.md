@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 20"
+linkTitle: "20"
+description: "Robert Jamieson's commentary on 1 Samuel 20: David Consults with Jonathan for His Safety. Their Covenant Renewed by Oath."
+author: "Robert Jamieson"
+weight: 20
+---
+
 # First Samuel — Chapter 20
 
 [1Sa 20:1-10](/bible/kjv/1-samuel/chapter-20). David Consults with Jonathan for His Safety.

@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 26"
+linkTitle: "26"
+description: "Robert Jamieson's commentary on Deuteronomy 26: The Confession of Him That Offers the Basket of First Fruits."
+author: "Robert Jamieson"
+weight: 26
+---
+
 # Deuteronomy — Chapter 26
 
 [De 26:1-15](/bible/kjv/deuteronomy/chapter-26). The Confession of Him That Offers the Basket of First Fruits.

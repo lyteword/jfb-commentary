@@ -1,3 +1,11 @@
+---
+title: "2 Corinthians 9"
+linkTitle: "9"
+description: "A. R. Fausset's commentary on 2 Corinthians 9: Reasons for His Sending Titus. The Greater Their Bountifulness, the More Shall Be the Return of Blessing."
+author: "A. R. Fausset"
+weight: 10
+---
+
 # Second Corinthians — Chapter 9
 
 [2Co 9:1-15](/bible/kjv/2-corinthians/chapter-9). Reasons for His Sending Titus. The Greater Their Bountifulness, the More Shall Be the Return of Blessing to Them, and Thanksgiving to God.

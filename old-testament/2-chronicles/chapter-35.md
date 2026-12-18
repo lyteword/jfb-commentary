@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 35"
+linkTitle: "35"
+description: "Robert Jamieson's commentary on 2 Chronicles 35: Josiah Keeps a Solemn Passover. His Death."
+author: "Robert Jamieson"
+weight: 35
+---
+
 # Second Chronicles — Chapter 35
 
 [2Ch 35:1-19](/bible/kjv/2-chronicles/chapter-35). Josiah Keeps a Solemn Passover.

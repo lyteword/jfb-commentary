@@ -1,3 +1,11 @@
+---
+title: "Numbers 32"
+linkTitle: "32"
+description: "Robert Jamieson's commentary on Numbers 32: The Reubenites and Gadites Ask for an Inheritance."
+author: "Robert Jamieson"
+weight: 32
+---
+
 # Numbers — Chapter 32
 
 [Nu 32:1-42](/bible/kjv/numbers/chapter-32). The Reubenites and Gadites Ask for an Inheritance.

@@ -1,3 +1,11 @@
+---
+title: "Acts 23"
+linkTitle: "23"
+description: "David Brown's commentary on Acts 23: Paul's Defense before the Sanhedrin Divides the Rival Factions, from Whose Violence the Commandant Has the Apostle."
+author: "David Brown"
+weight: 24
+---
+
 # Acts — Chapter 23
 
 [Ac 23:1-10](/bible/kjv/acts/chapter-23). Paul's Defense before the Sanhedrin Divides the Rival Factions, from Whose Violence the Commandant Has the Apostle Removed into the Fortress.

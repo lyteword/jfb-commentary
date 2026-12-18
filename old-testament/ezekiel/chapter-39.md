@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 39"
+linkTitle: "39"
+description: "A. R. Fausset's commentary on Ezekiel 39: Continuation of the Prophecy against Gog. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 40
+---
+
 # Ezekiel — Chapter 39
 
 [Eze 39:1-29](/bible/kjv/ezekiel/chapter-39). Continuation of the Prophecy against Gog.

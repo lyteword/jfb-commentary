@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 24"
+linkTitle: "24"
+description: "Robert Jamieson's commentary on 2 Chronicles 24: Joash Reigns Well All the Days of Jehoiada. Jehoiada Being Dead. Joash Falls into Idolatry."
+author: "Robert Jamieson"
+weight: 24
+---
+
 # Second Chronicles — Chapter 24
 
 [2Ch 24:1-14](/bible/kjv/2-chronicles/chapter-24). Joash Reigns Well All the Days of Jehoiada.

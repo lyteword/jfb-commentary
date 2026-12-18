@@ -1,3 +1,11 @@
+---
+title: "Proverbs 21"
+linkTitle: "21"
+description: "A. R. Fausset's commentary on Proverbs 21: rivers—irrigating channels (Ps 1:3), whose course was easily turned (compare De 11:10)."
+author: "A. R. Fausset"
+weight: 22
+---
+
 # Proverbs — Chapter 21
 
 [Pr 21:1-31](/bible/kjv/proverbs/chapter-21).

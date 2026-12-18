@@ -1,3 +1,11 @@
+---
+title: "Isaiah 46"
+linkTitle: "46"
+description: "A. R. Fausset's commentary on Isaiah 46: Babylon's Idols Could Not Save Themselves, Much Less Her. But God Can and Will Save Israel: Cyrus Is His Instrument."
+author: "A. R. Fausset"
+weight: 47
+---
+
 # Isaiah — Chapter 46
 
 [Isa 46:1-13](/bible/kjv/isaiah/chapter-46). Babylon's Idols Could Not Save Themselves, Much Less Her. But God Can and Will Save Israel: Cyrus Is His Instrument.

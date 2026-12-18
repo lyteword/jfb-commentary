@@ -1,3 +1,11 @@
+---
+title: "Acts 11"
+linkTitle: "11"
+description: "David Brown's commentary on Acts 11: Peter Vindicates Himself before the Church in Jerusalem for His Procedure towards the Gentiles."
+author: "David Brown"
+weight: 12
+---
+
 # Acts — Chapter 11
 
 [Ac 11:1-18](/bible/kjv/acts/chapter-11). Peter Vindicates Himself before the Church in Jerusalem for His Procedure towards the Gentiles.

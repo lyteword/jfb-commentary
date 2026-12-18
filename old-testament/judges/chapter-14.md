@@ -1,3 +1,11 @@
+---
+title: "Judges 14"
+linkTitle: "14"
+description: "Robert Jamieson's commentary on Judges 14: Samson Desires a Wife of the Philistines. He Kills a Lion. His Marriage Feast."
+author: "Robert Jamieson"
+weight: 14
+---
+
 # Judges — Chapter 14
 
 [Jud 14:1-5](/bible/kjv/judges/chapter-14). Samson Desires a Wife of the Philistines.

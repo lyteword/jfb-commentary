@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 18"
+linkTitle: "18"
+description: "Robert Jamieson's commentary on 2 Samuel 18: David Reviewing the Armies. Gives Them Charge of Absalom. He Is Slain by Joab."
+author: "Robert Jamieson"
+weight: 18
+---
+
 # Second Samuel — Chapter 18
 
 [2Sa 18:1-4](/bible/kjv/2-samuel/chapter-18). David Reviewing the Armies.

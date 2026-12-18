@@ -1,3 +1,11 @@
+---
+title: "John 4"
+linkTitle: "4"
+description: "David Brown's commentary on John 4: Christ and the Woman of Samaria—The Samaritans of Sychar. Second Galilean Miracle—Healing of the Courtier's Son."
+author: "David Brown"
+weight: 5
+---
+
 # John — Chapter 4
 
 [Joh 4:1-42](/bible/kjv/john/chapter-4). Christ and the Woman of Samaria—The Samaritans of Sychar.

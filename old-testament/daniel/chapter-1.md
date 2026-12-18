@@ -1,3 +1,11 @@
+---
+title: "Daniel 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Daniel 1: The Babylonian Captivity Begins; Daniel's Education at Babylon, &C."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Daniel — Chapter 1
 
 [Da 1:1-21](/bible/kjv/daniel/chapter-1). The Babylonian Captivity Begins; Daniel's Education at Babylon, &C.

@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 6"
+linkTitle: "6"
+description: "A. R. Fausset's commentary on Ezekiel 6: Continuation of the Same Subject. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 7
+---
+
 # Ezekiel — Chapter 6
 
 [Eze 6:1-14](/bible/kjv/ezekiel/chapter-6). Continuation of the Same Subject.

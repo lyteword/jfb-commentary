@@ -1,3 +1,11 @@
+---
+title: "2 Thessalonians 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on 2 Thessalonians 1: Address and Salutation: Introduction: Thanksgiving for Their Growth in Faith and Love, and for Their Patience."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Second Thessalonians — Chapter 1
 
 [2Th 1:1-12](/bible/kjv/2-thessalonians/chapter-1). Address and Salutation: Introduction: Thanksgiving for Their Growth in Faith and Love, and for Their Patience in Persecutions, Which Are a Token for Good Everlasting to Them, and for Perdition to Their Adversaries at Christ's Coming: Prayer for Their Perfection.

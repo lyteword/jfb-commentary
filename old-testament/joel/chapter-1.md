@@ -1,3 +1,11 @@
+---
+title: "Joel 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Joel 1: The Desolate Aspect of the Country through the Plague of Locusts; the People Admonished to Offer Solemn Prayers."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Joel — Chapter 1
 
 [Joe 1:1-20](/bible/kjv/joel/chapter-1). The Desolate Aspect of the Country through the Plague of Locusts; the People Admonished to Offer Solemn Prayers in the Temple; for This Calamity Is the Earnest of a Still Heavier One.

@@ -1,3 +1,11 @@
+---
+title: "2 Kings 8"
+linkTitle: "8"
+description: "Robert Jamieson's commentary on 2 Kings 8: The Shunammite's Land Restored. Hazael Kills His Master, and Succeeds Him. Jehoram's Wicked Reign."
+author: "Robert Jamieson"
+weight: 8
+---
+
 # Second Kings — Chapter 8
 
 [2Ki 8:1-6](/bible/kjv/2-kings/chapter-8). The Shunammite's Land Restored.

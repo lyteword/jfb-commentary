@@ -1,3 +1,11 @@
+---
+title: "1 Peter 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on 1 Peter 5: Exhortations to Elders, Juniors, and All in General. Parting Prayer. Conclusion."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # First Peter — Chapter 5
 
 [1Pe 5:1-14](/bible/kjv/1-peter/chapter-5). Exhortations to Elders, Juniors, and All in General. Parting Prayer. Conclusion.

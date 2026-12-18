@@ -1,3 +1,11 @@
+---
+title: "1 Thessalonians 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on 1 Thessalonians 4: Exhortations to Chastity; Brotherly Love; Quiet Industry; Abstinence from Undue Sorrow for Departed Friends."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # First Thessalonians — Chapter 4
 
 [1Th 4:1-18](/bible/kjv/1-thessalonians/chapter-4). Exhortations to Chastity; Brotherly Love; Quiet Industry; Abstinence from Undue Sorrow for Departed Friends, For at Christ's Coming All His Saints Shall Be Glorified.

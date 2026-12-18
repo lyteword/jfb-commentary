@@ -1,3 +1,11 @@
+---
+title: "Job 31"
+linkTitle: "31"
+description: "A. R. Fausset's commentary on Job 31: Job proceeds to prove that he deserved a better lot. As in the twenty-ninth chapter, he showed his uprightness."
+author: "A. R. Fausset"
+weight: 32
+---
+
 # Job — Chapter 31
 
 [Job 31:1-40](/bible/kjv/job/chapter-31).

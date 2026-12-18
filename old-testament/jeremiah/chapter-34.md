@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 34"
+linkTitle: "34"
+description: "A. R. Fausset's commentary on Jeremiah 34: Captivity of Zedekiah and the People Foretold for Their Disobedience and Perfidy."
+author: "A. R. Fausset"
+weight: 35
+---
+
 # Jeremiah — Chapter 34
 
 [Jer 34:1-22](/bible/kjv/jeremiah/chapter-34). Captivity of Zedekiah and the People Foretold for Their Disobedience and Perfidy.

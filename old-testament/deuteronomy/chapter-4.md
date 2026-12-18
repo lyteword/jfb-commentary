@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 4"
+linkTitle: "4"
+description: "Robert Jamieson's commentary on Deuteronomy 4: An Exhortation to Obedience. A Particular Dissuasive against Idolatry."
+author: "Robert Jamieson"
+weight: 4
+---
+
 # Deuteronomy — Chapter 4
 
 [De 4:1-13](/bible/kjv/deuteronomy/chapter-4). An Exhortation to Obedience.

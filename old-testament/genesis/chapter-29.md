@@ -1,3 +1,11 @@
+---
+title: "Genesis 29"
+linkTitle: "29"
+description: "Robert Jamieson's commentary on Genesis 29: The Well of Haran. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 29
+---
+
 # Genesis — Chapter 29
 
 [Ge 29:1-35](/bible/kjv/genesis/chapter-29). The Well of Haran.

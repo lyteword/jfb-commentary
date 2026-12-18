@@ -1,3 +1,11 @@
+---
+title: "John 13"
+linkTitle: "13"
+description: "David Brown's commentary on John 13: At the Last Supper Jesus Washes the Disciples' Feet—The Discourse Arising Thereupon."
+author: "David Brown"
+weight: 14
+---
+
 # John — Chapter 13
 
 [Joh 13:1-20](/bible/kjv/john/chapter-13). At the Last Supper Jesus Washes the Disciples' Feet—The Discourse Arising Thereupon.

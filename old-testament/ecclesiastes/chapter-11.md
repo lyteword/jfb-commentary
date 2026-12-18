@@ -1,3 +1,11 @@
+---
+title: "Ecclesiastes 11"
+linkTitle: "11"
+description: "A. R. Fausset's commentary on Ecclesiastes 11: Ec 11:2 shows that charity is here inculcated. bread—bread corn."
+author: "A. R. Fausset"
+weight: 12
+---
+
 # Ecclesiastes — Chapter 11
 
 [Ec 11:1-10](/bible/kjv/ecclesiastes/chapter-11).

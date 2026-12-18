@@ -1,3 +1,11 @@
+---
+title: "Romans 8"
+linkTitle: "8"
+description: "David Brown's commentary on Romans 8: Conclusion of the Whole Argument—The Glorious Completeness of Them That Are in Christ Jesus."
+author: "David Brown"
+weight: 9
+---
+
 # Romans — Chapter 8
 
 [Ro 8:1-39](/bible/kjv/romans/chapter-8). Conclusion of the Whole Argument—The Glorious Completeness of Them That Are in Christ Jesus.

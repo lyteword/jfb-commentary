@@ -1,3 +1,11 @@
+---
+title: "2 Corinthians 6"
+linkTitle: "6"
+description: "A. R. Fausset's commentary on 2 Corinthians 6: His Apostolic Ministry Is Approved by Faithfulness in Exhortation, in Sufferings, in Exhibition of the Fruits."
+author: "A. R. Fausset"
+weight: 7
+---
+
 # Second Corinthians — Chapter 6
 
 [2Co 6:1-18](/bible/kjv/2-corinthians/chapter-6). His Apostolic Ministry Is Approved by Faithfulness in Exhortation, in Sufferings, in Exhibition of the Fruits of the Holy ghost: His Largeness of Heart to Them Calls for Enlargement of Their Heart to Him. Exhortations to Separation from Pollution.

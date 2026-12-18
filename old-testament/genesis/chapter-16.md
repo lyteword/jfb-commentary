@@ -1,3 +1,11 @@
+---
+title: "Genesis 16"
+linkTitle: "16"
+description: "Robert Jamieson's commentary on Genesis 16: Bestowment of Hagar. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 16
+---
+
 # Genesis — Chapter 16
 
 [Ge 16:1-16](/bible/kjv/genesis/chapter-16). Bestowment of Hagar.

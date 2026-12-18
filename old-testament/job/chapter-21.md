@@ -1,3 +1,11 @@
+---
+title: "Job 21"
+linkTitle: "21"
+description: "A. R. Fausset's commentary on Job 21: Job's Answer. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 22
+---
+
 # Job — Chapter 21
 
 ## Second Series

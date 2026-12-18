@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 12"
+linkTitle: "12"
+description: "A. R. Fausset's commentary on Ezekiel 12: Ezekiel's Typical Moving to Exile: Prophecy of Zedekiah's Captivity and Privation of Sight: the Jews' Unbelieving."
+author: "A. R. Fausset"
+weight: 13
+---
+
 # Ezekiel — Chapter 12
 
 [Eze 12:1-28](/bible/kjv/ezekiel/chapter-12). Ezekiel's Typical Moving to Exile: Prophecy of Zedekiah's Captivity and Privation of Sight: the Jews' Unbelieving Surmise as to the Distance of the Event Reproved.

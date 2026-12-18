@@ -1,3 +1,11 @@
+---
+title: "Esther 3"
+linkTitle: "3"
+description: "Robert Jamieson's commentary on Esther 3: Haman, Advanced by the King, and Despised by Mordecai, Seeks Revenge on All the Jews."
+author: "Robert Jamieson"
+weight: 3
+---
+
 # Esther — Chapter 3
 
 [Es 3:1-15](/bible/kjv/esther/chapter-3). Haman, Advanced by the King, and Despised by Mordecai, Seeks Revenge on All the Jews.

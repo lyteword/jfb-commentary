@@ -1,3 +1,11 @@
+---
+title: "Zechariah 12"
+linkTitle: "12"
+description: "A. R. Fausset's commentary on Zechariah 12: Jerusalem the Instrument of Judgment on Her Foes Hereafter; Her Repentance and Restoration."
+author: "A. R. Fausset"
+weight: 13
+---
+
 # Zechariah — Chapter 12
 
 [Zec 12:1-14](/bible/kjv/zechariah/chapter-12). Jerusalem the Instrument of Judgment on Her Foes Hereafter; Her Repentance and Restoration.

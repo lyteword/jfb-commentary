@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 13"
+linkTitle: "13"
+description: "Robert Jamieson's commentary on 2 Samuel 13: Amnon Loves Tamar. He Defiles Her. Amnon Is Slain."
+author: "Robert Jamieson"
+weight: 13
+---
+
 # Second Samuel — Chapter 13
 
 [2Sa 13:1-5](/bible/kjv/2-samuel/chapter-13). Amnon Loves Tamar.

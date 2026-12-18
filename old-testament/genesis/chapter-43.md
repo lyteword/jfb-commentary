@@ -1,3 +1,11 @@
+---
+title: "Genesis 43"
+linkTitle: "43"
+description: "Robert Jamieson's commentary on Genesis 43: Preparations for a Second Journey to Egypt. Arrival in Egypt. The Dinner."
+author: "Robert Jamieson"
+weight: 43
+---
+
 # Genesis — Chapter 43
 
 [Ge 43:1-14](/bible/kjv/genesis/chapter-43). Preparations for a Second Journey to Egypt.

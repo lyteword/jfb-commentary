@@ -1,3 +1,11 @@
+---
+title: "Proverbs 14"
+linkTitle: "14"
+description: "A. R. Fausset's commentary on Proverbs 14: Every wise, etc.—literally, \"The wisdoms\" (compare Pr 9:1) \"of women,\" plural, a distributive form of speech."
+author: "A. R. Fausset"
+weight: 15
+---
+
 # Proverbs — Chapter 14
 
 [Pr 14:1-35](/bible/kjv/proverbs/chapter-14).

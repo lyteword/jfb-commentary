@@ -1,3 +1,11 @@
+---
+title: "Genesis 19"
+linkTitle: "19"
+description: "Robert Jamieson's commentary on Genesis 19: Lot's Entertainment. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 19
+---
+
 # Genesis — Chapter 19
 
 [Ge 19:1-38](/bible/kjv/genesis/chapter-19). Lot's Entertainment.

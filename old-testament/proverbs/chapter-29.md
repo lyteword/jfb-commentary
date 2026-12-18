@@ -1,3 +1,11 @@
+---
+title: "Proverbs 29"
+linkTitle: "29"
+description: "A. R. Fausset's commentary on Proverbs 29: hardeneth … neck—obstinately refuses counsel (2Ki 17:14; Ne 9:16)."
+author: "A. R. Fausset"
+weight: 30
+---
+
 # Proverbs — Chapter 29
 
 [Pr 29:1-27](/bible/kjv/proverbs/chapter-29).

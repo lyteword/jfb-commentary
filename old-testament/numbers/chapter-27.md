@@ -1,3 +1,11 @@
+---
+title: "Numbers 27"
+linkTitle: "27"
+description: "Robert Jamieson's commentary on Numbers 27: The Daughters of Zelophehad Ask for an Inheritance. Moses Being Told of His Approaching Death, Asks for a Successor."
+author: "Robert Jamieson"
+weight: 27
+---
+
 # Numbers — Chapter 27
 
 [Nu 27:1-11](/bible/kjv/numbers/chapter-27). The Daughters of Zelophehad Ask for an Inheritance.

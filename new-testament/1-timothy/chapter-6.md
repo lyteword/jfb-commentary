@@ -1,3 +1,11 @@
+---
+title: "1 Timothy 6"
+linkTitle: "6"
+description: "A. R. Fausset's commentary on 1 Timothy 6: Exhortations as to Distinctions of Civil Rank; the Duty of Slaves, in Opposition to the False Teachings."
+author: "A. R. Fausset"
+weight: 7
+---
+
 # First Timothy — Chapter 6
 
 [1Ti 6:1-21](/bible/kjv/1-timothy/chapter-6). Exhortations as to Distinctions of Civil Rank; the Duty of Slaves, in Opposition to the False Teachings of Gain-seekers; Timothy's Pursuit Is to Be Godliness, Which Is an Everlasting Possession: Solemn Adjuration to Do So against Christ's Coming; Charge to Be Given to the Rich. Concluding Exhortation.

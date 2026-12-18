@@ -1,3 +1,11 @@
+---
+title: "Mark 6"
+linkTitle: "6"
+description: "David Brown's commentary on Mark 6: Christ Rejected at Nazareth. ( = Mt 13:54-58; Lu 4:16-30). Mission of the Twelve Apostles. ( = Mt 10:1, 5-15; Lu 9:1-6)."
+author: "David Brown"
+weight: 7
+---
+
 # Mark — Chapter 6
 
 [Mr 6:1-6](/bible/kjv/mark/chapter-6). Christ Rejected at Nazareth. ( = [Mt 13:54-58](/bible/kjv/matthew/chapter-13); [Lu 4:16-30](/bible/kjv/luke/chapter-4)).

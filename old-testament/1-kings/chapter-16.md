@@ -1,3 +1,11 @@
+---
+title: "1 Kings 16"
+linkTitle: "16"
+description: "Robert Jamieson's commentary on 1 Kings 16: Jehu's Prophecy against Baasha. Zimri's Conspiracy. Omri Builds Samaria."
+author: "Robert Jamieson"
+weight: 16
+---
+
 # First Kings — Chapter 16
 
 [1Ki 16:1-8](/bible/kjv/1-kings/chapter-16). Jehu's Prophecy against Baasha.

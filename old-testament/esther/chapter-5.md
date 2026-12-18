@@ -1,3 +1,11 @@
+---
+title: "Esther 5"
+linkTitle: "5"
+description: "Robert Jamieson's commentary on Esther 5: Esther Invites the King and Haman to a Banquet. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 5
+---
+
 # Esther — Chapter 5
 
 [Es 5:1-14](/bible/kjv/esther/chapter-5). Esther Invites the King and Haman to a Banquet.

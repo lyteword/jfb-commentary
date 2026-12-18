@@ -1,3 +1,11 @@
+---
+title: "Malachi 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Malachi 1: God's Love: Israel's Ingratitude: the Priests' Mercenary Spirit: A Gentile Spiritual Priesthood Shall Supersede Them."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Malachi — Chapter 1
 
 [Mal 1:1-14](/bible/kjv/malachi/chapter-1). God's Love: Israel's Ingratitude: the Priests' Mercenary Spirit: A Gentile Spiritual Priesthood Shall Supersede Them.

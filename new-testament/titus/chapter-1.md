@@ -1,3 +1,11 @@
+---
+title: "Titus 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Titus 1: Address: For What End Titus Was Left in Crete. Qualifications for Elders: Gainsayers in Crete Needing Reproof."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Titus — Chapter 1
 
 [Tit 1:1-16](/bible/kjv/titus/chapter-1). Address: For What End Titus Was Left in Crete. Qualifications for Elders: Gainsayers in Crete Needing Reproof.

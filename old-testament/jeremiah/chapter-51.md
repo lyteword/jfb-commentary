@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 51"
+linkTitle: "51"
+description: "A. R. Fausset's commentary on Jeremiah 51: Continuation of the Prophecy against Babylon Begun in the Fiftieth Chapter."
+author: "A. R. Fausset"
+weight: 52
+---
+
 # Jeremiah — Chapter 51
 
 [Jer 51:1-64](/bible/kjv/jeremiah/chapter-51). Continuation of the Prophecy against Babylon Begun in the Fiftieth Chapter.

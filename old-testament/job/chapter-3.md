@@ -1,3 +1,11 @@
+---
+title: "Job 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Job 3: Job Curses the Day of His Birth and Wishes for Death. He Complains of Life because of His Anguish."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Job — Chapter 3
 
 ## The Poem or Debate Itself ([Job 3:2-42:6](/bible/kjv/job/chapter-3))

@@ -1,3 +1,11 @@
+---
+title: "Joshua 15"
+linkTitle: "15"
+description: "Robert Jamieson's commentary on Joshua 15: Borders of the Lot of Judah. Caleb's Portion and Conquest. Othniel, for His Valor, Has Achsah to Wife."
+author: "Robert Jamieson"
+weight: 15
+---
+
 # Joshua — Chapter 15
 
 [Jos 15:1-12](/bible/kjv/joshua/chapter-15). Borders of the Lot of Judah.

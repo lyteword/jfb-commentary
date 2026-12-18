@@ -1,3 +1,11 @@
+---
+title: "Acts 25"
+linkTitle: "25"
+description: "David Brown's commentary on Acts 25: Festus, Coming to Jerusalem, Declines to Have Paul Brought Thither for Judgment, but Gives the Parties a Hearing."
+author: "David Brown"
+weight: 26
+---
+
 # Acts — Chapter 25
 
 [Ac 25:1-12](/bible/kjv/acts/chapter-25). Festus, Coming to Jerusalem, Declines to Have Paul Brought Thither for Judgment, but Gives the Parties a Hearing on His Return to Cæsarea—On Festus Asking the Apostle if He Would Go to Jerusalem for Another Hearing before Him, He Is Constrained in Justice to His Cause to Appeal to the Emperor.

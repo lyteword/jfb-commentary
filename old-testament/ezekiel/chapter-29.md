@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 29"
+linkTitle: "29"
+description: "A. R. Fausset's commentary on Ezekiel 29: The Judgment on Egypt by Nebuchadnezzar; though about to Be Restored after Forty Years, It Was Still."
+author: "A. R. Fausset"
+weight: 30
+---
+
 # Ezekiel — Chapter 29
 
 [Eze 29:1-21](/bible/kjv/ezekiel/chapter-29). The Judgment on Egypt by Nebuchadnezzar; though about to Be Restored after Forty Years, It Was Still to Be in a State of Degradation.

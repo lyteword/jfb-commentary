@@ -1,3 +1,11 @@
+---
+title: "Job 16"
+linkTitle: "16"
+description: "A. R. Fausset's commentary on Job 16: Job's Reply. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 17
+---
+
 # Job — Chapter 16
 
 ## Second Series

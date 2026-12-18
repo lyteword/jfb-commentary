@@ -1,3 +1,11 @@
+---
+title: "Job 29"
+linkTitle: "29"
+description: "A. R. Fausset's commentary on Job 29: Job pauses for a reply. None being made, he proceeds to illustrate the mysteriousness of God's dealings, as set forth."
+author: "A. R. Fausset"
+weight: 30
+---
+
 # Job — Chapter 29
 
 [Job 29:1-25](/bible/kjv/job/chapter-29).

@@ -1,3 +1,11 @@
+---
+title: "John 9"
+linkTitle: "9"
+description: "David Brown's commentary on John 9: The Opening of the Eyes of One Born Blind, and What Followed on It."
+author: "David Brown"
+weight: 10
+---
+
 # John — Chapter 9
 
 [Joh 9:1-41](/bible/kjv/john/chapter-9). The Opening of the Eyes of One Born Blind, and What Followed on It.

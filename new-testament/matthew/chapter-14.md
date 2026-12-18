@@ -1,3 +1,11 @@
+---
+title: "Matthew 14"
+linkTitle: "14"
+description: "David Brown's commentary on Matthew 14: Herod Thinks Jesus a Resurrection of the Murdered Baptist—Account of His Imprisonment and Death."
+author: "David Brown"
+weight: 15
+---
+
 # Matthew — Chapter 14
 
 [Mt 14:1-12](/bible/kjv/matthew/chapter-14). Herod Thinks Jesus a Resurrection of the Murdered Baptist—Account of His Imprisonment and Death. ( = [Mr 6:14-29](/bible/kjv/mark/chapter-6); [Lu 9:7-9](/bible/kjv/luke/chapter-9)).

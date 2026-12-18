@@ -1,3 +1,11 @@
+---
+title: "Proverbs 23"
+linkTitle: "23"
+description: "A. R. Fausset's commentary on Proverbs 23: Avoid the dangers of gluttony. put a knife—an Eastern figure for putting restraint on the appetite."
+author: "A. R. Fausset"
+weight: 24
+---
+
 # Proverbs — Chapter 23
 
 [Pr 23:1-35](/bible/kjv/proverbs/chapter-23).

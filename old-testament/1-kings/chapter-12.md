@@ -1,3 +1,11 @@
+---
+title: "1 Kings 12"
+linkTitle: "12"
+description: "Robert Jamieson's commentary on 1 Kings 12: Refusing the Old Men's Counsel. Jeroboam Made King over Them."
+author: "Robert Jamieson"
+weight: 12
+---
+
 # First Kings — Chapter 12
 
 [1Ki 12:1-5](/bible/kjv/1-kings/chapter-12). Refusing the Old Men's Counsel.

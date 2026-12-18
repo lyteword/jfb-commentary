@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 34"
+linkTitle: "34"
+description: "Robert Jamieson's commentary on 2 Chronicles 34: Josiah's Good Reign. He Destroys Idolatry. He Repairs the Temple."
+author: "Robert Jamieson"
+weight: 34
+---
+
 # Second Chronicles — Chapter 34
 
 [2Ch 34:1](/bible/kjv/2-chronicles/chapter-34), [2](/bible/kjv/2-chronicles/chapter-34). Josiah's Good Reign.

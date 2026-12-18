@@ -1,3 +1,11 @@
+---
+title: "Proverbs 9"
+linkTitle: "9"
+description: "A. R. Fausset's commentary on Proverbs 9: The commendation of wisdom is continued, under the figure of a liberal host, and its provisions under."
+author: "A. R. Fausset"
+weight: 10
+---
+
 # Proverbs — Chapter 9
 
 [Pr 9:1-18](/bible/kjv/proverbs/chapter-9). The commendation of wisdom is continued, under the figure of a liberal host, and its provisions under that of a feast (compare [Lu 14:16-24](/bible/kjv/luke/chapter-14)). The character of those who are invited is followed by a contrasted description of the rejectors of good counsel; and with the invitations of wisdom are contrasted the allurement of the wicked woman.

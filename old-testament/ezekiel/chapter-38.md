@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 38"
+linkTitle: "38"
+description: "A. R. Fausset's commentary on Ezekiel 38: The Assault of Gog, and God's Judgment on Him. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 39
+---
+
 # Ezekiel — Chapter 38
 
 [Eze 38:1-23](/bible/kjv/ezekiel/chapter-38). The Assault of Gog, and God's Judgment on Him.

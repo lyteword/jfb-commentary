@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 43"
+linkTitle: "43"
+description: "A. R. Fausset's commentary on Ezekiel 43: Jehovah's Return to the Temple. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 44
+---
+
 # Ezekiel — Chapter 43
 
 [Eze 43:1-27](/bible/kjv/ezekiel/chapter-43). Jehovah's Return to the Temple.

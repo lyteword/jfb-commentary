@@ -1,3 +1,11 @@
+---
+title: "Esther 4"
+linkTitle: "4"
+description: "Robert Jamieson's commentary on Esther 4: Mordecai and the Jews Mourn. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 4
+---
+
 # Esther — Chapter 4
 
 [Es 4:1-14](/bible/kjv/esther/chapter-4). Mordecai and the Jews Mourn.

@@ -15,39 +15,45 @@ This repository presents the classic Jamieson–Fausset–Brown (JFB) verse-by-v
 
 ## Repository Structure
 
-All content is organized hierarchically by testament, book, and chapter across all 66 books of the Bible (`1,244` content files total):
+All content is organized hierarchically by testament, book, and chapter across all 66 books of the Bible (`1,313` Markdown content files total: `1,244` commentary, introduction, and table files + `69` `_index.md` section index files):
 
 ```text
 .
 ├── README.md
 ├── LICENSE
-├── introduction-pentateuch-and-historical-books.md
-├── introduction-poetical-books.md
-├── introduction-prophetical-books.md
-├── introduction-prophets-of-the-restoration.md
-├── chronological-table-parables-of-christ.md
-├── chronological-table-miracles-of-christ.md
-├── chronological-table-life-of-paul.md
+├── _index.md
+├── introduction-pentateuch.md
+├── introduction-poetical.md
+├── introduction-prophetical.md
+├── introduction-restoration.md
+├── chronological-parables.md
+├── chronological-miracles.md
+├── chronological-paul.md
 ├── old-testament/
+│   ├── _index.md
 │   ├── genesis/
+│   │   ├── _index.md
 │   │   ├── chapter-1.md
 │   │   └── ... (chapter-50.md)
 │   ├── job/
+│   │   ├── _index.md
 │   │   ├── introduction.md
 │   │   ├── chapter-1.md
 │   │   └── ... (chapter-42.md)
-│   └── ... (39 books: 929 chapter files + 22 book introductions)
+│   └── ... (39 books: 40 _index.md files + 929 chapter files + 22 book introductions)
 └── new-testament/
+    ├── _index.md
     ├── matthew/
+    │   ├── _index.md
     │   ├── introduction.md
     │   ├── chapter-1.md
     │   └── ... (chapter-28.md)
-    └── ... (27 books: 260 chapter files + 26 book introductions)
+    └── ... (27 books: 28 _index.md files + 260 chapter files + 26 book introductions)
 ```
 
-- **Root-level introductions & tables (`7` files):** General introductions to major biblical divisions and chronological tables for the Parables of Christ, Miracles of Christ, and the Life of Paul.
-- **`old-testament/` (`39` books, `951` files):** `929` `chapter-<n>.md` files (including `psalms/chapter-1.md` through `chapter-150.md`) plus `22` `introduction.md` files (*Job* through *Malachi*).
-- **`new-testament/` (`27` books, `286` files):** `260` `chapter-<n>.md` files plus `26` `introduction.md` files (all New Testament books except *3 John*, which shares *2 John*'s introduction).
+- **Root-level files (`8` content files):** `_index.md`, `4` general introductions (`introduction-pentateuch.md`, `introduction-poetical.md`, `introduction-prophetical.md`, `introduction-restoration.md`), and `3` chronological tables (`chronological-parables.md`, `chronological-miracles.md`, `chronological-paul.md`).
+- **`old-testament/` (`39` books, `991` files):** `_index.md`, `39` book `_index.md` files, `929` chapter/psalm files (`779` `chapter-<n>.md` files plus `psalms/psalm-1.md` through `psalm-150.md`), and `22` `introduction.md` files (*Job* through *Malachi*).
+- **`new-testament/` (`27` books, `314` files):** `_index.md`, `27` book `_index.md` files, `260` `chapter-<n>.md` files, and `26` `introduction.md` files (all New Testament books except *3 John*, which shares *2 John*'s introduction).
 - **Scripture links:** Canonical Bible references link using absolute Hugo-ready paths (`/bible/kjv/<book-slug>/chapter-<n>`, and `/bible/kjv/psalms/psalm-<n>` for Psalms).
 
 ---

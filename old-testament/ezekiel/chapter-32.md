@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 32"
+linkTitle: "32"
+description: "A. R. Fausset's commentary on Ezekiel 32: Two Elegies over Pharaoh, One Delivered on the First Day (Eze 32:1), the Other on the Fifteenth Day of the Same."
+author: "A. R. Fausset"
+weight: 33
+---
+
 # Ezekiel — Chapter 32
 
 [Eze 32:1-32](/bible/kjv/ezekiel/chapter-32). Two Elegies over Pharaoh, One Delivered on the First Day ([Eze 32:1](/bible/kjv/ezekiel/chapter-32)), the Other on the Fifteenth Day of the Same Month, the Twelfth of the Twelfth Year.

@@ -1,3 +1,11 @@
+---
+title: "Job 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Job 2: Satan Further Tempts Job. Job Reproves His Wife. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Job — Chapter 2
 
 [Job 2:1-8](/bible/kjv/job/chapter-2). Satan Further Tempts Job.

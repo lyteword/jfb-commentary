@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 22"
+linkTitle: "22"
+description: "Robert Jamieson's commentary on 2 Samuel 22: David's Psalm of Thanksgiving for God's Powerful Deliverance and Manifold Blessings."
+author: "Robert Jamieson"
+weight: 22
+---
+
 # Second Samuel — Chapter 22
 
 [2Sa 22:1-51](/bible/kjv/2-samuel/chapter-22). David's Psalm of Thanksgiving for God's Powerful Deliverance and Manifold Blessings.

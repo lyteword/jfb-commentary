@@ -1,3 +1,11 @@
+---
+title: "2 Timothy 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on 2 Timothy 1: Address: Thankful Expression of Love and Desire to See Him: Remembrance of His Faith and That of His Mother."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Second Timothy — Chapter 1
 
 [2Ti 1:1-18](/bible/kjv/2-timothy/chapter-1). Address: Thankful Expression of Love and Desire to See Him: Remembrance of His Faith and That of His Mother and Grandmother. Exhortation to Stir Up the Gift of God in Him, and Not Shrink from Affliction, Enforced by the Consideration of the Freeness of God's Grace in Our Gospel Calling, and by the Apostle's Example. The Defection of Many: The Steadfastness of Onesiphorus.

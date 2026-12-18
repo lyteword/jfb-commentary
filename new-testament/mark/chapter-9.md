@@ -1,3 +1,11 @@
+---
+title: "Mark 9"
+linkTitle: "9"
+description: "David Brown's commentary on Mark 9: Jesus Is Transfigured—Conversation about Elias. ( = Mt 16:28-17:13; Lu 9:27-36)."
+author: "David Brown"
+weight: 10
+---
+
 # Mark — Chapter 9
 
 [Mr 9:1-13](/bible/kjv/mark/chapter-9). Jesus Is Transfigured—Conversation about Elias. ( = [Mt 16:28-17:13](/bible/kjv/matthew/chapter-16); [Lu 9:27-36](/bible/kjv/luke/chapter-9)).

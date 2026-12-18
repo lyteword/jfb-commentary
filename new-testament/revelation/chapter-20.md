@@ -1,3 +1,11 @@
+---
+title: "Revelation 20"
+linkTitle: "20"
+description: "A. R. Fausset's commentary on Revelation 20: Satan Bound, and the First-Risen Saints Reign with Christ, a Thousand Years."
+author: "A. R. Fausset"
+weight: 21
+---
+
 # Revelation — Chapter 20
 
 [Re 20:1-15](/bible/kjv/revelation/chapter-20). Satan Bound, and the First-Risen Saints Reign with Christ, a Thousand Years; Satan Loosed, Gathers the Nations, Gog and Magog, Round the Camp of the Saints, and Is Finally Consigned to the Lake of Fire; the General Resurrection and Last Judgment.

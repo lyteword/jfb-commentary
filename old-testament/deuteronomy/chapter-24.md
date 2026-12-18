@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 24"
+linkTitle: "24"
+description: "Robert Jamieson's commentary on Deuteronomy 24: Of Divorces. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 24
+---
+
 # Deuteronomy — Chapter 24
 
 [De 24:1-22](/bible/kjv/deuteronomy/chapter-24). Of Divorces.

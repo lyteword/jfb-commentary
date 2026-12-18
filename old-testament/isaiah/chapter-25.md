@@ -1,3 +1,11 @@
+---
+title: "Isaiah 25"
+linkTitle: "25"
+description: "A. R. Fausset's commentary on Isaiah 25: Continuation of the Twenty-fourth Chapter. Thanksgiving for the Overthrow of the Apostate Faction, and the Setting Up."
+author: "A. R. Fausset"
+weight: 26
+---
+
 # Isaiah — Chapter 25
 
 [Isa 25:1-12](/bible/kjv/isaiah/chapter-25). Continuation of the Twenty-fourth Chapter. Thanksgiving for the Overthrow of the Apostate Faction, and the Setting Up of Jehovah's Throne on Zion.

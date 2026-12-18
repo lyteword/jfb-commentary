@@ -1,7 +1,13 @@
-# Ephesians — Introduction
+---
+title: "Ephesians — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Ephesians examines the epistle's recipients, prison origin in Rome, close relation to Colossians, and sublime doctrine."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Epistle of Paul the Apostle to the Ephesians**  
-> *Commentary by A. R. Faussett*
+# Ephesians — Introduction
 
 The headings ([Eph 1:1](/bible/kjv/ephesians/chapter-1), and [Eph 3:1](/bible/kjv/ephesians/chapter-3), show that this Epistle claims to be that of Paul. This claim is confirmed by the testimonies of Irenæus, [*Against Heresies,* 5.2,3; 1.8,5]; Clement of Alexandria, [*Miscellanies,* 4, P. 65, and *The Instructor,* 1.8]; Origen, [*Against Celsus,* 4,211]. It is quoted by Valentinus, A.D. 120, namely, [Eph 3:14-18](/bible/kjv/ephesians/chapter-3), as we know from Hippolytus [*The Refutation of All Heresies,* p. 193]. Polycarp [*Epistle to the Philippians,* 12], testifies to its canonicity. So Tertullian [*Against Marcion,* 5,17]. Ignatius [*Epistle to the Ephesians,* 12], which alludes to the frequent and affectionate mention made by Paul of the Christian state, privileges, and persons of the Ephesians in his Epistle.
 

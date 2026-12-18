@@ -1,3 +1,11 @@
+---
+title: "1 Corinthians 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on 1 Corinthians 5: The Incestuous Person at Corinth: The Corinthians Reproved for Connivance, and Warned to Purge Out the Bad."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # First Corinthians — Chapter 5
 
 [1Co 5:1-13](/bible/kjv/1-corinthians/chapter-5). The Incestuous Person at Corinth: The Corinthians Reproved for Connivance, and Warned to Purge Out the Bad Leaven. Qualification of His Former Command as to Association with Sinners of the World.

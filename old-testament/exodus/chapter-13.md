@@ -1,3 +1,11 @@
+---
+title: "Exodus 13"
+linkTitle: "13"
+description: "Robert Jamieson's commentary on Exodus 13: The First-born Sanctified. Memorial of the Passover. Firstlings of Beasts."
+author: "Robert Jamieson"
+weight: 13
+---
+
 # Exodus — Chapter 13
 
 [Ex 13:1](/bible/kjv/exodus/chapter-13), [2](/bible/kjv/exodus/chapter-13). The First-born Sanctified.

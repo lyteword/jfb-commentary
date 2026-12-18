@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 24"
+linkTitle: "24"
+description: "A. R. Fausset's commentary on Jeremiah 24: The Restoration of the Captives in Babylon and the Destruction of the Refractory Party in Judea and in Egypt."
+author: "A. R. Fausset"
+weight: 25
+---
+
 # Jeremiah — Chapter 24
 
 [Jer 24:1-10](/bible/kjv/jeremiah/chapter-24). The Restoration of the Captives in Babylon and the Destruction of the Refractory Party in Judea and in Egypt, Represented under the Type of a Basket of Good, and One of Bad, Figs.

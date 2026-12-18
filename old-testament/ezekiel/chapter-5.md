@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on Ezekiel 5: Vision of Cutting the Hairs, and the Calamities Foreshadowed Thereby."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # Ezekiel — Chapter 5
 
 [Eze 5:1-17](/bible/kjv/ezekiel/chapter-5). Vision of Cutting the Hairs, and the Calamities Foreshadowed Thereby.

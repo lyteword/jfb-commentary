@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 31"
+linkTitle: "31"
+description: "Robert Jamieson's commentary on 1 Samuel 31: Saul Having Lost His Army at Gilboa, and His Sons Being Slain, He and His Armor-bearer Kill Themselves."
+author: "Robert Jamieson"
+weight: 31
+---
+
 # First Samuel — Chapter 31
 
 [1Sa 31:1-7](/bible/kjv/1-samuel/chapter-31). Saul Having Lost His Army at Gilboa, and His Sons Being Slain, He and His Armor-bearer Kill Themselves.

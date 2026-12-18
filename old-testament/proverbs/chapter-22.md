@@ -1,3 +1,11 @@
+---
+title: "Proverbs 22"
+linkTitle: "22"
+description: "A. R. Fausset's commentary on Proverbs 22: A good name—(Job 30:8, Hebrew); \"good\" is supplied here from Ec 7:1."
+author: "A. R. Fausset"
+weight: 23
+---
+
 # Proverbs — Chapter 22
 
 [Pr 22:1-29](/bible/kjv/proverbs/chapter-22).

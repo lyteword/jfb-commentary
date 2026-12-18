@@ -1,3 +1,11 @@
+---
+title: "Romans 10"
+linkTitle: "10"
+description: "David Brown's commentary on Romans 10: Same Subject Continued—How Israel Came to Miss Salvation, and the Gentiles to Find It."
+author: "David Brown"
+weight: 11
+---
+
 # Romans — Chapter 10
 
 [Ro 10:1-21](/bible/kjv/romans/chapter-10). Same Subject Continued—How Israel Came to Miss Salvation, and the Gentiles to Find It.

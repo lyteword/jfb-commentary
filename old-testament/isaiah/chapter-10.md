@@ -1,3 +1,11 @@
+---
+title: "Isaiah 10"
+linkTitle: "10"
+description: "A. R. Fausset's commentary on Isaiah 10: Fourth strophe. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 11
+---
+
 # Isaiah — Chapter 10
 
 [Isa 10:1-4](/bible/kjv/isaiah/chapter-10). Fourth strophe.

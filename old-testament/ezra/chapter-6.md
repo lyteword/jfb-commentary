@@ -1,3 +1,11 @@
+---
+title: "Ezra 6"
+linkTitle: "6"
+description: "Robert Jamieson's commentary on Ezra 6: Darius' Decree for Advancing the Building. The Temple Finished. Feasts of the Dedication."
+author: "Robert Jamieson"
+weight: 6
+---
+
 # Ezra — Chapter 6
 
 [Ezr 6:1-12](/bible/kjv/ezra/chapter-6). Darius' Decree for Advancing the Building.

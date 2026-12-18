@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 24"
+linkTitle: "24"
+description: "Robert Jamieson's commentary on 1 Samuel 24: David in a Cave at Engedi Cuts Off Saul's Skirt, but Spares His Life. He Urges Thereby His Innocency."
+author: "Robert Jamieson"
+weight: 24
+---
+
 # First Samuel — Chapter 24
 
 [1Sa 24:1-7](/bible/kjv/1-samuel/chapter-24). David in a Cave at Engedi Cuts Off Saul's Skirt, but Spares His Life.

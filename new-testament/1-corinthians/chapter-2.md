@@ -1,3 +1,11 @@
+---
+title: "1 Corinthians 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on 1 Corinthians 2: Paul's Subject of Preaching, Christ Crucified, Not in Worldly, but in Heavenly, Wisdom among the Perfect."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # First Corinthians — Chapter 2
 
 [1Co 2:1-16](/bible/kjv/1-corinthians/chapter-2). Paul's Subject of Preaching, Christ Crucified, Not in Worldly, but in Heavenly, Wisdom among the Perfect.

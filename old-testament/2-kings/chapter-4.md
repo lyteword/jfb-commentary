@@ -1,3 +1,11 @@
+---
+title: "2 Kings 4"
+linkTitle: "4"
+description: "Robert Jamieson's commentary on 2 Kings 4: Elisha Augments the Widow's Oil. Promises a Son to the Shunammite. Raises Her Dead Son."
+author: "Robert Jamieson"
+weight: 4
+---
+
 # Second Kings — Chapter 4
 
 [2Ki 4:1-7](/bible/kjv/2-kings/chapter-4). Elisha Augments the Widow's Oil.

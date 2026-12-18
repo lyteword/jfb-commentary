@@ -1,3 +1,11 @@
+---
+title: "Ecclesiastes 12"
+linkTitle: "12"
+description: "A. R. Fausset's commentary on Ecclesiastes 12: As Ec 11:9, 10 showed what youths are to shun, so this verse shows what they are to follow."
+author: "A. R. Fausset"
+weight: 13
+---
+
 # Ecclesiastes — Chapter 12
 
 [Ec 12:1-14](/bible/kjv/ecclesiastes/chapter-12).

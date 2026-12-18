@@ -1,3 +1,11 @@
+---
+title: "Genesis 34"
+linkTitle: "34"
+description: "Robert Jamieson's commentary on Genesis 34: The Dishonor of Dinah. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 34
+---
+
 # Genesis — Chapter 34
 
 [Ge 34:1-31](/bible/kjv/genesis/chapter-34). The Dishonor of Dinah.

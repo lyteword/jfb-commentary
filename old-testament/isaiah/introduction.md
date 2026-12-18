@@ -1,7 +1,13 @@
-# Isaiah — Introduction
+---
+title: "Isaiah — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Isaiah reviews the prophet's life and times, defends the book's unity of authorship, and outlines its Messianic prophecies."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Book of the Prophet Isaiah**  
-> *Commentary by A. R. Faussett*
+# Isaiah — Introduction
 
 Isaiah, son of Amoz (not Amos); contemporary of Jonah, Amos, Hosea, in Israel, but younger than they; and of Micah, in Judah. His call to a higher degree of the prophetic office ([Isa 6:1-13](/bible/kjv/isaiah/chapter-6)) is assigned to the last year of Uzziah, that is, 754 B.C. The first through fifth chapters belong to the closing years of that reign; not, as some think, to Jotham's reign: in the reign of the latter he seems to have exercised his office only orally, and not to have left any *record* of his prophecies because they were not intended for all ages. The first through fifth and sixth chapters are all that was designed for the Church universal of the prophecies of the first twenty years of his office. New historical epochs, such as occurred in the reigns of Ahaz and Hezekiah, when the affairs of Israel became interwoven with those of the Asiatic empires, are marked by prophetic writings. The prophets had now to interpret the judgments of the Lord, so as to make the people conscious of His punitive justice, as also of His mercy. [Isa 7:1-10:4](/bible/kjv/isaiah/chapter-7) belong to the reign of Ahaz. The thirty-sixth through thirty-ninth chapters are historical, reaching to the fifteenth year of Hezekiah; probably the tenth through twelfth chapters and all from the thirteenth through twenty-sixth chapters, inclusive, belong to the same reign; the historical section being appended to facilitate the right understanding of these prophecies; thus we have Isaiah's office extending from about 760 to 713 B.C., forty-seven years. Tradition (*Talmud*) represents him as having been sawn asunder by Manasseh with a wooden saw, for having said that he had seen Jehovah ([Ex 33:20](/bible/kjv/exodus/chapter-33); [2Ki 21:16](/bible/kjv/2-kings/chapter-21); [Heb 11:37](/bible/kjv/hebrews/chapter-11)). [2Ch 32:32](/bible/kjv/2-chronicles/chapter-32) seems to imply that Isaiah survived Hezekiah; but "first and last" is not added, as in [2Ch 26:22](/bible/kjv/2-chronicles/chapter-26), which makes it possible that his history of Hezekiah was only carried up to a certain point. The second part, the fortieth through sixty-sixth chapters, containing complaints of gross idolatry, needs not to be restricted to Manasseh's reign, but is applicable to previous reigns. At the accession of Manasseh, Isaiah would be eighty-four; and if he prophesied for eight years afterwards, he must have endured martyrdom at ninety-two; so Hosea prophesied for sixty years. And Eastern tradition reports that he lived to one hundred and twenty. The conclusive argument against the tradition is that, according to the inscription, all Isaiah's prophecies are included in the time from Uzziah to Hezekiah; and the internal evidence accords with this.
 

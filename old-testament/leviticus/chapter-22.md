@@ -1,3 +1,11 @@
+---
+title: "Leviticus 22"
+linkTitle: "22"
+description: "Robert Jamieson's commentary on Leviticus 22: The Priests in Their Uncleanness. Who of the Priests' House May Eat of Them."
+author: "Robert Jamieson"
+weight: 22
+---
+
 # Leviticus — Chapter 22
 
 [Le 22:1-9](/bible/kjv/leviticus/chapter-22). The Priests in Their Uncleanness.

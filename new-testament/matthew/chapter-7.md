@@ -1,3 +1,11 @@
+---
+title: "Matthew 7"
+linkTitle: "7"
+description: "David Brown's commentary on Matthew 7: Miscellaneous Supplementary Counsels. Conclusion and Effect of the Sermon on the Mount."
+author: "David Brown"
+weight: 8
+---
+
 # Matthew — Chapter 7
 
 ## Sermon on the Mount—*concluded.*

@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 2"
+linkTitle: "2"
+description: "Robert Jamieson's commentary on 2 Chronicles 2: Solomon's Laborers for Building the Temple. His Message to Huram for Skilful Artificers."
+author: "Robert Jamieson"
+weight: 2
+---
+
 # Second Chronicles — Chapter 2
 
 [2Ch 2:1](/bible/kjv/2-chronicles/chapter-2), [2](/bible/kjv/2-chronicles/chapter-2). Solomon's Laborers for Building the Temple.

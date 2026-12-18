@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 15"
+linkTitle: "15"
+description: "Robert Jamieson's commentary on 2 Chronicles 15: Judah Makes a Solemn Covenant with God. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 15
+---
+
 # Second Chronicles — Chapter 15
 
 [2Ch 15:1-15](/bible/kjv/2-chronicles/chapter-15). Judah Makes a Solemn Covenant with God.

@@ -1,3 +1,11 @@
+---
+title: "Zechariah 14"
+linkTitle: "14"
+description: "A. R. Fausset's commentary on Zechariah 14: Last Struggle with the Hostile World-Powers: Messiah-Jehovah Saves Jerusalem and Destroys the Foe."
+author: "A. R. Fausset"
+weight: 15
+---
+
 # Zechariah — Chapter 14
 
 [Zec 14:1-21](/bible/kjv/zechariah/chapter-14). Last Struggle with the Hostile World-Powers: Messiah-Jehovah Saves Jerusalem and Destroys the Foe, of Whom the Remnant Turns to the Lord Reigning at Jerusalem.

@@ -1,3 +1,11 @@
+---
+title: "Exodus 24"
+linkTitle: "24"
+description: "Robert Jamieson's commentary on Exodus 24: Delivery of the Law and Covenant. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 24
+---
+
 # Exodus — Chapter 24
 
 [Ex 24:1-18](/bible/kjv/exodus/chapter-24). Delivery of the Law and Covenant.

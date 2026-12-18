@@ -1,3 +1,11 @@
+---
+title: "Job 35"
+linkTitle: "35"
+description: "A. R. Fausset's commentary on Job 35: more than—rather as in Job 9:2; 25:4: \"I am righteous (literally, my righteousness is) before God.\" The English Version."
+author: "A. R. Fausset"
+weight: 36
+---
+
 # Job — Chapter 35
 
 [Job 35:1-16](/bible/kjv/job/chapter-35).

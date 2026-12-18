@@ -1,3 +1,11 @@
+---
+title: "Job 36"
+linkTitle: "36"
+description: "A. R. Fausset's commentary on Job 36: 1, 2. Elihu maintains that afflictions are to the godly disciplinary, in order to lead them to attain a higher moral."
+author: "A. R. Fausset"
+weight: 37
+---
+
 # Job — Chapter 36
 
 [Job 36:1-33](/bible/kjv/job/chapter-36).

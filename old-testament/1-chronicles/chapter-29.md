@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 29"
+linkTitle: "29"
+description: "Robert Jamieson's commentary on 1 Chronicles 29: David Causes the Princes and People to Offer for the House of God. His Thanksgiving."
+author: "Robert Jamieson"
+weight: 29
+---
+
 # First Chronicles — Chapter 29
 
 [1Ch 29:1-9](/bible/kjv/1-chronicles/chapter-29). David Causes the Princes and People to Offer for the House of God.

@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 32"
+linkTitle: "32"
+description: "Robert Jamieson's commentary on 2 Chronicles 32: Sennacherib Invades Judah. An Angel Destroys the Assyrians. Hezekiah's Sickness and Recovery."
+author: "Robert Jamieson"
+weight: 32
+---
+
 # Second Chronicles — Chapter 32
 
 [2Ch 32:1-20](/bible/kjv/2-chronicles/chapter-32). Sennacherib Invades Judah.

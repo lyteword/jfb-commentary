@@ -1,3 +1,11 @@
+---
+title: "Ecclesiastes 6"
+linkTitle: "6"
+description: "A. R. Fausset's commentary on Ecclesiastes 6: common—or else more literally,—\"great upon man,\" falls heavily upon man. for his soul—that is, his enjoyment."
+author: "A. R. Fausset"
+weight: 7
+---
+
 # Ecclesiastes — Chapter 6
 
 [Ec 6:1-12](/bible/kjv/ecclesiastes/chapter-6).

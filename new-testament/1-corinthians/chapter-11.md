@@ -1,3 +1,11 @@
+---
+title: "1 Corinthians 11"
+linkTitle: "11"
+description: "A. R. Fausset's commentary on 1 Corinthians 11: Censure on Disorders in Their Assemblies: Their Women Not Being Veiled, and Abuses at the Love-Feasts."
+author: "A. R. Fausset"
+weight: 12
+---
+
 # First Corinthians — Chapter 11
 
 [1Co 11:1-34](/bible/kjv/1-corinthians/chapter-11). Censure on Disorders in Their Assemblies: Their Women Not Being Veiled, and Abuses at the Love-Feasts.

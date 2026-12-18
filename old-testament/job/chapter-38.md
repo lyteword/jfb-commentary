@@ -1,3 +1,11 @@
+---
+title: "Job 38"
+linkTitle: "38"
+description: "A. R. Fausset's commentary on Job 38: Jehovah appears unexpectedly in a whirlwind (already gathering Job 37:1, 2), the symbol of \"judgment\" (Ps 50:3, 4."
+author: "A. R. Fausset"
+weight: 39
+---
+
 # Job — Chapter 38
 
 [Job 38:1-41](/bible/kjv/job/chapter-38).

@@ -1,3 +1,11 @@
+---
+title: "Genesis 44"
+linkTitle: "44"
+description: "Robert Jamieson's commentary on Genesis 44: Policy to Stay His Brethren. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 44
+---
+
 # Genesis — Chapter 44
 
 [Ge 44:1-34](/bible/kjv/genesis/chapter-44). Policy to Stay His Brethren.

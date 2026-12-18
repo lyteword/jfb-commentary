@@ -1,3 +1,11 @@
+---
+title: "2 Corinthians 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on 2 Corinthians 4: His Preaching Is Open and Sincere, though to Many the Gospel Is Hidden."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Second Corinthians — Chapter 4
 
 [2Co 4:1-18](/bible/kjv/2-corinthians/chapter-4). His Preaching Is Open and Sincere, though to Many the Gospel Is Hidden.

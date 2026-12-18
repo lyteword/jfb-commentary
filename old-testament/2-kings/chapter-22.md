@@ -1,3 +1,11 @@
+---
+title: "2 Kings 22"
+linkTitle: "22"
+description: "Robert Jamieson's commentary on 2 Kings 22: Josiah's Good Reign. He Provides for the Repair of the Temple. Hilkiah Finds the Book of the Law."
+author: "Robert Jamieson"
+weight: 22
+---
+
 # Second Kings — Chapter 22
 
 [2Ki 22:1](/bible/kjv/2-kings/chapter-22), [2](/bible/kjv/2-kings/chapter-22). Josiah's Good Reign.

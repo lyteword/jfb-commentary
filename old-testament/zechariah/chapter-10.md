@@ -1,3 +1,11 @@
+---
+title: "Zechariah 10"
+linkTitle: "10"
+description: "A. R. Fausset's commentary on Zechariah 10: Prayer and Promise. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 11
+---
+
 # Zechariah — Chapter 10
 
 [Zec 10:1-12](/bible/kjv/zechariah/chapter-10). Prayer and Promise.

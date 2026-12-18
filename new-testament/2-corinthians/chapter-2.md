@@ -1,3 +1,11 @@
+---
+title: "2 Corinthians 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on 2 Corinthians 2: Reason Why He Had Not Visited Them on His Way to Macedonia; the Incestuous Person Ought Now to Be Forgiven."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Second Corinthians — Chapter 2
 
 [2Co 2:1-17](/bible/kjv/2-corinthians/chapter-2). Reason Why He Had Not Visited Them on His Way to Macedonia; the Incestuous Person Ought Now to Be Forgiven; His Anxiety to Hear Tidings of Their State from Titus, and His Joy When at Last the Good News Reaches Him.

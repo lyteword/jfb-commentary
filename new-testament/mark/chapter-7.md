@@ -1,3 +1,11 @@
+---
+title: "Mark 7"
+linkTitle: "7"
+description: "David Brown's commentary on Mark 7: Discourse on Ceremonial Pollution. ( = Mt 15:1-20). Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 8
+---
+
 # Mark — Chapter 7
 
 [Mr 7:1-23](/bible/kjv/mark/chapter-7). Discourse on Ceremonial Pollution. ( = [Mt 15:1-20](/bible/kjv/matthew/chapter-15)).

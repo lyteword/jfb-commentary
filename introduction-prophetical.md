@@ -1,3 +1,12 @@
+---
+title: "Introduction to the Prophetical Books"
+linkTitle: "Prophetical Books"
+description: "A. R. Fausset's introduction to the Old Testament prophetical books, examining prophetic inspiration, canonical order, and Messianic fulfillment."
+author: "A. R. Fausset"
+weight: 3
+toc: true
+---
+
 # Introduction to the Prophetical Books
 
 *By A. R. Faussett*

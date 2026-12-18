@@ -1,3 +1,11 @@
+---
+title: "Revelation 13"
+linkTitle: "13"
+description: "A. R. Fausset's commentary on Revelation 13: Vision of the Beast that Came Out of the Sea: The Second Beast, Out of the Earth, Exercising the Power."
+author: "A. R. Fausset"
+weight: 14
+---
+
 # Revelation — Chapter 13
 
 [Re 13:1-18](/bible/kjv/revelation/chapter-13). Vision of the Beast that Came Out of the Sea: The Second Beast, Out of the Earth, Exercising the Power of the First Beast, and Causing the Earth to Worship Him.

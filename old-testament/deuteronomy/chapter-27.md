@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 27"
+linkTitle: "27"
+description: "Robert Jamieson's commentary on Deuteronomy 27: The People Are to Write the Law upon Stones. The Tribes Divided on Gerizim and Ebal."
+author: "Robert Jamieson"
+weight: 27
+---
+
 # Deuteronomy — Chapter 27
 
 [De 27:1-10](/bible/kjv/deuteronomy/chapter-27). The People Are to Write the Law upon Stones.

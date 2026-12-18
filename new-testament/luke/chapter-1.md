@@ -1,3 +1,11 @@
+---
+title: "Luke 1"
+linkTitle: "1"
+description: "David Brown's commentary on Luke 1: Announcement of the Forerunner. Annunciation of Christ. Visit of Mary to Elisabeth."
+author: "David Brown"
+weight: 2
+---
+
 # Luke — Chapter 1
 
 [Lu 1:1-4](/bible/kjv/luke/chapter-1).

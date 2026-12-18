@@ -1,3 +1,11 @@
+---
+title: "Matthew 16"
+linkTitle: "16"
+description: "David Brown's commentary on Matthew 16: A Sign from Heaven Sought and Refused—Caution against the Leaven of the Pharisees and Sadducees."
+author: "David Brown"
+weight: 17
+---
+
 # Matthew — Chapter 16
 
 [Mt 16:1-12](/bible/kjv/matthew/chapter-16). A Sign from Heaven Sought and Refused—Caution against the Leaven of the Pharisees and Sadducees.

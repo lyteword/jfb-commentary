@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 6"
+linkTitle: "6"
+description: "Robert Jamieson's commentary on 2 Chronicles 6: Solomon Blesses the People and Praises God."
+author: "Robert Jamieson"
+weight: 6
+---
+
 # Second Chronicles — Chapter 6
 
 [2Ch 6:1-41](/bible/kjv/2-chronicles/chapter-6). Solomon Blesses the People and Praises God.

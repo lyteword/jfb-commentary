@@ -1,3 +1,11 @@
+---
+title: "Luke 3"
+linkTitle: "3"
+description: "David Brown's commentary on Luke 3: Preaching, Baptism, and Imprisonment of John. Baptism of and Descent of the Spirit upon Jesus."
+author: "David Brown"
+weight: 4
+---
+
 # Luke — Chapter 3
 
 [Lu 3:1-20](/bible/kjv/luke/chapter-3). Preaching, Baptism, and Imprisonment of John.

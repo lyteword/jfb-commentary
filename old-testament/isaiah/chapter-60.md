@@ -1,3 +1,11 @@
+---
+title: "Isaiah 60"
+linkTitle: "60"
+description: "A. R. Fausset's commentary on Isaiah 60: Israel's Glory after Her Affliction. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 61
+---
+
 # Isaiah — Chapter 60
 
 [Isa 60:1-22](/bible/kjv/isaiah/chapter-60). Israel's Glory after Her Affliction.

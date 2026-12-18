@@ -1,3 +1,11 @@
+---
+title: "Job 18"
+linkTitle: "18"
+description: "A. R. Fausset's commentary on Job 18: Reply of Bildad. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 19
+---
+
 # Job — Chapter 18
 
 ## Second Series

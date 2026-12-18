@@ -1,3 +1,11 @@
+---
+title: "Ephesians 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Ephesians 2: God's Love and Grace in Quickening Us, Once Dead, through Christ."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Ephesians — Chapter 2
 
 [Eph 2:1-22](/bible/kjv/ephesians/chapter-2). God's Love and Grace in Quickening Us, Once Dead, through Christ. His Purpose in Doing So: Exhortation Based on Our Privileges as Built Together, an Holy Temple, in Christ, through the Spirit.

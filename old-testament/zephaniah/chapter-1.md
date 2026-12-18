@@ -1,3 +1,11 @@
+---
+title: "Zephaniah 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Zephaniah 1: God's Severe Judgment on Judah for Its Idolatry and Neglect of Him: The Rapid Approach of the Judgment."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Zephaniah — Chapter 1
 
 [Zep 1:1-18](/bible/kjv/zephaniah/chapter-1). God's Severe Judgment on Judah for Its Idolatry and Neglect of Him: The Rapid Approach of the Judgment, and the Impossibility of Escape.

@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 29"
+linkTitle: "29"
+description: "Robert Jamieson's commentary on 2 Chronicles 29: Hezekiah's Good Reign. He Restores Religion. The House of God Cleansed."
+author: "Robert Jamieson"
+weight: 29
+---
+
 # Second Chronicles — Chapter 29
 
 [2Ch 29:1](/bible/kjv/2-chronicles/chapter-29), [2](/bible/kjv/2-chronicles/chapter-29). Hezekiah's Good Reign.

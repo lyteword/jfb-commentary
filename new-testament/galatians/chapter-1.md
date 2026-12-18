@@ -1,3 +1,11 @@
+---
+title: "Galatians 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Galatians 1: Superscription. Greetings. The Cause of His Writing Is Their Speedy Falling Away from the Gospel He Taught."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Galatians — Chapter 1
 
 [Ga 1:1-24](/bible/kjv/galatians/chapter-1). Superscription. Greetings. The Cause of His Writing Is Their Speedy Falling Away from the Gospel He Taught. Defense of His Teaching: His Apostolic Call Independent of Man.

@@ -1,3 +1,11 @@
+---
+title: "Daniel 9"
+linkTitle: "9"
+description: "A. R. Fausset's commentary on Daniel 9: Daniel's Confession and Prayer for Jerusalem: Gabriel Comforts Him by the Prophecy of the Seventy Weeks."
+author: "A. R. Fausset"
+weight: 10
+---
+
 # Daniel — Chapter 9
 
 [Da 9:1-27](/bible/kjv/daniel/chapter-9). Daniel's Confession and Prayer for Jerusalem: Gabriel Comforts Him by the Prophecy of the Seventy Weeks.

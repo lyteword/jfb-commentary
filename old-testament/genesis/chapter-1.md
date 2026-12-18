@@ -1,3 +1,11 @@
+---
+title: "Genesis 1"
+linkTitle: "1"
+description: "Robert Jamieson's commentary on Genesis 1: The Creation of Heaven and Earth. The First Day. Second Day."
+author: "Robert Jamieson"
+weight: 1
+---
+
 # Genesis — Chapter 1
 
 [Ge 1:1](/bible/kjv/genesis/chapter-1), [2](/bible/kjv/genesis/chapter-1). The Creation of Heaven and Earth.

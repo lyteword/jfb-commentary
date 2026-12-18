@@ -1,3 +1,11 @@
+---
+title: "Ruth 2"
+linkTitle: "2"
+description: "Robert Jamieson's commentary on Ruth 2: Ruth Gleans in the Field of Boaz. He Takes Knowledge of Her, and Shows Her Favor."
+author: "Robert Jamieson"
+weight: 2
+---
+
 # Ruth — Chapter 2
 
 [Ru 2:1-3](/bible/kjv/ruth/chapter-2). Ruth Gleans in the Field of Boaz.

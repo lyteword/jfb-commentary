@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 31"
+linkTitle: "31"
+description: "Robert Jamieson's commentary on 2 Chronicles 31: The People Forward in Destroying Idolatry. Hezekiah Appoints Officers to Dispose of the Tithes."
+author: "Robert Jamieson"
+weight: 31
+---
+
 # Second Chronicles — Chapter 31
 
 [2Ch 31:1-10](/bible/kjv/2-chronicles/chapter-31). The People Forward in Destroying Idolatry.

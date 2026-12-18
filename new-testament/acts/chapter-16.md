@@ -1,3 +1,11 @@
+---
+title: "Acts 16"
+linkTitle: "16"
+description: "David Brown's commentary on Acts 16: Visitation of the Churches Formerly Established, Timotheus Here Joining the Missionary Party."
+author: "David Brown"
+weight: 17
+---
+
 # Acts — Chapter 16
 
 ### *Paul'S Second Missionary Journey.* [Ac 15:41-18:22](/bible/kjv/acts/chapter-15)

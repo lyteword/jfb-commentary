@@ -1,3 +1,11 @@
+---
+title: "John 2"
+linkTitle: "2"
+description: "David Brown's commentary on John 2: First Miracle, Water Made Wine—Brief Visit to Capernaum. Christ's First Passover—First Cleansing of the Temple."
+author: "David Brown"
+weight: 3
+---
+
 # John — Chapter 2
 
 [Joh 2:1-12](/bible/kjv/john/chapter-2). First Miracle, Water Made Wine—Brief Visit to Capernaum.

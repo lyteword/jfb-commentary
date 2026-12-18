@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 9"
+linkTitle: "9"
+description: "Robert Jamieson's commentary on 1 Chronicles 9: Original Registers of Israel and Judah's Genealogies."
+author: "Robert Jamieson"
+weight: 9
+---
+
 # First Chronicles — Chapter 9
 
 [1Ch 9:1-26](/bible/kjv/1-chronicles/chapter-9). Original Registers of Israel and Judah's Genealogies.

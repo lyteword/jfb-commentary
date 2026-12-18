@@ -1,7 +1,13 @@
-# John — Introduction
+---
+title: "John — Introduction"
+linkTitle: "Intro"
+description: "David Brown's introduction to John traces the apostle's life, the late date of the Fourth Gospel, and its complementary design alongside the Synoptics."
+author: "David Brown"
+weight: 1
+toc: true
+---
 
-> **The Gospel According to John**  
-> *Commentary by David Brown*
+# John — Introduction
 
 The author of the Fourth Gospel was the younger of the two sons of Zebedee, a fisherman on the Sea of Galilee, who resided at Bethsaida, where were born Peter and Andrew his brother, and Philip also. His mother's name was Salome, who, though not without her imperfections ([Mt 20:20-28](/bible/kjv/matthew/chapter-20)), was one of those dear and honored women who accompanied the Lord on one of His preaching circuits through Galilee, ministering to His bodily wants; who followed Him to the cross, and bought sweet spices to anoint Him after His burial, but, on bringing them to the grave, on the morning of the First Day of the week, found their loving services gloriously superseded by His resurrection ere they arrived. His father, Zebedee, appears to have been in good circumstances, owning a vessel of his own and having hired servants ([Mr 1:20](/bible/kjv/mark/chapter-1)). Our Evangelist, whose occupation was that of a fisherman with his father, was beyond doubt a disciple of the Baptist, and one of the two who had the first interview with Jesus. He was called while engaged at his secular occupation ([Mt 4:21](/bible/kjv/matthew/chapter-4), [22](/bible/kjv/matthew/chapter-4)), and again on a memorable occasion ([Lu 5:1-11](/bible/kjv/luke/chapter-5)), and finally chosen as one of the Twelve Apostles ([Mt 10:2](/bible/kjv/matthew/chapter-10)). He was the youngest of the Twelve—the "Benjamin," as Da Costa calls him—and he and James his brother were named in the native tongue by Him who knew the heart, "Boanerges," which the Evangelist Mark ([Mr 3:17](/bible/kjv/mark/chapter-3)) explains to mean "Sons of thunder"; no doubt from their natural *vehemence* of *character.* They and Peter constituted that select triumvirate of whom see on [Lu 9:28](/bible/kjv/luke/chapter-9). But the highest honor bestowed on this disciple was his being admitted to the bosom place with his Lord at the table, as "the disciple whom Jesus loved" ([Joh 13:23](/bible/kjv/john/chapter-13); [20:2](/bible/kjv/john/chapter-20); [21:7](/bible/kjv/john/chapter-21), [20](/bible/kjv/john/chapter-21):24), and to have committed to him by the dying Redeemer the care of His mother ([Joh 19:26](/bible/kjv/john/chapter-19), [27](/bible/kjv/john/chapter-19)). There can be no reasonable doubt that this distinction was due to a sympathy with His own spirit and mind on the part of John which the all-penetrating Eye of their common Master beheld in none of the rest; and although this was probably never seen either in his life or in his ministry by his fellow apostles, it is brought out wonderfully in his writings, which, in Christ-like spirituality, heavenliness, and love, surpass, we may freely say, all the other inspired writings.
 

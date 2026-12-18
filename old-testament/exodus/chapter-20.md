@@ -1,3 +1,11 @@
+---
+title: "Exodus 20"
+linkTitle: "20"
+description: "Robert Jamieson's commentary on Exodus 20: The Ten Commandments. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 20
+---
+
 # Exodus — Chapter 20
 
 [Ex 20:1-26](/bible/kjv/exodus/chapter-20). The Ten Commandments.

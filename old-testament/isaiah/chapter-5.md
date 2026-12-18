@@ -1,3 +1,11 @@
+---
+title: "Isaiah 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on Isaiah 5: Parable of Jehovah's Vineyard. Six Distinct Woes against Crimes."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # Isaiah — Chapter 5
 
 [Isa 5:1-30](/bible/kjv/isaiah/chapter-5). Parable of Jehovah's Vineyard.

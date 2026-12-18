@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 20"
+linkTitle: "20"
+description: "Robert Jamieson's commentary on 2 Samuel 20: Sheba Makes a Party in Israel. Amasa Is Slain. Joab Pursues Sheba unto Abel."
+author: "Robert Jamieson"
+weight: 20
+---
+
 # Second Samuel — Chapter 20
 
 [2Sa 20:1-9](/bible/kjv/2-samuel/chapter-20). Sheba Makes a Party in Israel.

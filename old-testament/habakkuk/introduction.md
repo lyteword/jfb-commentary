@@ -1,7 +1,13 @@
-# Habakkuk — Introduction
+---
+title: "Habakkuk — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Habakkuk discusses the prophet's date before the Chaldean invasion, his dialogue with God, and his lyrical prayer."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Book of Habakkuk**  
-> *Commentary by A. R. Faussett*
+# Habakkuk — Introduction
 
 Habakkuk, from a *Hebrew* root meaning to "embrace," denoting a "favorite" (namely, of God) and a "struggler" (for his country's good). Some ancient authors represent him as belonging to the tribe of Levi; others [Pseudo Epiphanius], to that of Simeon. The inscription to Bel and the dragon in the *Septuagint* asserts the former; and [Hab 3:19](/bible/kjv/habakkuk/chapter-3) perhaps favors this. Eusebius [*Ecclesiastical History,* 7.29] states that in his time Habakkuk's tomb was shown at Celia in Palestine.
 

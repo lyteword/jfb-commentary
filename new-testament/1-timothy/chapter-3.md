@@ -1,3 +1,11 @@
+---
+title: "1 Timothy 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on 1 Timothy 3: Rules as to Bishops (Overseers) and Deacons. The Church, and the Gospel Mystery Now Revealed to It, Are the End."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # First Timothy — Chapter 3
 
 [1Ti 3:1-16](/bible/kjv/1-timothy/chapter-3). Rules as to Bishops (Overseers) and Deacons. The Church, and the Gospel Mystery Now Revealed to It, Are the End of All Such Rules.

@@ -1,3 +1,0 @@
-# Psalms — Psalm 144
-
-[Ps 144:1-15](/bible/kjv/psalms/psalm-144). David's praise of God as his all-sufficient help is enhanced by a recognition of the intrinsic worthlessness of man. Confidently imploring God's interposition against his enemies, he breaks forth into praise and joyful anticipations of the prosperity of his kingdom, when freed from vain and wicked men.

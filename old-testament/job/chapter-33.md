@@ -1,3 +1,11 @@
+---
+title: "Job 33"
+linkTitle: "33"
+description: "A. R. Fausset's commentary on Job 33: Address to Job, as (Job 32:1-22) to the Friends. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 34
+---
+
 # Job — Chapter 33
 
 [Job 33:1-33](/bible/kjv/job/chapter-33). Address to Job, as ([Job 32:1-22](/bible/kjv/job/chapter-32)) to the Friends.

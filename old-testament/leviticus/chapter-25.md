@@ -1,3 +1,11 @@
+---
+title: "Leviticus 25"
+linkTitle: "25"
+description: "Robert Jamieson's commentary on Leviticus 25: Sabbath of the Seventh Year. The Jubilee. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 25
+---
+
 # Leviticus — Chapter 25
 
 [Le 25:1-7](/bible/kjv/leviticus/chapter-25). Sabbath of the Seventh Year.

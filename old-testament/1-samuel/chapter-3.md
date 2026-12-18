@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 3"
+linkTitle: "3"
+description: "Robert Jamieson's commentary on 1 Samuel 3: The Lord Appears to Samuel in a Vision. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 3
+---
+
 # First Samuel — Chapter 3
 
 [1Sa 3:1-10](/bible/kjv/1-samuel/chapter-3). The Lord Appears to Samuel in a Vision.

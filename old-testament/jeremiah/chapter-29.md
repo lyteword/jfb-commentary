@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 29"
+linkTitle: "29"
+description: "A. R. Fausset's commentary on Jeremiah 29: Letter of Jeremiah to the Captives in Babylon, to Counteract the Assurances Given by the False Prophets of a Speedy."
+author: "A. R. Fausset"
+weight: 30
+---
+
 # Jeremiah — Chapter 29
 
 [Jer 29:1-32](/bible/kjv/jeremiah/chapter-29). Letter of Jeremiah to the Captives in Babylon, to Counteract the Assurances Given by the False Prophets of a Speedy Restoration.

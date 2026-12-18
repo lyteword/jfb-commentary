@@ -1,3 +1,11 @@
+---
+title: "Daniel 7"
+linkTitle: "7"
+description: "A. R. Fausset's commentary on Daniel 7: Vision of the Four Beasts. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 8
+---
+
 # Daniel — Chapter 7
 
 [Da 7:1-28](/bible/kjv/daniel/chapter-7). Vision of the Four Beasts.

@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 17"
+linkTitle: "17"
+description: "Robert Jamieson's commentary on 2 Samuel 17: Ahithophel's Counsel Overthrown by Hushai. Secret Intelligence Sent to David."
+author: "Robert Jamieson"
+weight: 17
+---
+
 # Second Samuel — Chapter 17
 
 [2Sa 17:1-14](/bible/kjv/2-samuel/chapter-17). Ahithophel's Counsel Overthrown by Hushai.

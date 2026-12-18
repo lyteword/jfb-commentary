@@ -1,3 +1,11 @@
+---
+title: "Amos 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Amos 3: God's Extraordinary Love, Being Repaid by Israel with Ingratitude, of Necessity Calls for Judgments, Which the Prophets."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Amos — Chapter 3
 
 [Am 3:1-15](/bible/kjv/amos/chapter-3). God's Extraordinary Love, Being Repaid by Israel with Ingratitude, of Necessity Calls for Judgments, Which the Prophets Announce, Not at Random, but by God's Commission, Which They Cannot but Fulfil. The Oppression Prevalent in Israel Will Bring Down Ruin on All Save a Small Remnant.

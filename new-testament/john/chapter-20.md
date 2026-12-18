@@ -1,3 +1,11 @@
+---
+title: "John 20"
+linkTitle: "20"
+description: "David Brown's commentary on John 20: Mary's Visit to the Sepulchre, and Return to It with Peter and John—Her Risen Lord Appears to Her."
+author: "David Brown"
+weight: 21
+---
+
 # John — Chapter 20
 
 [Joh 20:1-18](/bible/kjv/john/chapter-20). Mary's Visit to the Sepulchre, and Return to It with Peter and John—Her Risen Lord Appears to Her.

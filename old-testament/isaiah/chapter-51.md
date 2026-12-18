@@ -1,3 +1,11 @@
+---
+title: "Isaiah 51"
+linkTitle: "51"
+description: "A. R. Fausset's commentary on Isaiah 51: Encouragement to the Faithful Remnant of Israel to Trust in God for Deliverance, Both from Their Long Babylonian."
+author: "A. R. Fausset"
+weight: 52
+---
+
 # Isaiah — Chapter 51
 
 [Isa 51:1-23](/bible/kjv/isaiah/chapter-51). Encouragement to the Faithful Remnant of Israel to Trust in God for Deliverance, Both from Their Long Babylonian Exile, and from Their Present Dispersion.

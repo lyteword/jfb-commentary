@@ -1,3 +1,11 @@
+---
+title: "Job 26"
+linkTitle: "26"
+description: "A. R. Fausset's commentary on Job 26: Job's Reply. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 27
+---
+
 # Job — Chapter 26
 
 ## Third Series

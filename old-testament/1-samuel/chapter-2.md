@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 2"
+linkTitle: "2"
+description: "Robert Jamieson's commentary on 1 Samuel 2: Hannah's Song in Thankfulness to God. The Sin of Eli's Sons. Samuel's Ministry."
+author: "Robert Jamieson"
+weight: 2
+---
+
 # First Samuel — Chapter 2
 
 [1Sa 2:1-11](/bible/kjv/1-samuel/chapter-2). Hannah's Song in Thankfulness to God.

@@ -1,3 +1,11 @@
+---
+title: "1 Corinthians 16"
+linkTitle: "16"
+description: "A. R. Fausset's commentary on 1 Corinthians 16: Directions as to the Collection for the Judean Christians: Paul's Future Plans: He Commends to Them Timothy."
+author: "A. R. Fausset"
+weight: 17
+---
+
 # First Corinthians — Chapter 16
 
 [1Co 16:1-24](/bible/kjv/1-corinthians/chapter-16). Directions as to the Collection for the Judean Christians: Paul's Future Plans: He Commends to Them Timothy, Apollos, &C. Salutations and Conclusions.

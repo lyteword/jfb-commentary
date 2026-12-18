@@ -1,3 +1,11 @@
+---
+title: "Hosea 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on Hosea 4: Henceforth the Prophet Speaks Plainly and without Symbol, in Terse, Sententious Propositions."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Hosea — Chapter 4
 
 [Ho 4:1-19](/bible/kjv/hosea/chapter-4). Henceforth the Prophet Speaks Plainly and without Symbol, in Terse, Sententious Propositions.

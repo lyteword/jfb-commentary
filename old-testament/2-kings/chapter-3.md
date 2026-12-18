@@ -1,3 +1,11 @@
+---
+title: "2 Kings 3"
+linkTitle: "3"
+description: "Robert Jamieson's commentary on 2 Kings 3: Jehoram's Evil Reign over Israel. Mesha, King of Moab, Rebels. Elisha Promises Water and Victory over Moab."
+author: "Robert Jamieson"
+weight: 3
+---
+
 # Second Kings — Chapter 3
 
 [2Ki 3:1-3](/bible/kjv/2-kings/chapter-3). Jehoram's Evil Reign over Israel.

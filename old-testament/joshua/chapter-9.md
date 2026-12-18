@@ -1,3 +1,11 @@
+---
+title: "Joshua 9"
+linkTitle: "9"
+description: "Robert Jamieson's commentary on Joshua 9: The Kings Combine against Israel. The Gibeonites Obtain a League by Craft."
+author: "Robert Jamieson"
+weight: 9
+---
+
 # Joshua — Chapter 9
 
 [Jos 9:1-27](/bible/kjv/joshua/chapter-9). The Kings Combine against Israel.

@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 52"
+linkTitle: "52"
+description: "A. R. Fausset's commentary on Jeremiah 52: Written by Some Other than Jeremiah (Probably Ezra) as an Historical Supplement to the Previous Prophecies."
+author: "A. R. Fausset"
+weight: 53
+---
+
 # Jeremiah — Chapter 52
 
 [Jer 52:1-34](/bible/kjv/jeremiah/chapter-52). Written by Some Other than Jeremiah (Probably Ezra) as an Historical Supplement to the Previous Prophecies

@@ -1,3 +1,11 @@
+---
+title: "Hebrews 9"
+linkTitle: "9"
+description: "A. R. Fausset's commentary on Hebrews 9: Inferiority of the Old to the New Covenant in the Means of Access to God: The Blood of Bulls and Goats of No Real."
+author: "A. R. Fausset"
+weight: 10
+---
+
 # Hebrews — Chapter 9
 
 [Heb 9:1-28](/bible/kjv/hebrews/chapter-9). Inferiority of the Old to the New Covenant in the Means of Access to God: The Blood of Bulls and Goats of No Real Avail: The Blood of Christ All-sufficient to Purge Away Sin, Whence Flows Our Hope of His Appearing Again for Our Perfect Salvation.

@@ -1,3 +1,11 @@
+---
+title: "James 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on James 1: Inscription: Exhortation on Hearing, Speaking, and Wrath."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # James — Chapter 1
 
 [Jas 1:1-27](/bible/kjv/james/chapter-1). Inscription: Exhortation on Hearing, Speaking, and Wrath.

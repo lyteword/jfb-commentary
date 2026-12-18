@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 25"
+linkTitle: "25"
+description: "A. R. Fausset's commentary on Ezekiel 25: Appropriately in the Interval of Silence as to the Jews in the Eight Chapters, (Twenty-fifth through Thirty-second)."
+author: "A. R. Fausset"
+weight: 26
+---
+
 # Ezekiel — Chapter 25
 
 [Eze 25:1-17](/bible/kjv/ezekiel/chapter-25). Appropriately in the Interval of Silence as to the Jews in the Eight Chapters, (Twenty-fifth through Thirty-second) Ezekiel Denounces Judgments on the Heathen World Kingdoms.

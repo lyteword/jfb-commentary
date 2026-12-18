@@ -1,3 +1,11 @@
+---
+title: "Hosea 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Hosea 3: Israel's Condition in Their Present Dispersion, Subsequent to Their Return from Babylon, Symbolized."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Hosea — Chapter 3
 
 [Ho 3:1-5](/bible/kjv/hosea/chapter-3). Israel's Condition in Their Present Dispersion, Subsequent to Their Return from Babylon, Symbolized.

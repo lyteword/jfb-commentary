@@ -1,3 +1,11 @@
+---
+title: "Isaiah 26"
+linkTitle: "26"
+description: "A. R. Fausset's commentary on Isaiah 26: Connected with the Twenty-fourth and Twenty-fifth Chapters. Song of Praise of Israel after Being Restored."
+author: "A. R. Fausset"
+weight: 27
+---
+
 # Isaiah — Chapter 26
 
 [Isa 26:1-21](/bible/kjv/isaiah/chapter-26). Connected with the Twenty-fourth and Twenty-fifth Chapters. Song of Praise of Israel after Being Restored to Their Own Land.

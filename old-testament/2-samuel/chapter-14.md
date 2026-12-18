@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 14"
+linkTitle: "14"
+description: "Robert Jamieson's commentary on 2 Samuel 14: Joab Instructs a Woman of Tekoah. Joab Brings Absalom to Jerusalem."
+author: "Robert Jamieson"
+weight: 14
+---
+
 # Second Samuel — Chapter 14
 
 [2Sa 14:1-21](/bible/kjv/2-samuel/chapter-14). Joab Instructs a Woman of Tekoah.

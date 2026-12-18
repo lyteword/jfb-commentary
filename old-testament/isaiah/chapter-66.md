@@ -1,3 +1,11 @@
+---
+title: "Isaiah 66"
+linkTitle: "66"
+description: "A. R. Fausset's commentary on Isaiah 66: The Humble Comforted, the Ungodly Condemned, at the Lord's Appearing: Jerusalem Made a Joy on Earth."
+author: "A. R. Fausset"
+weight: 67
+---
+
 # Isaiah — Chapter 66
 
 [Isa 66:1-24](/bible/kjv/isaiah/chapter-66). The Humble Comforted, the Ungodly Condemned, at the Lord's Appearing: Jerusalem Made a Joy on Earth.

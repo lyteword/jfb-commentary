@@ -1,3 +1,11 @@
+---
+title: "Proverbs 25"
+linkTitle: "25"
+description: "A. R. Fausset's commentary on Proverbs 25: The character of these proverbs sustains the title (see Introduction). also—refers to the former part of the book."
+author: "A. R. Fausset"
+weight: 26
+---
+
 # Proverbs — Chapter 25
 
 [Pr 25:1-28](/bible/kjv/proverbs/chapter-25).

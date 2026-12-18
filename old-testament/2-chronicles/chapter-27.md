@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 27"
+linkTitle: "27"
+description: "Robert Jamieson's commentary on 2 Chronicles 27: Jotham, Reigning Well, Prospers. He Subdues the Ammonites."
+author: "Robert Jamieson"
+weight: 27
+---
+
 # Second Chronicles — Chapter 27
 
 [2Ch 27:1-4](/bible/kjv/2-chronicles/chapter-27). Jotham, Reigning Well, Prospers.

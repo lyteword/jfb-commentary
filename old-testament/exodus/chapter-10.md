@@ -1,3 +1,11 @@
+---
+title: "Exodus 10"
+linkTitle: "10"
+description: "Robert Jamieson's commentary on Exodus 10: Plague of Locusts. Plague of Darkness. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 10
+---
+
 # Exodus — Chapter 10
 
 [Ex 10:1-20](/bible/kjv/exodus/chapter-10). Plague of Locusts.

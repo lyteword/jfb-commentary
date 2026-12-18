@@ -1,3 +1,11 @@
+---
+title: "Judges 17"
+linkTitle: "17"
+description: "Robert Jamieson's commentary on Judges 17: Micah Restoring the Stolen Money to His Mother, She Makes Images."
+author: "Robert Jamieson"
+weight: 17
+---
+
 # Judges — Chapter 17
 
 [Jud 17:1-4](/bible/kjv/judges/chapter-17). Micah Restoring the Stolen Money to His Mother, She Makes Images.

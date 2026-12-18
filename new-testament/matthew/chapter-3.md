@@ -1,3 +1,11 @@
+---
+title: "Matthew 3"
+linkTitle: "3"
+description: "David Brown's commentary on Matthew 3: Preaching and Ministry of John. ( = Mr 1:1-8; Lu 3:1-18)."
+author: "David Brown"
+weight: 4
+---
+
 # Matthew — Chapter 3
 
 [Mt 3:1-12](/bible/kjv/matthew/chapter-3). Preaching and Ministry of John. ( = [Mr 1:1-8](/bible/kjv/mark/chapter-1); [Lu 3:1-18](/bible/kjv/luke/chapter-3)).

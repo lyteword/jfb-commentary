@@ -1,3 +1,11 @@
+---
+title: "Esther 8"
+linkTitle: "8"
+description: "Robert Jamieson's commentary on Esther 8: Mordecai Advanced. Ahasuerus Grants to the Jews to Defend Themselves. Mordecai's Honors, and the Jews' Joy."
+author: "Robert Jamieson"
+weight: 8
+---
+
 # Esther — Chapter 8
 
 [Es 8:1-6](/bible/kjv/esther/chapter-8). Mordecai Advanced.

@@ -1,3 +1,11 @@
+---
+title: "Proverbs 6"
+linkTitle: "6"
+description: "A. R. Fausset's commentary on Proverbs 6: After admonitions against suretyship and sloth (compare Pr 6:6-8), the character and fate of the wicked generally."
+author: "A. R. Fausset"
+weight: 7
+---
+
 # Proverbs — Chapter 6
 
 [Pr 6:1-35](/bible/kjv/proverbs/chapter-6). After admonitions against suretyship and sloth (compare [Pr 6:6-8](/bible/kjv/proverbs/chapter-6)), the character and fate of the wicked generally are set forth, and the writer ([Pr 6:20-35](/bible/kjv/proverbs/chapter-6)) resumes the warnings against incontinence, pointing out its certain and terrible results. This train of thought seems to intimate the kindred of these vices.

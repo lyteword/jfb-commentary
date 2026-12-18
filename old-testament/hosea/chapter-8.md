@@ -1,3 +1,11 @@
+---
+title: "Hosea 8"
+linkTitle: "8"
+description: "A. R. Fausset's commentary on Hosea 8: Prophecy of the Irruption of the Assyrians, in Punishment for Israel's Apostasy, Idolatry, and Setting Up of Kings."
+author: "A. R. Fausset"
+weight: 9
+---
+
 # Hosea — Chapter 8
 
 [Ho 8:1-14](/bible/kjv/hosea/chapter-8). Prophecy of the Irruption of the Assyrians, in Punishment for Israel's Apostasy, Idolatry, and Setting Up of Kings without God's Sanction.

@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 23"
+linkTitle: "23"
+description: "Robert Jamieson's commentary on Deuteronomy 23: Who May and Who May Not Enter into the Congregation."
+author: "Robert Jamieson"
+weight: 23
+---
+
 # Deuteronomy — Chapter 23
 
 [De 23:1-25](/bible/kjv/deuteronomy/chapter-23). Who May and Who May Not Enter into the Congregation.

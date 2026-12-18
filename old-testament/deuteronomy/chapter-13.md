@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 13"
+linkTitle: "13"
+description: "Robert Jamieson's commentary on Deuteronomy 13: Enticers to Idolatry to Be Put to Death. Without Regard to Nearness of Relation."
+author: "Robert Jamieson"
+weight: 13
+---
+
 # Deuteronomy — Chapter 13
 
 [De 13:1-5](/bible/kjv/deuteronomy/chapter-13). Enticers to Idolatry to Be Put to Death.

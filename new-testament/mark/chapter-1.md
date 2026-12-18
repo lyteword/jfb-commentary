@@ -1,3 +1,11 @@
+---
+title: "Mark 1"
+linkTitle: "1"
+description: "David Brown's commentary on Mark 1: The Preaching and Baptism of John. ( = Mt 3:1-12; Lu 3:1-18)."
+author: "David Brown"
+weight: 2
+---
+
 # Mark — Chapter 1
 
 [Mr 1:1-8](/bible/kjv/mark/chapter-1). The Preaching and Baptism of John. ( = [Mt 3:1-12](/bible/kjv/matthew/chapter-3); [Lu 3:1-18](/bible/kjv/luke/chapter-3)).

@@ -1,3 +1,11 @@
+---
+title: "Genesis 47"
+linkTitle: "47"
+description: "Robert Jamieson's commentary on Genesis 47: Joseph's Presentation at Court. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 47
+---
+
 # Genesis — Chapter 47
 
 [Ge 47:1-31](/bible/kjv/genesis/chapter-47). Joseph's Presentation at Court.

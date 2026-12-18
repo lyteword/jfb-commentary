@@ -1,3 +1,11 @@
+---
+title: "Ruth 3"
+linkTitle: "3"
+description: "Robert Jamieson's commentary on Ruth 3: By Naomi's Instructions, Ruth Lies at Boaz's Feet, Who Acknowledges the Duty of a Kinsman."
+author: "Robert Jamieson"
+weight: 3
+---
+
 # Ruth — Chapter 3
 
 [Ru 3:1-13](/bible/kjv/ruth/chapter-3). By Naomi's Instructions, Ruth Lies at Boaz's Feet, Who Acknowledges the Duty of a Kinsman.

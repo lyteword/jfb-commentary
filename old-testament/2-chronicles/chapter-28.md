@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 28"
+linkTitle: "28"
+description: "Robert Jamieson's commentary on 2 Chronicles 28: Ahaz, Reigning Wickedly, Is Afflicted by the Syrians. His Idolatry in His Distress."
+author: "Robert Jamieson"
+weight: 28
+---
+
 # Second Chronicles — Chapter 28
 
 [2Ch 28:1-21](/bible/kjv/2-chronicles/chapter-28). Ahaz, Reigning Wickedly, Is Afflicted by the Syrians.

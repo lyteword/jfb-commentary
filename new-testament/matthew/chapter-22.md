@@ -1,3 +1,11 @@
+---
+title: "Matthew 22"
+linkTitle: "22"
+description: "David Brown's commentary on Matthew 22: Parable of the Marriage of the King's Son. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 23
+---
+
 # Matthew — Chapter 22
 
 [Mt 22:1-14](/bible/kjv/matthew/chapter-22). Parable of the Marriage of the King's Son.

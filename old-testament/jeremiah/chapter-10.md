@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 10"
+linkTitle: "10"
+description: "A. R. Fausset's commentary on Jeremiah 10: Contrast between the Idols and Jehovah. The Prophet's Lamentation and Prayer."
+author: "A. R. Fausset"
+weight: 11
+---
+
 # Jeremiah — Chapter 10
 
 [Jer 10:1-25](/bible/kjv/jeremiah/chapter-10). Contrast between the Idols and Jehovah. The Prophet's Lamentation and Prayer.

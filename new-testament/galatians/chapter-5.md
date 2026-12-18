@@ -1,3 +1,11 @@
+---
+title: "Galatians 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on Galatians 5: Peroration. Exhortation to Stand Fast in the Gospel Liberty, Just Set Forth, and Not to Be Led by Judaizers."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # Galatians — Chapter 5
 
 [Ga 5:1-26](/bible/kjv/galatians/chapter-5). Peroration. Exhortation to Stand Fast in the Gospel Liberty, Just Set Forth, and Not to Be Led by Judaizers into Circumcision, or Law Justification: Yet though Free, to Serve One Another by Love: To Walk in the Spirit, Bearing the Fruit Thereof, Not in the Works of the Flesh.

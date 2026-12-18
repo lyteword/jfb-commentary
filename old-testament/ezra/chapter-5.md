@@ -1,3 +1,11 @@
+---
+title: "Ezra 5"
+linkTitle: "5"
+description: "Robert Jamieson's commentary on Ezra 5: Zerubbabel and Jeshua Set Forward the Building of the Temple in the Reign of Darius."
+author: "Robert Jamieson"
+weight: 5
+---
+
 # Ezra — Chapter 5
 
 [Ezr 5:1-17](/bible/kjv/ezra/chapter-5). Zerubbabel and Jeshua Set Forward the Building of the Temple in the Reign of Darius.

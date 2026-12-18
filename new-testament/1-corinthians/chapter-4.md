@@ -1,3 +1,11 @@
+---
+title: "1 Corinthians 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on 1 Corinthians 4: True View of Ministers: The Judgment Is Not to Be Forestalled; Meanwhile the Apostles' Low State Contrasts."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # First Corinthians — Chapter 4
 
 [1Co 4:1-21](/bible/kjv/1-corinthians/chapter-4). True View of Ministers: The Judgment Is Not to Be Forestalled; Meanwhile the Apostles' Low State Contrasts with the Corinthians' Party Pride, Not That Paul Would Shame Them, but as a Father Warn Them; for Which End He Sent Timothy, and Will Soon Come Himself.

@@ -1,3 +1,11 @@
+---
+title: "Leviticus 27"
+linkTitle: "27"
+description: "Robert Jamieson's commentary on Leviticus 27: Concerning Vows. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 27
+---
+
 # Leviticus — Chapter 27
 
 [Le 27:1-18](/bible/kjv/leviticus/chapter-27). Concerning Vows.

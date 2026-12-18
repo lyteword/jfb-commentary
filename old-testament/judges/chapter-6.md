@@ -1,3 +1,11 @@
+---
+title: "Judges 6"
+linkTitle: "6"
+description: "Robert Jamieson's commentary on Judges 6: The Israelites, for Their Sins, Oppressed by Midian. A Prophet Rebukes Them."
+author: "Robert Jamieson"
+weight: 6
+---
+
 # Judges — Chapter 6
 
 [Jud 6:1-6](/bible/kjv/judges/chapter-6). The Israelites, for Their Sins, Oppressed by Midian.

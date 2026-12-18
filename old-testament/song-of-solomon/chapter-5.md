@@ -1,3 +1,11 @@
+---
+title: "Song of Solomon 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on Song of Solomon 5: Answer to her prayer (Isa 65:24; Re 3:20). am come—already (So 4:16); \"come\" (Ge 28:16)."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # Song of Solomon — Chapter 5
 
 [So 5:1-16](/bible/kjv/song-of-solomon/chapter-5).

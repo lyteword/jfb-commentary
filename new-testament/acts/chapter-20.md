@@ -1,3 +1,11 @@
+---
+title: "Acts 20"
+linkTitle: "20"
+description: "David Brown's commentary on Acts 20: Paul Fulfils His Purpose of Proceeding Again to Macedonia and Greece—Returning Thence, on His Route for Jerusalem, He."
+author: "David Brown"
+weight: 21
+---
+
 # Acts — Chapter 20
 
 [Ac 20:1-12](/bible/kjv/acts/chapter-20). Paul Fulfils His Purpose of Proceeding Again to Macedonia and Greece—Returning Thence, on His Route for Jerusalem, He Revisits Philippi and Troas—His Ministrations at Troas.

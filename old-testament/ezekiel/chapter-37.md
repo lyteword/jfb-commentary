@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 37"
+linkTitle: "37"
+description: "A. R. Fausset's commentary on Ezekiel 37: The Vision of Dry Bones Revivified, Symbolizing Israel's Death and Resurrection."
+author: "A. R. Fausset"
+weight: 38
+---
+
 # Ezekiel — Chapter 37
 
 [Eze 37:1-28](/bible/kjv/ezekiel/chapter-37). The Vision of Dry Bones Revivified, Symbolizing Israel's Death and Resurrection.

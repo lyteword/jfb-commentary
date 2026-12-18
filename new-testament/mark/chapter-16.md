@@ -1,3 +1,11 @@
+---
+title: "Mark 16"
+linkTitle: "16"
+description: "David Brown's commentary on Mark 16: Angelic Announcement to the Women on the First Day of the Week, that Christ Is Risen—His Appearances after."
+author: "David Brown"
+weight: 17
+---
+
 # Mark — Chapter 16
 
 [Mr 16:1-20](/bible/kjv/mark/chapter-16). Angelic Announcement to the Women on the First Day of the Week, that Christ Is Risen—His Appearances after His Resurrection—His Ascension—Triumphant Proclamation of His Gospel. ( = [Mt 28:1-10](/bible/kjv/matthew/chapter-28), [16-20](/bible/kjv/matthew/chapter-28); [Lu 24:1-51](/bible/kjv/luke/chapter-24); [Joh 20:1](/bible/kjv/john/chapter-20), [2](/bible/kjv/john/chapter-20), [11-29](/bible/kjv/john/chapter-20)).

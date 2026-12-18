@@ -1,3 +1,11 @@
+---
+title: "Lamentations 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on Lamentations 4: The Sad Capture of Jerusalem, the Hope of Restoration, and the Retribution Awaiting Idumea for Joining Babylon."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Lamentations — Chapter (Elegy) 4
 
 [La 4:1-22](/bible/kjv/lamentations/chapter-4). The Sad Capture of Jerusalem, the Hope of Restoration, and the Retribution Awaiting Idumea for Joining Babylon against Judea.

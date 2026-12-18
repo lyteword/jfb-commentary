@@ -1,3 +1,11 @@
+---
+title: "1 Kings 21"
+linkTitle: "21"
+description: "Robert Jamieson's commentary on 1 Kings 21: Naboth Refuses Ahab His Vineyard. Jezebel Causes Naboth to Be Stoned."
+author: "Robert Jamieson"
+weight: 21
+---
+
 # First Kings — Chapter 21
 
 [1Ki 21:1-4](/bible/kjv/1-kings/chapter-21). Naboth Refuses Ahab His Vineyard.

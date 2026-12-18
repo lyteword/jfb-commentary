@@ -1,3 +1,11 @@
+---
+title: "Micah 6"
+linkTitle: "6"
+description: "A. R. Fausset's commentary on Micah 6: Appeal before All Creation to the Israelites to Testify, if They Can, if Jehovah Ever Did Aught but Acts of Kindness."
+author: "A. R. Fausset"
+weight: 7
+---
+
 # Micah — Chapter 6
 
 [Mic 6:1-16](/bible/kjv/micah/chapter-6). Appeal before All Creation to the Israelites to Testify, if They Can, if Jehovah Ever Did Aught but Acts of Kindness to Them from the Earliest Period: God Requires of Them Not So Much Sacrifices, as Real Piety and Justice: Their Impieties and Coming Punishment.

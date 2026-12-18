@@ -1,3 +1,11 @@
+---
+title: "Genesis 6"
+linkTitle: "6"
+description: "Robert Jamieson's commentary on Genesis 6: Wickedness of the World. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 6
+---
+
 # Genesis — Chapter 6
 
 [Ge 6:1-22](/bible/kjv/genesis/chapter-6). Wickedness of the World.

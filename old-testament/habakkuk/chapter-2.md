@@ -1,3 +1,11 @@
+---
+title: "Habakkuk 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Habakkuk 2: The Prophet, Waiting Earnestly for an Answer to His Complaints (First Chapter), Receives a Revelation."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Habakkuk — Chapter 2
 
 [Hab 2:1-20](/bible/kjv/habakkuk/chapter-2). The Prophet, Waiting Earnestly for an Answer to His Complaints (First Chapter), Receives a Revelation, Which Is to Be Fulfilled, Not Immediately, Yet in Due Time, and Is Therefore to Be Waited for in Faith: The Chaldeans Shall Be Punished for Their Cruel Rapacity, nor Can Their False GodS Avert the Judgment of Jehovah, the Only True God.

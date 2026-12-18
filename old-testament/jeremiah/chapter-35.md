@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 35"
+linkTitle: "35"
+description: "A. R. Fausset's commentary on Jeremiah 35: Prophecy in the Reign of Jehoiakim, when the Chaldeans, in Conjunction with the Syrians and Moabites, Invaded Judea."
+author: "A. R. Fausset"
+weight: 36
+---
+
 # Jeremiah — Chapter 35
 
 [Jer 35:1-19](/bible/kjv/jeremiah/chapter-35). Prophecy in the Reign of Jehoiakim, when the Chaldeans, in Conjunction with the Syrians and Moabites, Invaded Judea.

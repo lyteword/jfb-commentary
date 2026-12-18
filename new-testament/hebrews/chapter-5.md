@@ -1,3 +1,11 @@
+---
+title: "Hebrews 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on Hebrews 5: Christ's High Priesthood; Needed Qualifications; Must Be a Man; Must Not Have Assumed the Dignity Himself, but Have."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # Hebrews — Chapter 5
 
 [Heb 5:1-14](/bible/kjv/hebrews/chapter-5). Christ's High Priesthood; Needed Qualifications; Must Be a Man; Must Not Have Assumed the Dignity Himself, but Have Been Appointed by God; Their Low Spiritual Perceptions a Bar to Paul's Saying All He Might on Christ's Melchisedec-like Priesthood.

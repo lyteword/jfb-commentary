@@ -1,3 +1,11 @@
+---
+title: "Revelation 17"
+linkTitle: "17"
+description: "A. R. Fausset's commentary on Revelation 17: The Harlot Babylon's Gaud: The Beast on Which She Rides, Having Seven Heads and Ten Horns, Shall."
+author: "A. R. Fausset"
+weight: 18
+---
+
 # Revelation — Chapter 17
 
 [Re 17:1-18](/bible/kjv/revelation/chapter-17). The Harlot Babylon's Gaud: The Beast on Which She Rides, Having Seven Heads and Ten Horns, Shall Be the Instrument of Judgment on Her.

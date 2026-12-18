@@ -1,3 +1,11 @@
+---
+title: "1 Corinthians 12"
+linkTitle: "12"
+description: "A. R. Fausset's commentary on 1 Corinthians 12: The Use and the Abuse of Spiritual Gifts, Especially Prophesying and Tongues."
+author: "A. R. Fausset"
+weight: 13
+---
+
 # First Corinthians — Chapter 12
 
 [1Co 12:1-31](/bible/kjv/1-corinthians/chapter-12). The Use and the Abuse of Spiritual Gifts, Especially Prophesying and Tongues.

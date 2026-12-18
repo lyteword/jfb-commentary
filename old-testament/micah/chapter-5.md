@@ -1,3 +1,11 @@
+---
+title: "Micah 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on Micah 5: The Calamities Which Precede Messiah's Advent. His Kingdom, Conquest of Jacob's Foes, and Blessing upon His People."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # Micah — Chapter 5
 
 [Mic 5:1-15](/bible/kjv/micah/chapter-5). The Calamities Which Precede Messiah's Advent. His Kingdom, Conquest of Jacob's Foes, and Blessing upon His People.

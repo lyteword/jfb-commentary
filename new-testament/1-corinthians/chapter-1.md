@@ -1,3 +1,11 @@
+---
+title: "1 Corinthians 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on 1 Corinthians 1: The Inscription; Thanksgiving for the Spiritual State of the Corinthian Church."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # First Corinthians — Chapter 1
 
 [1Co 1:1-31](/bible/kjv/1-corinthians/chapter-1). The Inscription; Thanksgiving for the Spiritual State of the Corinthian Church; Reproof of Party Divisions: His Own Method of Preaching Only Christ.

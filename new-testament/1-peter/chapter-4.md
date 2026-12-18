@@ -1,3 +1,11 @@
+---
+title: "1 Peter 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on 1 Peter 4: Like the Risen Christ, Believers Henceforth Ought to Have No More to Do with Sin."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # First Peter — Chapter 4
 
 [1Pe 4:1-19](/bible/kjv/1-peter/chapter-4). Like the Risen Christ, Believers Henceforth Ought to Have No More to Do with Sin.

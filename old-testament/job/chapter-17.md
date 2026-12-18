@@ -1,3 +1,11 @@
+---
+title: "Job 17"
+linkTitle: "17"
+description: "A. R. Fausset's commentary on Job 17: Job's Answer Continued. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 18
+---
+
 # Job — Chapter 17
 
 [Job 17:1-16](/bible/kjv/job/chapter-17). Job's Answer Continued.

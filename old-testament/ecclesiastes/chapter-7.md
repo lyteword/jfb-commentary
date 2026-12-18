@@ -1,3 +1,11 @@
+---
+title: "Ecclesiastes 7"
+linkTitle: "7"
+description: "A. R. Fausset's commentary on Ecclesiastes 7: (See on Ec 6:12). name—character; a godly mind and life; not mere reputation with man, but what a man."
+author: "A. R. Fausset"
+weight: 8
+---
+
 # Ecclesiastes — Chapter 7
 
 [Ec 7:1-29](/bible/kjv/ecclesiastes/chapter-7).

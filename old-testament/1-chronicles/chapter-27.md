@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 27"
+linkTitle: "27"
+description: "Robert Jamieson's commentary on 1 Chronicles 27: Twelve Captains for Every Month. Princes of the Twelve Tribes."
+author: "Robert Jamieson"
+weight: 27
+---
+
 # First Chronicles — Chapter 27
 
 [1Ch 27:1-15](/bible/kjv/1-chronicles/chapter-27). Twelve Captains for Every Month.

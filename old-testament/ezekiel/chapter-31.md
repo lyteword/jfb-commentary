@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 31"
+linkTitle: "31"
+description: "A. R. Fausset's commentary on Ezekiel 31: The Overthrow of Egypt Illustrated by That of Assyria."
+author: "A. R. Fausset"
+weight: 32
+---
+
 # Ezekiel — Chapter 31
 
 [Eze 31:1-18](/bible/kjv/ezekiel/chapter-31). The Overthrow of Egypt Illustrated by That of Assyria.

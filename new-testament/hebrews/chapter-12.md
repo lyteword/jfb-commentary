@@ -1,3 +1,11 @@
+---
+title: "Hebrews 12"
+linkTitle: "12"
+description: "A. R. Fausset's commentary on Hebrews 12: Exhortation to Follow the Witnesses of Faith Just Mentioned: Not to Faint in Trials: To Remove All Bitter Roots."
+author: "A. R. Fausset"
+weight: 13
+---
+
 # Hebrews — Chapter 12
 
 [Heb 12:1-29](/bible/kjv/hebrews/chapter-12). Exhortation to Follow the Witnesses of Faith Just Mentioned: Not to Faint in Trials: To Remove All Bitter Roots of Sin: For We Are under, Not a Law of Terror, but the Gospel of Grace, to Despise Which Will Bring the Heavier Penalties, in Proportion to Our Greater Privileges.

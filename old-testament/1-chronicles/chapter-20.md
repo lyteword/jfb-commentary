@@ -1,3 +1,11 @@
+---
+title: "1 Chronicles 20"
+linkTitle: "20"
+description: "Robert Jamieson's commentary on 1 Chronicles 20: Rabbah Besieged by Joab, Spoiled by David, and the People Tortured."
+author: "Robert Jamieson"
+weight: 20
+---
+
 # First Chronicles — Chapter 20
 
 [1Ch 20:1-3](/bible/kjv/1-chronicles/chapter-20). Rabbah Besieged by Joab, Spoiled by David, and the People Tortured.

@@ -1,3 +1,11 @@
+---
+title: "Isaiah 36"
+linkTitle: "36"
+description: "A. R. Fausset's commentary on Isaiah 36: Sennacherib's Invasion; Blasphemous Solicitations; Hezekiah Is Told of Them."
+author: "A. R. Fausset"
+weight: 37
+---
+
 # Isaiah — Chapter 36
 
 [Isa 36:1-22](/bible/kjv/isaiah/chapter-36). Sennacherib's Invasion; Blasphemous Solicitations; Hezekiah Is Told of Them.

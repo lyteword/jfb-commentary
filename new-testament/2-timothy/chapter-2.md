@@ -1,3 +1,11 @@
+---
+title: "2 Timothy 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on 2 Timothy 2: Exhortations; to Faithfulness as a Good Soldier of Christ; Errors to Be Shunned; the Lord's Sure Foundation."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Second Timothy — Chapter 2
 
 [2Ti 2:1-26](/bible/kjv/2-timothy/chapter-2). Exhortations; to Faithfulness as a Good Soldier of Christ; Errors to Be Shunned; the Lord's Sure Foundation; the Right Spirit for a Servant of Christ.

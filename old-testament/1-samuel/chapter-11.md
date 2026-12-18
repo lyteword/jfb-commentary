@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 11"
+linkTitle: "11"
+description: "Robert Jamieson's commentary on 1 Samuel 11: Nahash Offers Them of Jabesh-gilead a Reproachful Condition. They Send to Saul, and Are Delivered."
+author: "Robert Jamieson"
+weight: 11
+---
+
 # First Samuel — Chapter 11
 
 [1Sa 11:1-4](/bible/kjv/1-samuel/chapter-11). Nahash Offers Them of Jabesh-gilead a Reproachful Condition.

@@ -1,3 +1,11 @@
+---
+title: "Isaiah 38"
+linkTitle: "38"
+description: "A. R. Fausset's commentary on Isaiah 38: Hezekiah's Sickness; Perhaps Connected with the Plague or Blast Whereby the Assyrian Army Had Been Destroyed."
+author: "A. R. Fausset"
+weight: 39
+---
+
 # Isaiah — Chapter 38
 
 [Isa 38:1-22](/bible/kjv/isaiah/chapter-38). Hezekiah's Sickness; Perhaps Connected with the Plague or Blast Whereby the Assyrian Army Had Been Destroyed.

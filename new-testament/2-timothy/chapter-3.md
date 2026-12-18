@@ -1,3 +1,11 @@
+---
+title: "2 Timothy 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on 2 Timothy 3: Coming Evil Days: Signs of Evil Already: Contrast in the Doctrine and Life of Paul, Which Timothy Should Follow."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Second Timothy — Chapter 3
 
 [2Ti 3:1-17](/bible/kjv/2-timothy/chapter-3). Coming Evil Days: Signs of Evil Already: Contrast in the Doctrine and Life of Paul, Which Timothy Should Follow in Accordance with His Early Training in Scripture.

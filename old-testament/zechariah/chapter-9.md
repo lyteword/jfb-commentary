@@ -1,3 +1,11 @@
+---
+title: "Zechariah 9"
+linkTitle: "9"
+description: "A. R. Fausset's commentary on Zechariah 9: Ninth to Fourteenth Chapters Are Prophetical. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 10
+---
+
 # Zechariah — Chapter 9
 
 [Zec 9:1-17](/bible/kjv/zechariah/chapter-9). Ninth to Fourteenth Chapters Are Prophetical.

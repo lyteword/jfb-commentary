@@ -1,3 +1,11 @@
+---
+title: "Proverbs 17"
+linkTitle: "17"
+description: "A. R. Fausset's commentary on Proverbs 17: sacrifices—or, \"feasts\" made with part of them (compare Pr 7:14; Le 2:3; 7:31)."
+author: "A. R. Fausset"
+weight: 18
+---
+
 # Proverbs — Chapter 17
 
 [Pr 17:1-28](/bible/kjv/proverbs/chapter-17).

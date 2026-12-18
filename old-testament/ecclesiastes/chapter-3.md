@@ -1,3 +1,11 @@
+---
+title: "Ecclesiastes 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Ecclesiastes 3: Earthly pursuits are no doubt lawful in their proper time and order (Ec 3:1-8), but unprofitable when out."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Ecclesiastes — Chapter 3
 
 [Ec 3:1-22](/bible/kjv/ecclesiastes/chapter-3).

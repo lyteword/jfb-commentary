@@ -1,7 +1,13 @@
-# James — Introduction
+---
+title: "James — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to James explores the author's identity as the Lord's brother, the epistle's canonicity, early date, and Jewish-Christian audience."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The General Epistle of James**  
-> *Commentary by A. R. Faussett*
+# James — Introduction
 
 This is called by Eusebius ([*Ecclesiastical History,* 2.23], about the year 330 A.D.) the first of the Catholic Epistles, that is, the Epistles intended for general circulation, as distinguished from Paul's Epistles, which were addressed to particular churches or individuals. In the oldest manuscripts of the New Testament extant, they stand *before* the Epistles of Paul. Of them, two only are mentioned by Eusebius as *universally acknowledged* (*Homologoumena*), namely, the First Epistle of Peter, and the First Epistle of John. *All,* however, are found in every existing manuscript of the whole New Testament.
 

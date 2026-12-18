@@ -1,3 +1,11 @@
+---
+title: "Genesis 49"
+linkTitle: "49"
+description: "Robert Jamieson's commentary on Genesis 49: Patriarchal Blessing. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 49
+---
+
 # Genesis — Chapter 49
 
 [Ge 49:1-33](/bible/kjv/genesis/chapter-49). Patriarchal Blessing.

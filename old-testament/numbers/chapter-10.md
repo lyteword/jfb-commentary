@@ -1,3 +1,11 @@
+---
+title: "Numbers 10"
+linkTitle: "10"
+description: "Robert Jamieson's commentary on Numbers 10: The Use of the Silver Trumpets. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 10
+---
+
 # Numbers — Chapter 10
 
 [Nu 10:1-36](/bible/kjv/numbers/chapter-10). The Use of the Silver Trumpets.

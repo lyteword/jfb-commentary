@@ -1,3 +1,11 @@
+---
+title: "Nahum 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Nahum 1: Jehovah's Attributes as a Jealous Judge of Sin, Yet Merciful to His Trusting People, Should Inspire Them."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Nahum — Chapter 1
 
 [Na 1:1-15](/bible/kjv/nahum/chapter-1). Jehovah's Attributes as a Jealous Judge of Sin, Yet Merciful to His Trusting People, Should Inspire Them with Confidence. He Will Not Allow the Assyrians Again to Assail Them, but Will Destroy the Foe.

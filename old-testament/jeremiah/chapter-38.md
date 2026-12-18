@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 38"
+linkTitle: "38"
+description: "A. R. Fausset's commentary on Jeremiah 38: Jeremiah Predicts the Capture of Jerusalem, for Which He Is Cast into a Dungeon, but Is Transferred to the Prison."
+author: "A. R. Fausset"
+weight: 39
+---
+
 # Jeremiah — Chapter 38
 
 [Jer 38:1-28](/bible/kjv/jeremiah/chapter-38). Jeremiah Predicts the Capture of Jerusalem, for Which He Is Cast into a Dungeon, but Is Transferred to the Prison Court on the Intercession of Ebed-melech, and Has a Secret Interview with Zedekiah.

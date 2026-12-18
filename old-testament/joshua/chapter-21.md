@@ -1,3 +1,11 @@
+---
+title: "Joshua 21"
+linkTitle: "21"
+description: "Robert Jamieson's commentary on Joshua 21: Eight and Forty Cities Given by Lot Out of the Other Tribes unto the Levites."
+author: "Robert Jamieson"
+weight: 21
+---
+
 # Joshua — Chapter 21
 
 [Jos 21:1-8](/bible/kjv/joshua/chapter-21). Eight and Forty Cities Given by Lot Out of the Other Tribes unto the Levites.

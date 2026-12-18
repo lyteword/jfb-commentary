@@ -1,3 +1,11 @@
+---
+title: "Joshua 23"
+linkTitle: "23"
+description: "Robert Jamieson's commentary on Joshua 23: Joshua's Exhortation before His Death. By Former Benefits. By Promises."
+author: "Robert Jamieson"
+weight: 23
+---
+
 # Joshua — Chapter 23
 
 [Jos 23:1](/bible/kjv/joshua/chapter-23), [2](/bible/kjv/joshua/chapter-23). Joshua's Exhortation before His Death.

@@ -1,3 +1,11 @@
+---
+title: "Genesis 33"
+linkTitle: "33"
+description: "Robert Jamieson's commentary on Genesis 33: Kindness of Jacob and Esau. The Parting. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 33
+---
+
 # Genesis — Chapter 33
 
 [Ge 33:1-11](/bible/kjv/genesis/chapter-33). Kindness of Jacob and Esau.

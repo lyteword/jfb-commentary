@@ -1,3 +1,11 @@
+---
+title: "1 Kings 7"
+linkTitle: "7"
+description: "Robert Jamieson's commentary on 1 Kings 7: Building of Solomon's House. Of the House of Lebanon. Hiram's Works."
+author: "Robert Jamieson"
+weight: 7
+---
+
 # First Kings — Chapter 7
 
 [1Ki 7:1](/bible/kjv/1-kings/chapter-7). Building of Solomon's House.

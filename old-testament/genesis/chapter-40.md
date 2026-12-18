@@ -1,3 +1,11 @@
+---
+title: "Genesis 40"
+linkTitle: "40"
+description: "Robert Jamieson's commentary on Genesis 40: Two State Prisoners. The Butler's Dream. The Baker's Dream."
+author: "Robert Jamieson"
+weight: 40
+---
+
 # Genesis — Chapter 40
 
 [Ge 40:1-8](/bible/kjv/genesis/chapter-40). Two State Prisoners.

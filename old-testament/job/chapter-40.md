@@ -1,3 +1,11 @@
+---
+title: "Job 40"
+linkTitle: "40"
+description: "A. R. Fausset's commentary on Job 40: God's Second Address. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 41
+---
+
 # Job — Chapter 40
 
 [Job 40:1-24](/bible/kjv/job/chapter-40). God's Second Address.

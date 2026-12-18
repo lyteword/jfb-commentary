@@ -1,3 +1,11 @@
+---
+title: "Hebrews 7"
+linkTitle: "7"
+description: "A. R. Fausset's commentary on Hebrews 7: Christ's High Priesthood after the Order of Melchisedec Superior to Aaron's."
+author: "A. R. Fausset"
+weight: 8
+---
+
 # Hebrews — Chapter 7
 
 [Heb 7:1-28](/bible/kjv/hebrews/chapter-7). Christ's High Priesthood after the Order of Melchisedec Superior to Aaron's.

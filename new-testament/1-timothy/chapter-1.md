@@ -1,3 +1,11 @@
+---
+title: "1 Timothy 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on 1 Timothy 1: Address: Paul's Design in Having Left Timothy at Ephesus, Namely, to Check False Teachers; True Use of the Law."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # First Timothy — Chapter 1
 
 [1Ti 1:1-20](/bible/kjv/1-timothy/chapter-1). Address: Paul's Design in Having Left Timothy at Ephesus, Namely, to Check False Teachers; True Use of the Law; Harmonizing with the Gospel; God's Grace in Calling Paul, Once a Blasphemer, to Experience and to Preach It; Charges to Timothy.

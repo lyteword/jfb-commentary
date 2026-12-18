@@ -1,3 +1,11 @@
+---
+title: "Isaiah 19"
+linkTitle: "19"
+description: "A. R. Fausset's commentary on Isaiah 19: The nineteenth and twentieth chapters are connected, but with an interval between."
+author: "A. R. Fausset"
+weight: 20
+---
+
 # Isaiah — Chapter 19
 
 [Isa 19:1-25](/bible/kjv/isaiah/chapter-19).

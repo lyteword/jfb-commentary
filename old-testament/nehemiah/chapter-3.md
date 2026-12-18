@@ -1,3 +1,11 @@
+---
+title: "Nehemiah 3"
+linkTitle: "3"
+description: "Robert Jamieson's commentary on Nehemiah 3: The Names and Order of Them That Builded the Wall of Jerusalem."
+author: "Robert Jamieson"
+weight: 3
+---
+
 # Nehemiah — Chapter 3
 
 [Ne 3:1-32](/bible/kjv/nehemiah/chapter-3). The Names and Order of Them That Builded the Wall of Jerusalem.

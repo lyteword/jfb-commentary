@@ -1,7 +1,13 @@
-# Joel — Introduction
+---
+title: "Joel — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Joel examines the prophet's Judean background, early date, locust-plague imagery, and the outpouring of the Holy Spirit."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Book of Joel**  
-> *Commentary by A. R. Faussett*
+# Joel — Introduction
 
 Joel (meaning "one to whom Jehovah is God," that is, worshipper of Jehovah) seems to have belonged to Judah, as no reference occurs to Israel; whereas he speaks of Jerusalem, the temple, the priests, and the ceremonies, as if he were intimately familiar with them (compare [Joe 1:14](/bible/kjv/joel/chapter-1); [2:1](/bible/kjv/joel/chapter-2), [15](/bible/kjv/joel/chapter-2), [32](/bible/kjv/joel/chapter-2); [3:1](/bible/kjv/joel/chapter-3), [2](/bible/kjv/joel/chapter-3), [6](/bible/kjv/joel/chapter-3), [16](/bible/kjv/joel/chapter-3), [17](/bible/kjv/joel/chapter-3), [20](/bible/kjv/joel/chapter-3), [21](/bible/kjv/joel/chapter-3)). His predictions were probably delivered in the early days of Joash 870-865 B.C.; for no reference is made in them to the Babylonian, Assyrian, or even the Syrian invasion; and the only enemies mentioned are the Philistines, Phœnicians, Edomites, and Egyptians ([Joe 3:4](/bible/kjv/joel/chapter-3), [19](/bible/kjv/joel/chapter-3)). Had he lived after Joash, he would doubtless have mentioned the Syrians among the enemies whom he enumerates since they took Jerusalem and carried off immense spoil to Damascus ([2Ch 24:23](/bible/kjv/2-chronicles/chapter-24), [24](/bible/kjv/2-chronicles/chapter-24)). No idolatry is mentioned; and the temple services, the priesthood, and other institutions of the theocracy, are represented as flourishing. This all answers to the state of things under the high priesthood of Jehoiada, through whom Joash had been placed on the throne and who lived in the early years of Joash ([2Ki 11:17](/bible/kjv/2-kings/chapter-11), [18](/bible/kjv/2-kings/chapter-11); [12:2-16](/bible/kjv/2-kings/chapter-12); [2Ch 24:4-14](/bible/kjv/2-chronicles/chapter-24)). He was the son of Pethuel.
 

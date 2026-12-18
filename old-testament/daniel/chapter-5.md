@@ -1,3 +1,11 @@
+---
+title: "Daniel 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on Daniel 5: Belshazzar's Impious Feast; the Handwriting on the Wall Interpreted by Daniel of the Doom of Babylon and Its King."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # Daniel — Chapter 5
 
 [Da 5:1-31](/bible/kjv/daniel/chapter-5). Belshazzar's Impious Feast; the Handwriting on the Wall Interpreted by Daniel of the Doom of Babylon and Its King.

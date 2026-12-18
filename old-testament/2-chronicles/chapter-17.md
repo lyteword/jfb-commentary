@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 17"
+linkTitle: "17"
+description: "Robert Jamieson's commentary on 2 Chronicles 17: Jehoshaphat Reigns Well and Prospers. He Sends Levites to Teach in Judah. His Greatness, Captains, and Armies."
+author: "Robert Jamieson"
+weight: 17
+---
+
 # Second Chronicles — Chapter 17
 
 [2Ch 17:1-6](/bible/kjv/2-chronicles/chapter-17). Jehoshaphat Reigns Well and Prospers.

@@ -1,3 +1,11 @@
+---
+title: "Numbers 31"
+linkTitle: "31"
+description: "Robert Jamieson's commentary on Numbers 31: The Midianites Spoiled and Balaam Slain. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 31
+---
+
 # Numbers — Chapter 31
 
 [Nu 31:1-54](/bible/kjv/numbers/chapter-31). The Midianites Spoiled and Balaam Slain.

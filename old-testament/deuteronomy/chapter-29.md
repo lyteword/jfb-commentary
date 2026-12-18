@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 29"
+linkTitle: "29"
+description: "Robert Jamieson's commentary on Deuteronomy 29: An Exhortation to Obedience. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 29
+---
+
 # Deuteronomy — Chapter 29
 
 [De 29:1-29](/bible/kjv/deuteronomy/chapter-29). An Exhortation to Obedience.

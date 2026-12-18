@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 28"
+linkTitle: "28"
+description: "Robert Jamieson's commentary on Deuteronomy 28: The Blessings for Obedience. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 28
+---
+
 # Deuteronomy — Chapter 28
 
 [De 28:1-68](/bible/kjv/deuteronomy/chapter-28). The Blessings for Obedience.

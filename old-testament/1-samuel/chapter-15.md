@@ -1,3 +1,11 @@
+---
+title: "1 Samuel 15"
+linkTitle: "15"
+description: "Robert Jamieson's commentary on 1 Samuel 15: Saul Sent to Destroy Amalek. He Spares Agag and the Best of the Spoil. God Rejects His for Disobedience."
+author: "Robert Jamieson"
+weight: 15
+---
+
 # First Samuel — Chapter 15
 
 [1Sa 15:1-6](/bible/kjv/1-samuel/chapter-15). Saul Sent to Destroy Amalek.

@@ -1,3 +1,11 @@
+---
+title: "Habakkuk 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Habakkuk 3: Habakkuk's Prayer to God: God's Glorious Revelation of Himself at Sinai and at Gibeon, a Pledge of His Interposing."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Habakkuk — Chapter 3
 
 [Hab 3:1-19](/bible/kjv/habakkuk/chapter-3). Habakkuk's Prayer to God: God's Glorious Revelation of Himself at Sinai and at Gibeon, a Pledge of His Interposing Again in Behalf of Israel against Babylon, and All Other Foes; Hence the Prophet's Confidence Amid Calamities.

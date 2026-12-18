@@ -1,3 +1,11 @@
+---
+title: "Hosea 11"
+linkTitle: "11"
+description: "A. R. Fausset's commentary on Hosea 11: God's Former Benefits, and Israel's Ingratitude Resulting in Punishment, Yet Jehovah Promises Restoration at Last."
+author: "A. R. Fausset"
+weight: 12
+---
+
 # Hosea — Chapter 11
 
 [Ho 11:1-12](/bible/kjv/hosea/chapter-11). God's Former Benefits, and Israel's Ingratitude Resulting in Punishment, Yet Jehovah Promises Restoration at Last.

@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 31"
+linkTitle: "31"
+description: "Robert Jamieson's commentary on Deuteronomy 31: Moses Encourages the People and Joshua. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 31
+---
+
 # Deuteronomy — Chapter 31
 
 [De 31:1-8](/bible/kjv/deuteronomy/chapter-31). Moses Encourages the People and Joshua.

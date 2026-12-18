@@ -1,3 +1,11 @@
+---
+title: "Numbers 7"
+linkTitle: "7"
+description: "Robert Jamieson's commentary on Numbers 7: The Princes' Offerings. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 7
+---
+
 # Numbers — Chapter 7
 
 [Nu 7:1-89](/bible/kjv/numbers/chapter-7). The Princes' Offerings.

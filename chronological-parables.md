@@ -1,3 +1,12 @@
+---
+title: "Chronological Table of the Parables of Christ"
+linkTitle: "Parables of Christ"
+description: "David Brown's chronological reference table of the parables of Jesus Christ, listing where each parable was spoken and where it is recorded in the Gospels."
+author: "David Brown"
+weight: 5
+toc: true
+---
+
 # Chronological Table of the Parables of Christ
 
 *By David Brown*

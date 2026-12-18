@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Jeremiah 1: The General Title or Introduction. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Jeremiah — Chapter 1
 
 [Jer 1:1-19](/bible/kjv/jeremiah/chapter-1). The General Title or Introduction

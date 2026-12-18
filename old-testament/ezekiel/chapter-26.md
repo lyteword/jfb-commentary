@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 26"
+linkTitle: "26"
+description: "A. R. Fausset's commentary on Ezekiel 26: The Judgment on Tyre through Nebuchadnezzar (twenty-sixth through Twenty-eighth Chapters)."
+author: "A. R. Fausset"
+weight: 27
+---
+
 # Ezekiel — Chapter 26
 
 [Eze 26:1-21](/bible/kjv/ezekiel/chapter-26). The Judgment on Tyre through Nebuchadnezzar (twenty-sixth through Twenty-eighth Chapters).

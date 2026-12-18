@@ -1,3 +1,11 @@
+---
+title: "Genesis 32"
+linkTitle: "32"
+description: "Robert Jamieson's commentary on Genesis 32: Vision of Angels. Mission to Esau. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 32
+---
+
 # Genesis — Chapter 32
 
 [Ge 32:1](/bible/kjv/genesis/chapter-32), [2](/bible/kjv/genesis/chapter-32). Vision of Angels.

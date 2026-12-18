@@ -1,3 +1,12 @@
+---
+title: "Introduction to the Prophets of the Restoration"
+linkTitle: "Prophets of the Restoration"
+description: "A. R. Fausset's introduction to the post-exilic prophets Haggai, Zechariah, and Malachi, tracing prophecy's role in Israel's return from Babylon."
+author: "A. R. Fausset"
+weight: 4
+toc: true
+---
+
 # Introduction to the Prophets of the Restoration
 
 *By A. R. Faussett*

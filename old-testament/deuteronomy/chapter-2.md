@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 2"
+linkTitle: "2"
+description: "Robert Jamieson's commentary on Deuteronomy 2: The Story Is Continued. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 2
+---
+
 # Deuteronomy — Chapter 2
 
 [De 2:1-37](/bible/kjv/deuteronomy/chapter-2). The Story Is Continued.

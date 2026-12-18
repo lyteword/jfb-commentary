@@ -1,3 +1,11 @@
+---
+title: "Isaiah 6"
+linkTitle: "6"
+description: "A. R. Fausset's commentary on Isaiah 6: Vision of Jehovah in His Temple. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 7
+---
+
 # Isaiah — Chapter 6
 
 [Isa 6:1-13](/bible/kjv/isaiah/chapter-6). Vision of Jehovah in His Temple.

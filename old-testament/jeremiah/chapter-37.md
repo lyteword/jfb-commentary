@@ -1,3 +1,11 @@
+---
+title: "Jeremiah 37"
+linkTitle: "37"
+description: "A. R. Fausset's commentary on Jeremiah 37: Historical Sections, Thirty-seventh through Forty-fourth Chapters."
+author: "A. R. Fausset"
+weight: 38
+---
+
 # Jeremiah — Chapter 37
 
 [Jer 37:1-21](/bible/kjv/jeremiah/chapter-37). Historical Sections, Thirty-seventh through Forty-fourth Chapters. The Chaldeans Raise the Siege to Go and Meet Pharaoh-hophra. Zedekiah Sends to Jeremiah to Pray to God in Behalf of the Jews: in Vain, Jeremiah Tries to Escape to His Native Place, but Is Arrested. Zedekiah Abates the Rigor of His Imprisonment.

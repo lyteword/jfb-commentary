@@ -1,3 +1,11 @@
+---
+title: "Luke 23"
+linkTitle: "23"
+description: "David Brown's commentary on Luke 23: Jesus before Pilate. Jesus before Herod. Jesus Again before Pilate—Delivered Up—Led Away to Be Crucified."
+author: "David Brown"
+weight: 24
+---
+
 # Luke — Chapter 23
 
 [Lu 23:1-5](/bible/kjv/luke/chapter-23). Jesus before Pilate.

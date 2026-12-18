@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 22"
+linkTitle: "22"
+description: "Robert Jamieson's commentary on Deuteronomy 22: Of Humanity toward Brethren. The Sex to Be Distinguished by Apparel."
+author: "Robert Jamieson"
+weight: 22
+---
+
 # Deuteronomy — Chapter 22
 
 [De 22:1-4](/bible/kjv/deuteronomy/chapter-22). Of Humanity toward Brethren.

@@ -1,3 +1,11 @@
+---
+title: "Judges 4"
+linkTitle: "4"
+description: "Robert Jamieson's commentary on Judges 4: Deborah and Barak Deliver Israel from Jabin and Sisera."
+author: "Robert Jamieson"
+weight: 4
+---
+
 # Judges — Chapter 4
 
 [Jud 4:1-17](/bible/kjv/judges/chapter-4). Deborah and Barak Deliver Israel from Jabin and Sisera.

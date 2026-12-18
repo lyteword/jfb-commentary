@@ -1,3 +1,11 @@
+---
+title: "Isaiah 29"
+linkTitle: "29"
+description: "A. R. Fausset's commentary on Isaiah 29: Coming Invasion of Jerusalem: Its Failure: Unbelief of the Jews."
+author: "A. R. Fausset"
+weight: 30
+---
+
 # Isaiah — Chapter 29
 
 [Isa 29:1-24](/bible/kjv/isaiah/chapter-29). Coming Invasion of Jerusalem: Its Failure: Unbelief of the Jews.

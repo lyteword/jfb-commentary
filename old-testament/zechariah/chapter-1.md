@@ -1,3 +1,11 @@
+---
+title: "Zechariah 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Zechariah 1: Introductory Exhortation to Repentance. The Visions. The man among the myrtles: Comforting explanation."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Zechariah — Chapter 1
 
 [Zec 1:1-17](/bible/kjv/zechariah/chapter-1). Introductory Exhortation to Repentance. The Visions. *The man among the myrtles: Comforting explanation by the angel, an encouragement to the Jews to build the city and temple: The four horns and four artificers.*

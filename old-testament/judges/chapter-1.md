@@ -1,3 +1,11 @@
+---
+title: "Judges 1"
+linkTitle: "1"
+description: "Robert Jamieson's commentary on Judges 1: The Acts of Judah and Simeon. Adoni-bezek Justly Requited. Some Canaanites Left."
+author: "Robert Jamieson"
+weight: 1
+---
+
 # Judges — Chapter 1
 
 [Jud 1:1-3](/bible/kjv/judges/chapter-1). The Acts of Judah and Simeon.

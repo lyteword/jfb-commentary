@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 28"
+linkTitle: "28"
+description: "A. R. Fausset's commentary on Ezekiel 28: Prophetical Dirge on the King of Tyre, as the Culmination and Embodiment of the Spirit of Carnal Pride."
+author: "A. R. Fausset"
+weight: 29
+---
+
 # Ezekiel — Chapter 28
 
 [Eze 28:1-26](/bible/kjv/ezekiel/chapter-28). Prophetical Dirge on the King of Tyre, as the Culmination and Embodiment of the Spirit of Carnal Pride and Self-sufficiency of the Whole State. The Fall of Zidon, the Mother City. The Restoration of Israel in Contrast with Tyre and Zidon.

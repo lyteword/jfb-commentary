@@ -1,3 +1,11 @@
+---
+title: "2 Chronicles 36"
+linkTitle: "36"
+description: "Robert Jamieson's commentary on 2 Chronicles 36: Jehoahaz, Succeeding, Is Deposed by Pharaoh. Jehoiakim, Reigning Ill, Is Carried into Babylon."
+author: "Robert Jamieson"
+weight: 36
+---
+
 # Second Chronicles — Chapter 36
 
 [2Ch 36:1-4](/bible/kjv/2-chronicles/chapter-36). Jehoahaz, Succeeding, Is Deposed by Pharaoh.

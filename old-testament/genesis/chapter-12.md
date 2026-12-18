@@ -1,3 +1,11 @@
+---
+title: "Genesis 12"
+linkTitle: "12"
+description: "Robert Jamieson's commentary on Genesis 12: Call to Abram. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 12
+---
+
 # Genesis — Chapter 12
 
 [Ge 12:1-20](/bible/kjv/genesis/chapter-12). Call to Abram.

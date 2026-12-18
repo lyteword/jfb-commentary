@@ -1,3 +1,11 @@
+---
+title: "Nehemiah 11"
+linkTitle: "11"
+description: "Robert Jamieson's commentary on Nehemiah 11: The Rulers, Voluntary Men, and Every Tenth Man Chosen by Lot, Dwell at Jerusalem."
+author: "Robert Jamieson"
+weight: 11
+---
+
 # Nehemiah — Chapter 11
 
 [Ne 11:1](/bible/kjv/nehemiah/chapter-11), [2](/bible/kjv/nehemiah/chapter-11). The Rulers, Voluntary Men, and Every Tenth Man Chosen by Lot, Dwell at Jerusalem.
