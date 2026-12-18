@@ -1,3 +1,11 @@
+---
+title: "Hebrews 6"
+linkTitle: "6"
+description: "A. R. Fausset's commentary on Hebrews 6: Warning against Retrograding, Which Soon Leads to Apostasy; Encouragement to Steadfastness from God's Faithfulness."
+author: "A. R. Fausset"
+weight: 7
+---
+
 # Hebrews — Chapter 6
 
 [Heb 6:1-14](/bible/kjv/hebrews/chapter-6). Warning against Retrograding, Which Soon Leads to Apostasy; Encouragement to Steadfastness from God's Faithfulness to His Word and Oath.

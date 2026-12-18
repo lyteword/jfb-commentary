@@ -1,3 +1,11 @@
+---
+title: "Hebrews 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Hebrews 3: The Son of God Greater than Moses, Wherefore Unbelief towards Him Will Incur a Heavier Punishment than Befell."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Hebrews — Chapter 3
 
 [Heb 3:1-19](/bible/kjv/hebrews/chapter-3). The Son of God Greater than Moses, Wherefore Unbelief towards Him Will Incur a Heavier Punishment than Befell Unbelieving Israel in the Wilderness.

@@ -1,3 +1,11 @@
+---
+title: "Hebrews 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Hebrews 2: Danger of Neglecting So Great Salvation, First Spoken by Christ; to Whom, Not to Angels, the New Dispensation."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Hebrews — Chapter 2
 
 [Heb 2:1-18](/bible/kjv/hebrews/chapter-2). Danger of Neglecting So Great Salvation, First Spoken by Christ; to Whom, Not to Angels, the New Dispensation Was Subjected; though He Was for a Time Humbled below the Angels: This Humiliation Took Place by Divine Necessity for Our Salvation.

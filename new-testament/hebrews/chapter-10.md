@@ -1,3 +1,11 @@
+---
+title: "Hebrews 10"
+linkTitle: "10"
+description: "A. R. Fausset's commentary on Hebrews 10: Conclusion of the Foregoing Argument. The Yearly Recurring Law Sacrifices Cannot Perfect the Worshipper."
+author: "A. R. Fausset"
+weight: 11
+---
+
 # Hebrews — Chapter 10
 
 [Heb 10:1-39](/bible/kjv/hebrews/chapter-10). Conclusion of the Foregoing Argument. The Yearly Recurring Law Sacrifices Cannot Perfect the Worshipper, but Christ's Once-for-all Offering Can.

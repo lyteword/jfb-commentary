@@ -1,7 +1,13 @@
-# Hebrews — Introduction
+---
+title: "Hebrews — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Hebrews examines the epistle's canonicity, Pauline authorship and Lukan style, Jewish-Christian readers, and date."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Epistle of Paul the Apostle to the Hebrews**  
-> *Commentary by A. R. Faussett*
+# Hebrews — Introduction
 
 Canonicity and authorship.—Clement of Rome, at the end of the first century (A.D), copiously uses it, adopting its words just as he does those of the other books of the New Testament; not indeed giving to either the term "Scripture," which he reserves for the Old Testament (the canon of the New Testament not yet having been formally established), but certainly not ranking it below the other New Testament acknowledged Epistles. As our Epistle claims *authority* on the part of the writer, Clement's adoption of extracts from it is virtually sanctioning its authority, and this in the apostolic age. Justin Martyr quotes it as divinely authoritative, to establish the titles "apostle," as well as "angel," as applied to the Son of God. Clement of Alexandria refers it expressly to Paul, on the authority of Pantænus, chief of the Catechetical school in Alexandria, in the middle of the second century, saying, that as Jesus is termed in it the "apostle" sent to the Hebrews, Paul, through humility, does not in it call himself apostle of the Hebrews, being apostle to the Gentiles. Clement also says that Paul, as the Hebrews were prejudiced against him, prudently omitted to put forward his name in the beginning; also, that it was originally written in *Hebrew* for the Hebrews, and that Luke translated it into *Greek* for the Greeks, whence the style is similar to that of Acts. He, however, quotes frequently the words of the existing *Greek* Epistle as Paul's words. Origen similarly quotes it as Paul's Epistle. However, in his Homilies, he regards the style as distinct from that of Paul, and as "more Grecian," but the thoughts as the apostle's; adding that the "ancients who have handed down the tradition of its Pauline authorship, must have had good reason for doing so, though God alone knows the certainty who was the actual writer" (that is, probably "transcriber" of the apostle's thoughts). In the African Church, in the beginning of the third century, Tertullian ascribes it to Barnabas. Irenæus, bishop of Lyons, is mentioned in Eusebius, as quoting from this Epistle, though without expressly referring it to Paul. About the same period, Caius, the presbyter, in the Church of Rome, mentions only *thirteen* Epistles of Paul, whereas, if the Epistle to the Hebrews were included, there would be *fourteen.* So the canon fragment of the end of the second century, or beginning of the third, published by Muratori, apparently omits mentioning it. And so the Latin Church did not recognize it as Paul's till a considerable time after the beginning of the third century. Thus, also, Novatian of Rome, Cyprian of Carthage, and Victorinus, also of the Latin Church. But in the fourth century, Hilary of Poitiers (A.D. 368), Lucifer of Cagliari (A.D. 371), Ambrose of Milan (A.D. 397) and other Latins, quote it as Paul's; and the fifth Council of Carthage (A.D. 419) formally reckons it among his fourteen Epistles.
 

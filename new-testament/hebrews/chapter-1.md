@@ -1,3 +1,11 @@
+---
+title: "Hebrews 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Hebrews 1: The Highest of All Revelations Is Given Us Now in the Son of God, Who Is Greater than the Angels, and Who, Having."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Hebrews — Chapter 1
 
 [Heb 1:1-14](/bible/kjv/hebrews/chapter-1). The Highest of All Revelations Is Given Us Now in the Son of God, Who Is Greater than the Angels, and Who, Having Completed Redemption, Sits Enthroned at God's Right Hand.

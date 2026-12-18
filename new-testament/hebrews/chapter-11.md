@@ -1,3 +1,11 @@
+---
+title: "Hebrews 11"
+linkTitle: "11"
+description: "A. R. Fausset's commentary on Hebrews 11: Definition of the Faith Just Spoken of (Heb 10:39): Examples from the Old Covenant for Our Perseverance in Faith."
+author: "A. R. Fausset"
+weight: 12
+---
+
 # Hebrews — Chapter 11
 
 [Heb 11:1-40](/bible/kjv/hebrews/chapter-11). Definition of the Faith Just Spoken of ([Heb 10:39](/bible/kjv/hebrews/chapter-10)): Examples from the Old Covenant for Our Perseverance in Faith.
