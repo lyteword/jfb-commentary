@@ -1,3 +1,11 @@
+---
+title: "1 Kings 10"
+linkTitle: "10"
+description: "Robert Jamieson's commentary on 1 Kings 10: The Queen of Sheba Admires the Wisdom of Solomon. His Riches."
+author: "Robert Jamieson"
+weight: 10
+---
+
 # First Kings — Chapter 10
 
 [1Ki 10:1-13](/bible/kjv/1-kings/chapter-10). The Queen of Sheba Admires the Wisdom of Solomon.

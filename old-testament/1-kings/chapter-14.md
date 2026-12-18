@@ -1,3 +1,11 @@
+---
+title: "1 Kings 14"
+linkTitle: "14"
+description: "Robert Jamieson's commentary on 1 Kings 14: Ahijah Denounces God's Judgments against Jeroboam. Rehoboam's Wicked Reign."
+author: "Robert Jamieson"
+weight: 14
+---
+
 # First Kings — Chapter 14
 
 [1Ki 14:1-20](/bible/kjv/1-kings/chapter-14). Ahijah Denounces God's Judgments against Jeroboam.

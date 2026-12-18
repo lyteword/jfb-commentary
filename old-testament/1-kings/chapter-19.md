@@ -1,3 +1,11 @@
+---
+title: "1 Kings 19"
+linkTitle: "19"
+description: "Robert Jamieson's commentary on 1 Kings 19: Elijah Flees to Beer-sheba. He Is Comforted by an Angel. Elisha Follows Elijah."
+author: "Robert Jamieson"
+weight: 19
+---
+
 # First Kings — Chapter 19
 
 [1Ki 19:1-3](/bible/kjv/1-kings/chapter-19). Elijah Flees to Beer-sheba.

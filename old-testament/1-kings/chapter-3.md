@@ -1,3 +1,11 @@
+---
+title: "1 Kings 3"
+linkTitle: "3"
+description: "Robert Jamieson's commentary on 1 Kings 3: Solomon Marries Pharaoh's Daughter. High Places Being in Use, He Sacrifices at Gibeon."
+author: "Robert Jamieson"
+weight: 3
+---
+
 # First Kings — Chapter 3
 
 [1Ki 3:1](/bible/kjv/1-kings/chapter-3). Solomon Marries Pharaoh's Daughter.

@@ -1,3 +1,11 @@
+---
+title: "1 Kings 8"
+linkTitle: "8"
+description: "Robert Jamieson's commentary on 1 Kings 8: The Dedication of the Temple. Solomon's Blessing. His Prayer."
+author: "Robert Jamieson"
+weight: 8
+---
+
 # First Kings — Chapter 8
 
 [1Ki 8:1-12](/bible/kjv/1-kings/chapter-8). The Dedication of the Temple.

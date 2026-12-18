@@ -1,3 +1,11 @@
+---
+title: "1 Kings 17"
+linkTitle: "17"
+description: "Robert Jamieson's commentary on 1 Kings 17: Elijah, Prophesying against Ahab, Is Sent to Cherith. He Is Sent to a Widow of Zarephath."
+author: "Robert Jamieson"
+weight: 17
+---
+
 # First Kings — Chapter 17
 
 [1Ki 17:1-7](/bible/kjv/1-kings/chapter-17). Elijah, Prophesying against Ahab, Is Sent to Cherith.

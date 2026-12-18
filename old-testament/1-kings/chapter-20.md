@@ -1,3 +1,11 @@
+---
+title: "1 Kings 20"
+linkTitle: "20"
+description: "Robert Jamieson's commentary on 1 Kings 20: Ben-hadad Besieges Samaria. The Syrians Are Slain. A Prophet Reproves Him."
+author: "Robert Jamieson"
+weight: 20
+---
+
 # First Kings — Chapter 20
 
 [1Ki 20:1-12](/bible/kjv/1-kings/chapter-20). Ben-hadad Besieges Samaria.

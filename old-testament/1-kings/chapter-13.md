@@ -1,3 +1,11 @@
+---
+title: "1 Kings 13"
+linkTitle: "13"
+description: "Robert Jamieson's commentary on 1 Kings 13: Jeroboam's Hand Withers. The Disobedient Prophet Slain by a Lion."
+author: "Robert Jamieson"
+weight: 13
+---
+
 # First Kings — Chapter 13
 
 [1Ki 13:1-22](/bible/kjv/1-kings/chapter-13). Jeroboam's Hand Withers.

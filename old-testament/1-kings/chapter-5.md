@@ -1,3 +1,11 @@
+---
+title: "1 Kings 5"
+linkTitle: "5"
+description: "Robert Jamieson's commentary on 1 Kings 5: Hiram Sends to Congratulate Solomon. Furnishes Timber to Build the Temple. Solomon's Workmen and Laborers."
+author: "Robert Jamieson"
+weight: 5
+---
+
 # First Kings — Chapter 5
 
 [1Ki 5:1-6](/bible/kjv/1-kings/chapter-5). Hiram Sends to Congratulate Solomon.

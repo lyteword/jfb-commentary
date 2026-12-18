@@ -1,3 +1,11 @@
+---
+title: "1 Kings 15"
+linkTitle: "15"
+description: "Robert Jamieson's commentary on 1 Kings 15: Abijam's Wicked Reign over Judah. Asa's Good Reign. Nadab's Wicked Reign."
+author: "Robert Jamieson"
+weight: 15
+---
+
 # First Kings — Chapter 15
 
 [1Ki 15:1-8](/bible/kjv/1-kings/chapter-15). Abijam's Wicked Reign over Judah.

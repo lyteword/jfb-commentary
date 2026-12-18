@@ -1,3 +1,11 @@
+---
+title: "1 Kings 2"
+linkTitle: "2"
+description: "Robert Jamieson's commentary on 1 Kings 2: David Dies. Solomon Succeeds Him. Joab Slain. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 2
+---
+
 # First Kings — Chapter 2
 
 [1Ki 2:1-11](/bible/kjv/1-kings/chapter-2). David Dies.

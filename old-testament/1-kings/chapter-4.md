@@ -1,3 +1,11 @@
+---
+title: "1 Kings 4"
+linkTitle: "4"
+description: "Robert Jamieson's commentary on 1 Kings 4: Solomon's Princes. His Twelve Officers. His Wisdom."
+author: "Robert Jamieson"
+weight: 4
+---
+
 # First Kings — Chapter 4
 
 [1Ki 4:1-6](/bible/kjv/1-kings/chapter-4). Solomon's Princes.

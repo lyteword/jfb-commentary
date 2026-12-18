@@ -1,3 +1,11 @@
+---
+title: "1 Kings 9"
+linkTitle: "9"
+description: "Robert Jamieson's commentary on 1 Kings 9: God's Covenant in a Second Vision with Solomon. The Mutual Presents of Solomon and Hiram."
+author: "Robert Jamieson"
+weight: 9
+---
+
 # First Kings — Chapter 9
 
 [1Ki 9:1-9](/bible/kjv/1-kings/chapter-9). God's Covenant in a Second Vision with Solomon.

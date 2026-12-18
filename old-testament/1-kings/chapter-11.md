@@ -1,3 +1,11 @@
+---
+title: "1 Kings 11"
+linkTitle: "11"
+description: "Robert Jamieson's commentary on 1 Kings 11: Solomon's Wives and Concubines in His Old Age. God Threatens Him. Solomon's Adversaries."
+author: "Robert Jamieson"
+weight: 11
+---
+
 # First Kings — Chapter 11
 
 [1Ki 11:1-8](/bible/kjv/1-kings/chapter-11). Solomon's Wives and Concubines in His Old Age.

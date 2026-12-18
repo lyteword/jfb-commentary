@@ -1,3 +1,11 @@
+---
+title: "1 Kings 6"
+linkTitle: "6"
+description: "Robert Jamieson's commentary on 1 Kings 6: The Building of Solomon's Temple. The Chambers Thereof. God's Promises unto It."
+author: "Robert Jamieson"
+weight: 6
+---
+
 # First Kings — Chapter 6
 
 [1Ki 6:1-4](/bible/kjv/1-kings/chapter-6). The Building of Solomon's Temple.
