@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 25"
+linkTitle: "25"
+description: "Robert Jamieson's commentary on Deuteronomy 25: Stripes Must Not Exceed Forty. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 25
+---
+
 # Deuteronomy — Chapter 25
 
 [De 25:1-19](/bible/kjv/deuteronomy/chapter-25). Stripes Must Not Exceed Forty.

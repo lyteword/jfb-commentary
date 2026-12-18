@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 14"
+linkTitle: "14"
+description: "Robert Jamieson's commentary on Deuteronomy 14: God's People Must Not Disfigure Themselves in Mourning. What May Be Eaten, and What Not."
+author: "Robert Jamieson"
+weight: 14
+---
+
 # Deuteronomy — Chapter 14
 
 [De 14:1](/bible/kjv/deuteronomy/chapter-14), [2](/bible/kjv/deuteronomy/chapter-14). God's People Must Not Disfigure Themselves in Mourning.

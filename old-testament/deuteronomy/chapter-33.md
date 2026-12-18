@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 33"
+linkTitle: "33"
+description: "Robert Jamieson's commentary on Deuteronomy 33: The Majesty of God. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 33
+---
+
 # Deuteronomy — Chapter 33
 
 [De 33:1-28](/bible/kjv/deuteronomy/chapter-33). The Majesty of God.

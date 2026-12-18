@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 8"
+linkTitle: "8"
+description: "Robert Jamieson's commentary on Deuteronomy 8: An Exhortation to Obedience. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 8
+---
+
 # Deuteronomy — Chapter 8
 
 [De 8:1-20](/bible/kjv/deuteronomy/chapter-8). An Exhortation to Obedience.

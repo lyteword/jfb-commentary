@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 20"
+linkTitle: "20"
+description: "Robert Jamieson's commentary on Deuteronomy 20: The Priests' Exhortation to Encourage the People to Battle."
+author: "Robert Jamieson"
+weight: 20
+---
+
 # Deuteronomy — Chapter 20
 
 [De 20:1-20](/bible/kjv/deuteronomy/chapter-20). The Priests' Exhortation to Encourage the People to Battle.

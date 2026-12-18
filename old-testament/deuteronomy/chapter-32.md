@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 32"
+linkTitle: "32"
+description: "Robert Jamieson's commentary on Deuteronomy 32: Moses' Song, Which Sets Forth the Perfections of God."
+author: "Robert Jamieson"
+weight: 32
+---
+
 # Deuteronomy — Chapter 32
 
 [De 32:1-43](/bible/kjv/deuteronomy/chapter-32). Moses' Song, Which Sets Forth the Perfections of God.

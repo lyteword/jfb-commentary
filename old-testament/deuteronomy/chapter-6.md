@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 6"
+linkTitle: "6"
+description: "Robert Jamieson's commentary on Deuteronomy 6: Moses Exhorts Israel to Hear God and to Keep His Commandments."
+author: "Robert Jamieson"
+weight: 6
+---
+
 # Deuteronomy — Chapter 6
 
 [De 6:1-25](/bible/kjv/deuteronomy/chapter-6). Moses Exhorts Israel to Hear God and to Keep His Commandments.

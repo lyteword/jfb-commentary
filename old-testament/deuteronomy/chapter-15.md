@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 15"
+linkTitle: "15"
+description: "Robert Jamieson's commentary on Deuteronomy 15: The Seventh Year, a Year of Release for the Poor. Hebrew Servants' Freedom."
+author: "Robert Jamieson"
+weight: 15
+---
+
 # Deuteronomy — Chapter 15
 
 [De 15:1-11](/bible/kjv/deuteronomy/chapter-15). The Seventh Year, a Year of Release for the Poor.

@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 10"
+linkTitle: "10"
+description: "Robert Jamieson's commentary on Deuteronomy 10: God's Mercy in Restoring the Two Tables. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 10
+---
+
 # Deuteronomy — Chapter 10
 
 [De 10:1-22](/bible/kjv/deuteronomy/chapter-10). God's Mercy in Restoring the Two Tables.

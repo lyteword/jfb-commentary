@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 9"
+linkTitle: "9"
+description: "Robert Jamieson's commentary on Deuteronomy 9: Moses Dissuades Them from the Opinion of Their Own Righteousness."
+author: "Robert Jamieson"
+weight: 9
+---
+
 # Deuteronomy — Chapter 9
 
 [De 9:1-25](/bible/kjv/deuteronomy/chapter-9). Moses Dissuades Them from the Opinion of Their Own Righteousness.

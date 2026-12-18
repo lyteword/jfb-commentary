@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 30"
+linkTitle: "30"
+description: "Robert Jamieson's commentary on Deuteronomy 30: Great Mercies Promised unto the Penitent. The Commandment Is Manifest."
+author: "Robert Jamieson"
+weight: 30
+---
+
 # Deuteronomy — Chapter 30
 
 [De 30:1-10](/bible/kjv/deuteronomy/chapter-30). Great Mercies Promised unto the Penitent.

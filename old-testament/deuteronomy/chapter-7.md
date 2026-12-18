@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 7"
+linkTitle: "7"
+description: "Robert Jamieson's commentary on Deuteronomy 7: All Communion with the Nations Forbidden. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 7
+---
+
 # Deuteronomy — Chapter 7
 
 [De 7:1-26](/bible/kjv/deuteronomy/chapter-7). All Communion with the Nations Forbidden.

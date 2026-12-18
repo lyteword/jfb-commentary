@@ -1,3 +1,11 @@
+---
+title: "Deuteronomy 19"
+linkTitle: "19"
+description: "Robert Jamieson's commentary on Deuteronomy 19: Of the Cities of Refuge. The Landmark Is Not to Be Removed. Two Witnesses Required."
+author: "Robert Jamieson"
+weight: 19
+---
+
 # Deuteronomy — Chapter 19
 
 [De 19:1-13](/bible/kjv/deuteronomy/chapter-19). Of the Cities of Refuge.
