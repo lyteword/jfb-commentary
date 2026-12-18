@@ -1,3 +1,11 @@
+---
+title: "Nehemiah 13"
+linkTitle: "13"
+description: "Robert Jamieson's commentary on Nehemiah 13: Upon the Reading of the Law Separation Is Made from the Mixed Multitude."
+author: "Robert Jamieson"
+weight: 13
+---
+
 # Nehemiah — Chapter 13
 
 [Ne 13:1-9](/bible/kjv/nehemiah/chapter-13). Upon the Reading of the Law Separation Is Made from the Mixed Multitude.

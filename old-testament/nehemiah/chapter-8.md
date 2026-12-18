@@ -1,3 +1,11 @@
+---
+title: "Nehemiah 8"
+linkTitle: "8"
+description: "Robert Jamieson's commentary on Nehemiah 8: Religious Manner of Reading and Hearing the Law. The People Comforted. They Keep the Feast of Tabernacles."
+author: "Robert Jamieson"
+weight: 8
+---
+
 # Nehemiah — Chapter 8
 
 [Ne 8:1-8](/bible/kjv/nehemiah/chapter-8). Religious Manner of Reading and Hearing the Law.

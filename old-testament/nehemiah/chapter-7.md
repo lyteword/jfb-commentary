@@ -1,3 +1,11 @@
+---
+title: "Nehemiah 7"
+linkTitle: "7"
+description: "Robert Jamieson's commentary on Nehemiah 7: Nehemiah Commits the Charge of Jerusalem to Hanani and Hananiah."
+author: "Robert Jamieson"
+weight: 7
+---
+
 # Nehemiah — Chapter 7
 
 [Ne 7:1-4](/bible/kjv/nehemiah/chapter-7). Nehemiah Commits the Charge of Jerusalem to Hanani and Hananiah.

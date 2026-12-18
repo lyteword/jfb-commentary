@@ -1,3 +1,11 @@
+---
+title: "Nehemiah 4"
+linkTitle: "4"
+description: "Robert Jamieson's commentary on Nehemiah 4: While the Enemies Scoff, Nehemiah Prays to God, and Continues the Work. He Sets a Watch."
+author: "Robert Jamieson"
+weight: 4
+---
+
 # Nehemiah — Chapter 4
 
 [Ne 4:1-6](/bible/kjv/nehemiah/chapter-4). While the Enemies Scoff, Nehemiah Prays to God, and Continues the Work.

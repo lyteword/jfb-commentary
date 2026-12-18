@@ -1,3 +1,11 @@
+---
+title: "Nehemiah 5"
+linkTitle: "5"
+description: "Robert Jamieson's commentary on Nehemiah 5: The People Complain of Their Debt, Mortgage, and Bondage. The Usurers Rebuked."
+author: "Robert Jamieson"
+weight: 5
+---
+
 # Nehemiah — Chapter 5
 
 [Ne 5:1-5](/bible/kjv/nehemiah/chapter-5). The People Complain of Their Debt, Mortgage, and Bondage.

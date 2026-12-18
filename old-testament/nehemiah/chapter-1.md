@@ -1,3 +1,11 @@
+---
+title: "Nehemiah 1"
+linkTitle: "1"
+description: "Robert Jamieson's commentary on Nehemiah 1: Nehemiah, Understanding by Hanani the Afflicted State of Jerusalem, Mourns, Fasts, and Prays."
+author: "Robert Jamieson"
+weight: 1
+---
+
 # Nehemiah — Chapter 1
 
 [Ne 1:1-3](/bible/kjv/nehemiah/chapter-1). Nehemiah, Understanding by Hanani the Afflicted State of Jerusalem, Mourns, Fasts, and Prays.
