@@ -1,3 +1,11 @@
+---
+title: "Philemon 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Philemon 1: Address. Thanksgiving for Philemon's Love and Faith. Intercession for Onesimus. Concluding Request and Salutations."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Philemon — Chapter 1
 
 [Phm 1-25](/bible/kjv/philemon/chapter-1). Address. Thanksgiving for Philemon's Love and Faith. Intercession for Onesimus. Concluding Request and Salutations.
