@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 12"
+linkTitle: "12"
+description: "Robert Jamieson's commentary on 2 Samuel 12: Nathan's Parable. He Applies It to David, Who Confesses His Sin, and Is Pardoned."
+author: "Robert Jamieson"
+weight: 12
+---
+
 # Second Samuel — Chapter 12
 
 [2Sa 12:1-6](/bible/kjv/2-samuel/chapter-12). Nathan's Parable.

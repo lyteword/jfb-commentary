@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 1"
+linkTitle: "1"
+description: "Robert Jamieson's commentary on 2 Samuel 1: An Amalekite Brings Tidings of Saul's Death. David Laments Saul and Jonathan."
+author: "Robert Jamieson"
+weight: 1
+---
+
 # Second Samuel — Chapter 1
 
 [2Sa 1:1-16](/bible/kjv/2-samuel/chapter-1). An Amalekite Brings Tidings of Saul's Death.

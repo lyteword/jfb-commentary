@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 5"
+linkTitle: "5"
+description: "Robert Jamieson's commentary on 2 Samuel 5: The Tribes Anoint David King over Israel. He Takes Zion from the Jebusites."
+author: "Robert Jamieson"
+weight: 5
+---
+
 # Second Samuel — Chapter 5
 
 [2Sa 5:1-5](/bible/kjv/2-samuel/chapter-5). The Tribes Anoint David King over Israel.

@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 9"
+linkTitle: "9"
+description: "Robert Jamieson's commentary on 2 Samuel 9: David Sends for Mephibosheth. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 9
+---
+
 # Second Samuel — Chapter 9
 
 [2Sa 9:1-12](/bible/kjv/2-samuel/chapter-9). David Sends for Mephibosheth.

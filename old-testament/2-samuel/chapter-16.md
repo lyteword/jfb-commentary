@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 16"
+linkTitle: "16"
+description: "Robert Jamieson's commentary on 2 Samuel 16: Ziba, by False Suggestions, Claims His Master's Inheritance. Shimei Curses David."
+author: "Robert Jamieson"
+weight: 16
+---
+
 # Second Samuel — Chapter 16
 
 [2Sa 16:1-4](/bible/kjv/2-samuel/chapter-16). Ziba, by False Suggestions, Claims His Master's Inheritance.

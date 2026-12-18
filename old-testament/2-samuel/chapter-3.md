@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 3"
+linkTitle: "3"
+description: "Robert Jamieson's commentary on 2 Samuel 3: Six Sons Born to David. Abner Revolts to David. Joab Kills Abner."
+author: "Robert Jamieson"
+weight: 3
+---
+
 # Second Samuel — Chapter 3
 
 [2Sa 3:1-5](/bible/kjv/2-samuel/chapter-3). Six Sons Born to David.

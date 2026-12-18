@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 11"
+linkTitle: "11"
+description: "Robert Jamieson's commentary on 2 Samuel 11: Joab Besieges Rabbah. David Commits Adultery with Bath-sheba. Uriah Slain."
+author: "Robert Jamieson"
+weight: 11
+---
+
 # Second Samuel — Chapter 11
 
 [2Sa 11:1](/bible/kjv/2-samuel/chapter-11). Joab Besieges Rabbah.

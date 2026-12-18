@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 2"
+linkTitle: "2"
+description: "Robert Jamieson's commentary on 2 Samuel 2: David, by God's Direction, Goes Up to Hebron, and Is Made King over Judah. Abner Makes Ish-bosheth King over Israel."
+author: "Robert Jamieson"
+weight: 2
+---
+
 # Second Samuel — Chapter 2
 
 [2Sa 2:1-7](/bible/kjv/2-samuel/chapter-2). David, by God's Direction, Goes Up to Hebron, and Is Made King over Judah.

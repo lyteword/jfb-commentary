@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 24"
+linkTitle: "24"
+description: "Robert Jamieson's commentary on 2 Samuel 24: David Numbers the People. He, Having Three Plagues Propounded by gad, Repents, and Chooses Three Days' Pestilence."
+author: "Robert Jamieson"
+weight: 24
+---
+
 # Second Samuel — Chapter 24
 
 [2Sa 24:1-9](/bible/kjv/2-samuel/chapter-24). David Numbers the People.

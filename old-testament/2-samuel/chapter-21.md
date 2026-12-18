@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 21"
+linkTitle: "21"
+description: "Robert Jamieson's commentary on 2 Samuel 21: The Three Years' Famine for the Gibeonites Cease by Hanging Seven of Saul's Sons."
+author: "Robert Jamieson"
+weight: 21
+---
+
 # Second Samuel — Chapter 21
 
 [2Sa 21:1-9](/bible/kjv/2-samuel/chapter-21). The Three Years' Famine for the Gibeonites Cease by Hanging Seven of Saul's Sons.

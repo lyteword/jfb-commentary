@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 4"
+linkTitle: "4"
+description: "Robert Jamieson's commentary on 2 Samuel 4: Baanah and Rechab Slay Ish-bosheth, and Bring His Head to Hebron. David Causes Them to Be Put to Death."
+author: "Robert Jamieson"
+weight: 4
+---
+
 # Second Samuel — Chapter 4
 
 [2Sa 4:1](/bible/kjv/2-samuel/chapter-4), [2](/bible/kjv/2-samuel/chapter-4). Baanah and Rechab Slay Ish-bosheth, and Bring His Head to Hebron.

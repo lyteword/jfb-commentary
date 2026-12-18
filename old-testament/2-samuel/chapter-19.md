@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 19"
+linkTitle: "19"
+description: "Robert Jamieson's commentary on 2 Samuel 19: Joab Causes the King to Cease Mourning. The Israelites Bring the King Back."
+author: "Robert Jamieson"
+weight: 19
+---
+
 # Second Samuel — Chapter 19
 
 [2Sa 19:1-8](/bible/kjv/2-samuel/chapter-19). Joab Causes the King to Cease Mourning.

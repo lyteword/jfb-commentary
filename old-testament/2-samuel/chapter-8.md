@@ -1,3 +1,11 @@
+---
+title: "2 Samuel 8"
+linkTitle: "8"
+description: "Robert Jamieson's commentary on 2 Samuel 8: David Subdues the Philistines, and Makes the Moabites Tributary. He Smites Hadadezer and the Syrians."
+author: "Robert Jamieson"
+weight: 8
+---
+
 # Second Samuel — Chapter 8
 
 [2Sa 8:1](/bible/kjv/2-samuel/chapter-8), [2](/bible/kjv/2-samuel/chapter-8). David Subdues the Philistines, and Makes the Moabites Tributary.
