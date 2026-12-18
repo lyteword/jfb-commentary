@@ -1,3 +1,11 @@
+---
+title: "Esther 2"
+linkTitle: "2"
+description: "Robert Jamieson's commentary on Esther 2: Esther Chosen to Be Queen. Mordecai, Discovering a Treason, Is Recorded in the Chronicles."
+author: "Robert Jamieson"
+weight: 2
+---
+
 # Esther — Chapter 2
 
 [Es 2:1-20](/bible/kjv/esther/chapter-2). Esther Chosen to Be Queen.

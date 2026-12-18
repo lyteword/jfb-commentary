@@ -1,3 +1,11 @@
+---
+title: "Esther 6"
+linkTitle: "6"
+description: "Robert Jamieson's commentary on Esther 6: Ahasuerus Rewards Mordecai for Former Service. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 6
+---
+
 # Esther — Chapter 6
 
 [Es 6:1-14](/bible/kjv/esther/chapter-6). Ahasuerus Rewards Mordecai for Former Service.

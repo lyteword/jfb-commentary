@@ -1,3 +1,11 @@
+---
+title: "Esther 10"
+linkTitle: "10"
+description: "Robert Jamieson's commentary on Esther 10: Ahasuerus' Greatness. Mordecai's Advancement. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 10
+---
+
 # Esther — Chapter 10
 
 [Es 10:1-3](/bible/kjv/esther/chapter-10). Ahasuerus' Greatness. Mordecai's Advancement.

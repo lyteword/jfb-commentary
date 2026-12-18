@@ -1,3 +1,11 @@
+---
+title: "Esther 9"
+linkTitle: "9"
+description: "Robert Jamieson's commentary on Esther 9: The Jews Slay Their Enemies with the Ten Sons of Haman. The Two Days of Purim Made Festival."
+author: "Robert Jamieson"
+weight: 9
+---
+
 # Esther — Chapter 9
 
 [Es 9:1-19](/bible/kjv/esther/chapter-9). The Jews Slay Their Enemies with the Ten Sons of Haman.

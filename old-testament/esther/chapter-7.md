@@ -1,3 +1,11 @@
+---
+title: "Esther 7"
+linkTitle: "7"
+description: "Robert Jamieson's commentary on Esther 7: Esther Pleads for Her Own Life and the Life of Her People. The King Causes Haman to Be Hanged on His Own Gallows."
+author: "Robert Jamieson"
+weight: 7
+---
+
 # Esther — Chapter 7
 
 [Es 7:1-6](/bible/kjv/esther/chapter-7). Esther Pleads for Her Own Life and the Life of Her People.
