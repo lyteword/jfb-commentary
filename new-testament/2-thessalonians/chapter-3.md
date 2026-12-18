@@ -1,3 +1,11 @@
+---
+title: "2 Thessalonians 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on 2 Thessalonians 3: He Asks Their Prayers: His Confidence in Them: Prayer for Them: Charges against Disorderly Idle Conduct."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Second Thessalonians — Chapter 3
 
 [2Th 3:1-18](/bible/kjv/2-thessalonians/chapter-3). He Asks Their Prayers: His Confidence in Them: Prayer for Them: Charges against Disorderly Idle Conduct; His Own Example: Concluding Prayer and Salutation.

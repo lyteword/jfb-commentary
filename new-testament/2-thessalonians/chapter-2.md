@@ -1,3 +1,11 @@
+---
+title: "2 Thessalonians 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on 2 Thessalonians 2: Correction of Their Error as to Christ's Immediate Coming. The Apostasy that Must Precede It."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Second Thessalonians — Chapter 2
 
 [2Th 2:1-17](/bible/kjv/2-thessalonians/chapter-2). Correction of Their Error as to Christ's Immediate Coming. The Apostasy that Must Precede It. Exhortation to Steadfastness, Introduced with Thanksgiving for Their Election by God.

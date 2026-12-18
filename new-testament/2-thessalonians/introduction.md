@@ -1,7 +1,13 @@
-# Second Thessalonians — Introduction
+---
+title: "2 Thessalonians — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to 2 Thessalonians examines its early attestation, date after the first letter, and Paul's correction of eschatological errors."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Second Epistle of Paul the Apostle to the Thessalonians**  
-> *Commentary by A. R. Faussett*
+# Second Thessalonians — Introduction
 
 Its *genuineness* is attested by Polycarp [*Epistle to the Philippians,* 11], who alludes to [2Th 3:15](/bible/kjv/2-thessalonians/chapter-3). Justin Martyr [*Dialogue with Trypho,* p. 193.32], alludes to [2Th 2:3](/bible/kjv/2-thessalonians/chapter-2). Irenæus [*Against Heresies,* 7.2] quotes [2Th 2:8](/bible/kjv/2-thessalonians/chapter-2). Clement of Alexandria [*Miscellanies,* 1.5, p. 554; *The Instructor,* 1.17], quotes [2Th 3:2](/bible/kjv/2-thessalonians/chapter-3), as Paul's words. Tertullian [*On the Resurrection of the Flesh,* 24] quotes [2Th 2:1](/bible/kjv/2-thessalonians/chapter-2), [2](/bible/kjv/2-thessalonians/chapter-2), as part of Paul's Epistle.
 
