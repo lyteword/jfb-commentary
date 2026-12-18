@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 24"
+linkTitle: "24"
+description: "A. R. Fausset's commentary on Ezekiel 24: Vision of the Boiling Caldron, and of the Death of Ezekiel's Wife."
+author: "A. R. Fausset"
+weight: 25
+---
+
 # Ezekiel — Chapter 24
 
 [Eze 24:1-27](/bible/kjv/ezekiel/chapter-24). Vision of the Boiling Caldron, and of the Death of Ezekiel's Wife.

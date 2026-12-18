@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 33"
+linkTitle: "33"
+description: "A. R. Fausset's commentary on Ezekiel 33: Renewal of Ezekiel's Commission, Now that He Is Again to Address His Countrymen, and in a New Tone."
+author: "A. R. Fausset"
+weight: 34
+---
+
 # Ezekiel — Chapter 33
 
 [Eze 33:1-33](/bible/kjv/ezekiel/chapter-33). Renewal of Ezekiel's Commission, Now that He Is Again to Address His Countrymen, and in a New Tone.

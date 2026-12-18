@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 16"
+linkTitle: "16"
+description: "A. R. Fausset's commentary on Ezekiel 16: Detailed Application of the Parabolical Delineation of the Fifteenth Chapter to Jerusalem Personified as a Daughter."
+author: "A. R. Fausset"
+weight: 17
+---
+
 # Ezekiel — Chapter 16
 
 [Eze 16:1-63](/bible/kjv/ezekiel/chapter-16). Detailed Application of the Parabolical Delineation of the Fifteenth Chapter to Jerusalem Personified as a Daughter.

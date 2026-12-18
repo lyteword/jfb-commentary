@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 48"
+linkTitle: "48"
+description: "A. R. Fausset's commentary on Ezekiel 48: Allotment of the Land to the Several Tribes. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 49
+---
+
 # Ezekiel — Chapter 48
 
 [Eze 48:1-35](/bible/kjv/ezekiel/chapter-48). Allotment of the Land to the Several Tribes.

@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 9"
+linkTitle: "9"
+description: "A. R. Fausset's commentary on Ezekiel 9: Continuation of the Preceding Vision: The Sealing of the Faithful."
+author: "A. R. Fausset"
+weight: 10
+---
+
 # Ezekiel — Chapter 9
 
 [Eze 9:1-11](/bible/kjv/ezekiel/chapter-9). Continuation of the Preceding Vision: The Sealing of the Faithful.

@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 19"
+linkTitle: "19"
+description: "A. R. Fausset's commentary on Ezekiel 19: Elegy over the Fall of David's House. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 20
+---
+
 # Ezekiel — Chapter 19
 
 [Eze 19:1-14](/bible/kjv/ezekiel/chapter-19). Elegy over the Fall of David's House.

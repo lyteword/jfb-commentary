@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 41"
+linkTitle: "41"
+description: "A. R. Fausset's commentary on Ezekiel 41: The Chambers and Ornaments of the Temple. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 42
+---
+
 # Ezekiel — Chapter 41
 
 [Eze 41:1-26](/bible/kjv/ezekiel/chapter-41). The Chambers and Ornaments of the Temple.

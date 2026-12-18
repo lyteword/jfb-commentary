@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 8"
+linkTitle: "8"
+description: "A. R. Fausset's commentary on Ezekiel 8: This eighth chapter begins a new stage of Ezekiel's prophecies and continues to the end of the eleventh chapter."
+author: "A. R. Fausset"
+weight: 9
+---
+
 # Ezekiel — Chapter 8
 
 [Eze 8:1-18](/bible/kjv/ezekiel/chapter-8).

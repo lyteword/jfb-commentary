@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Ezekiel 1: Ezekiel's Vision by the Chebar. Four Cherubim and Wheels."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Ezekiel — Chapter 1
 
 [Eze 1:1-28](/bible/kjv/ezekiel/chapter-1). Ezekiel's Vision by the Chebar. Four Cherubim and Wheels.

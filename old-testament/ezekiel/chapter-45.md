@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 45"
+linkTitle: "45"
+description: "A. R. Fausset's commentary on Ezekiel 45: Allotment of the Land for the Sanctuary, the City, and the Prince."
+author: "A. R. Fausset"
+weight: 46
+---
+
 # Ezekiel — Chapter 45
 
 [Eze 45:1-25](/bible/kjv/ezekiel/chapter-45). Allotment of the Land for the Sanctuary, the City, and the Prince.

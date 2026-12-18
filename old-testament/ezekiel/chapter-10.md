@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 10"
+linkTitle: "10"
+description: "A. R. Fausset's commentary on Ezekiel 10: Vision of Coals of Fire Scattered over the City: Repetition of the Vision of the Cherubim."
+author: "A. R. Fausset"
+weight: 11
+---
+
 # Ezekiel — Chapter 10
 
 [Eze 10:1-22](/bible/kjv/ezekiel/chapter-10). Vision of Coals of Fire Scattered over the City: Repetition of the Vision of the Cherubim.

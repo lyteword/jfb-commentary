@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 15"
+linkTitle: "15"
+description: "A. R. Fausset's commentary on Ezekiel 15: The Worthlessness of the Vine as Wood Especially When Burnt, Is the Image of the Worthlessness and Guilt."
+author: "A. R. Fausset"
+weight: 16
+---
+
 # Ezekiel — Chapter 15
 
 [Eze 15:1-8](/bible/kjv/ezekiel/chapter-15). The Worthlessness of the Vine as Wood Especially When Burnt, Is the Image of the Worthlessness and Guilt of the Jews, Who Shall Pass from One Fire to Another.

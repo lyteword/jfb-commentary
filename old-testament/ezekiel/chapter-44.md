@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 44"
+linkTitle: "44"
+description: "A. R. Fausset's commentary on Ezekiel 44: Ordinances for the Prince and the Priests. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 45
+---
+
 # Ezekiel — Chapter 44
 
 [Eze 44:1-31](/bible/kjv/ezekiel/chapter-44). Ordinances for the Prince and the Priests.

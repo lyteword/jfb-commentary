@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 30"
+linkTitle: "30"
+description: "A. R. Fausset's commentary on Ezekiel 30: Continuation of the Prophecies against Egypt. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 31
+---
+
 # Ezekiel — Chapter 30
 
 [Eze 30:1-26](/bible/kjv/ezekiel/chapter-30). Continuation of the Prophecies against Egypt.

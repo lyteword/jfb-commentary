@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 22"
+linkTitle: "22"
+description: "A. R. Fausset's commentary on Ezekiel 22: God's Judgment on the Sinfulness of Jerusalem. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 23
+---
+
 # Ezekiel — Chapter 22
 
 [Eze 22:1-31](/bible/kjv/ezekiel/chapter-22). God's Judgment on the Sinfulness of Jerusalem.

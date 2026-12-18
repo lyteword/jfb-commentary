@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 11"
+linkTitle: "11"
+description: "A. R. Fausset's commentary on Ezekiel 11: Prophecy of the Destruction of the Corrupt \"Princes of the People;\" Pelatiah Dies."
+author: "A. R. Fausset"
+weight: 12
+---
+
 # Ezekiel — Chapter 11
 
 [Eze 11:1-25](/bible/kjv/ezekiel/chapter-11). Prophecy of the Destruction of the Corrupt "Princes of the People;" Pelatiah Dies; Promise of Grace to the Believing Remnant; Departure of the Glory of God from the City; Ezekiel's Return to the Captives.

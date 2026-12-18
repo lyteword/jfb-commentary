@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 46"
+linkTitle: "46"
+description: "A. R. Fausset's commentary on Ezekiel 46: Continuation of the Ordinances for the Prince and for the People in Their Worship."
+author: "A. R. Fausset"
+weight: 47
+---
+
 # Ezekiel — Chapter 46
 
 [Eze 46:1-24](/bible/kjv/ezekiel/chapter-46). Continuation of the Ordinances for the Prince and for the People in Their Worship.

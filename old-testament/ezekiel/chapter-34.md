@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 34"
+linkTitle: "34"
+description: "A. R. Fausset's commentary on Ezekiel 34: Reproof of the False Shepherds; Promise of the True and Good Shepherd."
+author: "A. R. Fausset"
+weight: 35
+---
+
 # Ezekiel — Chapter 34
 
 [Eze 34:1-31](/bible/kjv/ezekiel/chapter-34). Reproof of the False Shepherds; Promise of the True and Good Shepherd.

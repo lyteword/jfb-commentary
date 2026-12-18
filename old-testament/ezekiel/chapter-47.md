@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 47"
+linkTitle: "47"
+description: "A. R. Fausset's commentary on Ezekiel 47: Vision of the Temple Waters. Borders and Division of The land."
+author: "A. R. Fausset"
+weight: 48
+---
+
 # Ezekiel — Chapter 47
 
 [Eze 47:1-23](/bible/kjv/ezekiel/chapter-47). Vision of the Temple Waters. Borders and Division of The land.

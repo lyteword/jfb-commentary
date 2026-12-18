@@ -1,3 +1,11 @@
+---
+title: "Ezekiel 40"
+linkTitle: "40"
+description: "A. R. Fausset's commentary on Ezekiel 40: The Remaining Chapters, the Fortieth through Forty-eighth, Give an Ideal Picture of the Restored Jewish Temple."
+author: "A. R. Fausset"
+weight: 41
+---
+
 # Ezekiel — Chapter 40
 
 [Eze 40:1-49](/bible/kjv/ezekiel/chapter-40). The Remaining Chapters, the Fortieth through Forty-eighth, Give an Ideal Picture of the Restored Jewish Temple.
