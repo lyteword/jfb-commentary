@@ -1,3 +1,11 @@
+---
+title: "Habakkuk 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Habakkuk 1: Habakkuk's Expostulation with Jehovah on Account of the Prevalence of Injustice: Jehovah Summons Attention."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Habakkuk — Chapter 1
 
 [Hab 1:1-17](/bible/kjv/habakkuk/chapter-1). Habakkuk's Expostulation with Jehovah on Account of the Prevalence of Injustice: Jehovah Summons Attention to His Purpose of Sending the Chaldeans as the Avengers. The Prophet Complains, that These Are Worse than Those on Whom Vengeance Was to Be Taken.
