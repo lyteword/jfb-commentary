@@ -1,3 +1,11 @@
+---
+title: "Judges 18"
+linkTitle: "18"
+description: "Robert Jamieson's commentary on Judges 18: The Danites Seek Out an Inheritance. They Win Laish. They Set Up Idolatry."
+author: "Robert Jamieson"
+weight: 18
+---
+
 # Judges — Chapter 18
 
 [Jud 18:1-26](/bible/kjv/judges/chapter-18). The Danites Seek Out an Inheritance.

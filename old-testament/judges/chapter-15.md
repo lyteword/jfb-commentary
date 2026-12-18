@@ -1,3 +1,11 @@
+---
+title: "Judges 15"
+linkTitle: "15"
+description: "Robert Jamieson's commentary on Judges 15: Samson Is Denied His Wife. He Burns the Philistines' Corn."
+author: "Robert Jamieson"
+weight: 15
+---
+
 # Judges — Chapter 15
 
 [Jud 15:1](/bible/kjv/judges/chapter-15), [2](/bible/kjv/judges/chapter-15). Samson Is Denied His Wife.

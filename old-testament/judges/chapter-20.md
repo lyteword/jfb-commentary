@@ -1,3 +1,11 @@
+---
+title: "Judges 20"
+linkTitle: "20"
+description: "Robert Jamieson's commentary on Judges 20: The Levite, in a General Assembly, Declares His Wrong. Their Decree. The Israelites Lose Forty Thousand."
+author: "Robert Jamieson"
+weight: 20
+---
+
 # Judges — Chapter 20
 
 [Jud 20:1-7](/bible/kjv/judges/chapter-20). The Levite, in a General Assembly, Declares His Wrong.

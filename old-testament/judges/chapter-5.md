@@ -1,3 +1,11 @@
+---
+title: "Judges 5"
+linkTitle: "5"
+description: "Robert Jamieson's commentary on Judges 5: Deborah and Barak's Song of Thanksgiving. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 5
+---
+
 # Judges — Chapter 5
 
 [Jud 5:1-31](/bible/kjv/judges/chapter-5). Deborah and Barak's Song of Thanksgiving.

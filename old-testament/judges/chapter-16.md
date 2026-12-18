@@ -1,3 +1,11 @@
+---
+title: "Judges 16"
+linkTitle: "16"
+description: "Robert Jamieson's commentary on Judges 16: Samson Carries Away the Gates of Gaza. Delilah Corrupted by the Philistines."
+author: "Robert Jamieson"
+weight: 16
+---
+
 # Judges — Chapter 16
 
 [Jud 16:1-3](/bible/kjv/judges/chapter-16). Samson Carries Away the Gates of Gaza.

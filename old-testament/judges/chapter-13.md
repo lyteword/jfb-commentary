@@ -1,3 +1,11 @@
+---
+title: "Judges 13"
+linkTitle: "13"
+description: "Robert Jamieson's commentary on Judges 13: Israel Serves the Philistines Forty Years. An Angel Appears to Manoah's Wife."
+author: "Robert Jamieson"
+weight: 13
+---
+
 # Judges — Chapter 13
 
 [Jud 13:1](/bible/kjv/judges/chapter-13). Israel Serves the Philistines Forty Years.

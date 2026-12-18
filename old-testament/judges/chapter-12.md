@@ -1,3 +1,11 @@
+---
+title: "Judges 12"
+linkTitle: "12"
+description: "Robert Jamieson's commentary on Judges 12: The Ephraimites Quarrelling with Jephthah. Discerned by the Word Sibboleth, Are Slain by the Gileadites."
+author: "Robert Jamieson"
+weight: 12
+---
+
 # Judges — Chapter 12
 
 [Jud 12:1-3](/bible/kjv/judges/chapter-12). The Ephraimites Quarrelling with Jephthah.

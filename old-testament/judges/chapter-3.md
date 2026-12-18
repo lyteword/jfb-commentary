@@ -1,3 +1,11 @@
+---
+title: "Judges 3"
+linkTitle: "3"
+description: "Robert Jamieson's commentary on Judges 3: Nations Left to Prove Israel. By Communion with These the Israelites Commit Idolatry."
+author: "Robert Jamieson"
+weight: 3
+---
+
 # Judges — Chapter 3
 
 [Jud 3:1-4](/bible/kjv/judges/chapter-3). Nations Left to Prove Israel.

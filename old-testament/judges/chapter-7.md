@@ -1,3 +1,11 @@
+---
+title: "Judges 7"
+linkTitle: "7"
+description: "Robert Jamieson's commentary on Judges 7: Gideon's Army. He Is Encouraged by the Dream and the Interpretation of the Barley Cake."
+author: "Robert Jamieson"
+weight: 7
+---
+
 # Judges — Chapter 7
 
 [Jud 7:1-8](/bible/kjv/judges/chapter-7). Gideon's Army.

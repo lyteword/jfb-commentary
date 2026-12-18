@@ -1,3 +1,11 @@
+---
+title: "Judges 21"
+linkTitle: "21"
+description: "Robert Jamieson's commentary on Judges 21: The People Bewail The Desolation of Israel. The Elders Consult How to Find Wives for Those That Were Left."
+author: "Robert Jamieson"
+weight: 21
+---
+
 # Judges — Chapter 21
 
 [Jud 21:1-15](/bible/kjv/judges/chapter-21). The People Bewail The Desolation of Israel.

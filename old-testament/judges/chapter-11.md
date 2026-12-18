@@ -1,3 +1,11 @@
+---
+title: "Judges 11"
+linkTitle: "11"
+description: "Robert Jamieson's commentary on Judges 11: Jephthah. The Gileadites Covenant with Jephthah. His Embassy to the King of Ammon."
+author: "Robert Jamieson"
+weight: 11
+---
+
 # Judges — Chapter 11
 
 [Jud 11:1-3](/bible/kjv/judges/chapter-11). Jephthah.
