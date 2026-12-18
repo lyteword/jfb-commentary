@@ -1,3 +1,11 @@
+---
+title: "Daniel 12"
+linkTitle: "12"
+description: "A. R. Fausset's commentary on Daniel 12: Conclusion of the Vision (Tenth through Twelfth Chapters) and Epilogue to the Book."
+author: "A. R. Fausset"
+weight: 13
+---
+
 # Daniel — Chapter 12
 
 [Da 12:1-13](/bible/kjv/daniel/chapter-12). Conclusion of the Vision (Tenth through Twelfth Chapters) and Epilogue to the Book.

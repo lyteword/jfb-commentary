@@ -1,3 +1,11 @@
+---
+title: "Daniel 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on Daniel 2: Nebuchadnezzar's Dream: Daniel's Interpretation of It, and Advancement."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # Daniel — Chapter 2
 
 [Da 2:1-49](/bible/kjv/daniel/chapter-2). Nebuchadnezzar's Dream: Daniel's Interpretation of It, and Advancement.

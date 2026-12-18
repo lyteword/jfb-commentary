@@ -1,3 +1,11 @@
+---
+title: "Daniel 10"
+linkTitle: "10"
+description: "A. R. Fausset's commentary on Daniel 10: Daniel Comforted by an Angelic Vision. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 11
+---
+
 # Daniel — Chapter 10
 
 [Da 10:1-21](/bible/kjv/daniel/chapter-10). Daniel Comforted by an Angelic Vision.

@@ -1,3 +1,11 @@
+---
+title: "Daniel 8"
+linkTitle: "8"
+description: "A. R. Fausset's commentary on Daniel 8: Vision of the Ram and He-Goat: The Twenty-three Hundred Days of the Sanctuary Being Trodden Down."
+author: "A. R. Fausset"
+weight: 9
+---
+
 # Daniel — Chapter 8
 
 [Da 8:1-27](/bible/kjv/daniel/chapter-8). Vision of the Ram and He-Goat: The Twenty-three Hundred Days of the Sanctuary Being Trodden Down.

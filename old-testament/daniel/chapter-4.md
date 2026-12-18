@@ -1,3 +1,11 @@
+---
+title: "Daniel 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on Daniel 4: Edict of Nebuchadnezzar Containing His Second Dream, Relating to Himself."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # Daniel — Chapter 4
 
 [Da 4:1-37](/bible/kjv/daniel/chapter-4). Edict of Nebuchadnezzar Containing His Second Dream, Relating to Himself.
