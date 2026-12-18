@@ -1,7 +1,13 @@
-# Nahum — Introduction
+---
+title: "Nahum — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Nahum examines the prophet's background, the date of his oracle against Nineveh, and the book's vivid poetic style."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Book of Nahum**  
-> *Commentary by A. R. Faussett*
+# Nahum — Introduction
 
 Nahum means "consolation" and "vengeance"; symbolizing the "consolation" in the book for God's people, and the "vengeance" coming on their enemies. In the first chapter the two themes alternate; but as the prophet advances, vengeance on the capital of the Assyrian foe is the predominant topic. He is called "the Elkoshite" ([Na 1:1](/bible/kjv/nahum/chapter-1)), from *Elkosh,* or Elkesi, a village of Galilee, pointed out to Jerome [*Preface in Nahum*] as a place of note among the Jews, having traces of ancient buildings. The name *Capernaum,* that is, "village of Nahum," seems to take its name from Nahum having resided in it, though born in Elkosh in the neighborhood. There is another Elkosh east of the Tigris, and north of Mosul, believed by Jewish pilgrims to be the birthplace and burial place of the prophet. But the book of Nahum in its allusions shows a particularity of acquaintance with Palestine ([Na 1:4](/bible/kjv/nahum/chapter-1)), and only a more general knowledge as to Nineveh ([Na 2:4-6](/bible/kjv/nahum/chapter-2); [3:2](/bible/kjv/nahum/chapter-3), [3](/bible/kjv/nahum/chapter-3)).
 

@@ -1,3 +1,11 @@
+---
+title: "Nahum 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Nahum 3: Repetition of Nineveh's Doom, with New Features; the Cause Is Her Tyranny, Rapine, and Cruelty: No-ammon's."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Nahum — Chapter 3
 
 [Na 3:1-19](/bible/kjv/nahum/chapter-3). Repetition of Nineveh's Doom, with New Features; the Cause Is Her Tyranny, Rapine, and Cruelty: No-ammon's Fortifications Did Not Save Her; It Is Vain, Therefore, for Nineveh to Think Her Defenses Will Secure Her against God's Sentence.
