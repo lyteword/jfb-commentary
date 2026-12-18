@@ -1,3 +1,11 @@
+---
+title: "Ezra 4"
+linkTitle: "4"
+description: "Robert Jamieson's commentary on Ezra 4: The Building Hindered. Letter to Artaxerxes. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 4
+---
+
 # Ezra — Chapter 4
 
 [Ezr 4:1-6](/bible/kjv/ezra/chapter-4). The Building Hindered.

@@ -1,3 +1,11 @@
+---
+title: "Ezra 3"
+linkTitle: "3"
+description: "Robert Jamieson's commentary on Ezra 3: The Altar Set Up. Offerings Renewed. The Foundation of the Temple Laid."
+author: "Robert Jamieson"
+weight: 3
+---
+
 # Ezra — Chapter 3
 
 [Ezr 3:1-13](/bible/kjv/ezra/chapter-3). The Altar Set Up.

@@ -1,3 +1,11 @@
+---
+title: "Ezra 1"
+linkTitle: "1"
+description: "Robert Jamieson's commentary on Ezra 1: Proclamation of Cyrus for Building the Temple. Cyrus Restores the Vessels."
+author: "Robert Jamieson"
+weight: 1
+---
+
 # Ezra — Chapter 1
 
 [Ezr 1:1-6](/bible/kjv/ezra/chapter-1). Proclamation of Cyrus for Building the Temple.

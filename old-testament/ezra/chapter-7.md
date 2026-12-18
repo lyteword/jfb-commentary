@@ -1,3 +1,11 @@
+---
+title: "Ezra 7"
+linkTitle: "7"
+description: "Robert Jamieson's commentary on Ezra 7: Ezra Goes Up to Jerusalem. Gracious Commission of Artaxerxes. Ezra Blesses God for This Favor."
+author: "Robert Jamieson"
+weight: 7
+---
+
 # Ezra — Chapter 7
 
 [Ezr 7:1-10](/bible/kjv/ezra/chapter-7). Ezra Goes Up to Jerusalem.

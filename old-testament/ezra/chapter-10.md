@@ -1,3 +1,11 @@
+---
+title: "Ezra 10"
+linkTitle: "10"
+description: "Robert Jamieson's commentary on Ezra 10: Ezra Reforms the Strange Marriages. Those That Had Taken Strange Wives."
+author: "Robert Jamieson"
+weight: 10
+---
+
 # Ezra — Chapter 10
 
 [Ezr 10:1-17](/bible/kjv/ezra/chapter-10). Ezra Reforms the Strange Marriages.

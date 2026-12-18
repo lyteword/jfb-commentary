@@ -1,3 +1,11 @@
+---
+title: "Ezra 2"
+linkTitle: "2"
+description: "Robert Jamieson's commentary on Ezra 2: Number of the People That Turned. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 2
+---
+
 # Ezra — Chapter 2
 
 [Ezr 2:1-70](/bible/kjv/ezra/chapter-2). Number of the People That Turned.
