@@ -1,3 +1,11 @@
+---
+title: "Genesis 11"
+linkTitle: "11"
+description: "Robert Jamieson's commentary on Genesis 11: Confusion of Tongues. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 11
+---
+
 # Genesis — Chapter 11
 
 [Ge 11:1-32](/bible/kjv/genesis/chapter-11). Confusion of Tongues.

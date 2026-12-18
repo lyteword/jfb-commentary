@@ -1,3 +1,11 @@
+---
+title: "Genesis 31"
+linkTitle: "31"
+description: "Robert Jamieson's commentary on Genesis 31: Envy of Laban and Sons. Laban Pursues Jacob—Their Covenant at Gilead."
+author: "Robert Jamieson"
+weight: 31
+---
+
 # Genesis — Chapter 31
 
 [Ge 31:1-21](/bible/kjv/genesis/chapter-31). Envy of Laban and Sons.

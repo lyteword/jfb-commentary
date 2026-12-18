@@ -1,3 +1,11 @@
+---
+title: "Genesis 25"
+linkTitle: "25"
+description: "Robert Jamieson's commentary on Genesis 25: Sons of Abraham. Death of Abraham. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 25
+---
+
 # Genesis — Chapter 25
 
 [Ge 25:1-6](/bible/kjv/genesis/chapter-25). Sons of Abraham.

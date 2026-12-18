@@ -1,3 +1,11 @@
+---
+title: "Genesis 36"
+linkTitle: "36"
+description: "Robert Jamieson's commentary on Genesis 36: Posterity of Esau. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 36
+---
+
 # Genesis — Chapter 36
 
 [Ge 36:1-43](/bible/kjv/genesis/chapter-36). Posterity of Esau.

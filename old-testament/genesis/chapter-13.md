@@ -1,3 +1,11 @@
+---
+title: "Genesis 13"
+linkTitle: "13"
+description: "Robert Jamieson's commentary on Genesis 13: Return from Egypt. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 13
+---
+
 # Genesis — Chapter 13
 
 [Ge 13:1-18](/bible/kjv/genesis/chapter-13). Return from Egypt.

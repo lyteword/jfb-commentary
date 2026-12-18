@@ -1,3 +1,11 @@
+---
+title: "Genesis 5"
+linkTitle: "5"
+description: "Robert Jamieson's commentary on Genesis 5: Genealogy of the Patriarchs. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 5
+---
+
 # Genesis — Chapter 5
 
 [Ge 5:1-32](/bible/kjv/genesis/chapter-5). Genealogy of the Patriarchs.

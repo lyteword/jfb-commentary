@@ -1,3 +1,11 @@
+---
+title: "Genesis 21"
+linkTitle: "21"
+description: "Robert Jamieson's commentary on Genesis 21: Birth of Isaac. Expulsion of Ishmael. Covenant."
+author: "Robert Jamieson"
+weight: 21
+---
+
 # Genesis — Chapter 21
 
 [Ge 21:1-13](/bible/kjv/genesis/chapter-21). Birth of Isaac.

@@ -1,3 +1,11 @@
+---
+title: "Genesis 18"
+linkTitle: "18"
+description: "Robert Jamieson's commentary on Genesis 18: Entertainment of Angels. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 18
+---
+
 # Genesis — Chapter 18
 
 [Ge 18:1-8](/bible/kjv/genesis/chapter-18). Entertainment of Angels.

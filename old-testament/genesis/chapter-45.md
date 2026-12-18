@@ -1,3 +1,11 @@
+---
+title: "Genesis 45"
+linkTitle: "45"
+description: "Robert Jamieson's commentary on Genesis 45: Joseph Making Himself Known. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 45
+---
+
 # Genesis — Chapter 45
 
 [Ge 45:1-28](/bible/kjv/genesis/chapter-45). Joseph Making Himself Known.

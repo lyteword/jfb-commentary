@@ -1,3 +1,11 @@
+---
+title: "Genesis 35"
+linkTitle: "35"
+description: "Robert Jamieson's commentary on Genesis 35: Removal to Bethel. Birth of Benjamin—Death of Rachel, etc. Death of Isaac."
+author: "Robert Jamieson"
+weight: 35
+---
+
 # Genesis — Chapter 35
 
 [Ge 35:1-15](/bible/kjv/genesis/chapter-35). Removal to Bethel.

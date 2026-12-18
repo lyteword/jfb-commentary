@@ -1,3 +1,11 @@
+---
+title: "Genesis 23"
+linkTitle: "23"
+description: "Robert Jamieson's commentary on Genesis 23: Age and Death of Sarah. Purchase of a Burying-Place."
+author: "Robert Jamieson"
+weight: 23
+---
+
 # Genesis — Chapter 23
 
 [Ge 23:1](/bible/kjv/genesis/chapter-23), [2](/bible/kjv/genesis/chapter-23). Age and Death of Sarah.

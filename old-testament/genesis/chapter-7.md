@@ -1,3 +1,11 @@
+---
+title: "Genesis 7"
+linkTitle: "7"
+description: "Robert Jamieson's commentary on Genesis 7: Entrance into the Ark. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 7
+---
+
 # Genesis — Chapter 7
 
 [Ge 7:1-24](/bible/kjv/genesis/chapter-7). Entrance into the Ark.

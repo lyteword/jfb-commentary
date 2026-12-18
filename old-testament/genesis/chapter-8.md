@@ -1,3 +1,11 @@
+---
+title: "Genesis 8"
+linkTitle: "8"
+description: "Robert Jamieson's commentary on Genesis 8: Assuaging of the Waters. Departure from the Ark."
+author: "Robert Jamieson"
+weight: 8
+---
+
 # Genesis — Chapter 8
 
 [Ge 8:1-14](/bible/kjv/genesis/chapter-8). Assuaging of the Waters.

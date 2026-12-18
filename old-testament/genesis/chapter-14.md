@@ -1,3 +1,11 @@
+---
+title: "Genesis 14"
+linkTitle: "14"
+description: "Robert Jamieson's commentary on Genesis 14: War. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 14
+---
+
 # Genesis — Chapter 14
 
 [Ge 14:1-24](/bible/kjv/genesis/chapter-14). War.

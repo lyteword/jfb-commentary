@@ -1,3 +1,11 @@
+---
+title: "Genesis 38"
+linkTitle: "38"
+description: "Robert Jamieson's commentary on Genesis 38: Judah and Family. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 38
+---
+
 # Genesis — Chapter 38
 
 [Ge 38:1-30](/bible/kjv/genesis/chapter-38). Judah and Family.

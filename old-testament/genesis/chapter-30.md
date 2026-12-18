@@ -1,3 +1,11 @@
+---
+title: "Genesis 30"
+linkTitle: "30"
+description: "Robert Jamieson's commentary on Genesis 30: Domestic Jealousies. Jacob's Covenant with Laban."
+author: "Robert Jamieson"
+weight: 30
+---
+
 # Genesis — Chapter 30
 
 [Ge 30:1-24](/bible/kjv/genesis/chapter-30). Domestic Jealousies.

@@ -1,3 +1,11 @@
+---
+title: "Genesis 20"
+linkTitle: "20"
+description: "Robert Jamieson's commentary on Genesis 20: Abraham's Denial of His Wife. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 20
+---
+
 # Genesis — Chapter 20
 
 [Ge 20:1-18](/bible/kjv/genesis/chapter-20). Abraham's Denial of His Wife.

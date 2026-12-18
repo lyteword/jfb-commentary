@@ -1,3 +1,11 @@
+---
+title: "Genesis 24"
+linkTitle: "24"
+description: "Robert Jamieson's commentary on Genesis 24: A Marriage Commission. The Journey. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 24
+---
+
 # Genesis — Chapter 24
 
 [Ge 24:1-9](/bible/kjv/genesis/chapter-24). A Marriage Commission.

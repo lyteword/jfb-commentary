@@ -1,3 +1,11 @@
+---
+title: "Genesis 28"
+linkTitle: "28"
+description: "Robert Jamieson's commentary on Genesis 28: Jacob's Departure. Jacob's Vow. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 28
+---
+
 # Genesis — Chapter 28
 
 [Ge 28:1-19](/bible/kjv/genesis/chapter-28). Jacob's Departure.

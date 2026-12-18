@@ -1,3 +1,11 @@
+---
+title: "Genesis 3"
+linkTitle: "3"
+description: "Robert Jamieson's commentary on Genesis 3: The Temptation. The Fall. The Examination. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 3
+---
+
 # Genesis — Chapter 3
 
 [Ge 3:1-5](/bible/kjv/genesis/chapter-3). The Temptation.

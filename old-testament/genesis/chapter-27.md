@@ -1,3 +1,11 @@
+---
+title: "Genesis 27"
+linkTitle: "27"
+description: "Robert Jamieson's commentary on Genesis 27: Infirmity of Isaac. The Blessing. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 27
+---
+
 # Genesis — Chapter 27
 
 [Ge 27:1-27](/bible/kjv/genesis/chapter-27). Infirmity of Isaac.

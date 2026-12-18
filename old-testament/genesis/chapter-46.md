@@ -1,3 +1,11 @@
+---
+title: "Genesis 46"
+linkTitle: "46"
+description: "Robert Jamieson's commentary on Genesis 46: Sacrifice at Beer-sheba. Immigration to Egypt. Arrival in Egypt."
+author: "Robert Jamieson"
+weight: 46
+---
+
 # Genesis — Chapter 46
 
 [Ge 46:1-4](/bible/kjv/genesis/chapter-46). Sacrifice at Beer-sheba.

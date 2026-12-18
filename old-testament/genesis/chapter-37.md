@@ -1,3 +1,11 @@
+---
+title: "Genesis 37"
+linkTitle: "37"
+description: "Robert Jamieson's commentary on Genesis 37: Parental Partiality. The Dreams of Joseph. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 37
+---
+
 # Genesis — Chapter 37
 
 [Ge 37:1-4](/bible/kjv/genesis/chapter-37). Parental Partiality.

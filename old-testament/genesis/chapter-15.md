@@ -1,3 +1,11 @@
+---
+title: "Genesis 15"
+linkTitle: "15"
+description: "Robert Jamieson's commentary on Genesis 15: Divine Encouragement. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 15
+---
+
 # Genesis — Chapter 15
 
 [Ge 15:1-21](/bible/kjv/genesis/chapter-15). Divine Encouragement.

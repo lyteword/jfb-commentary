@@ -1,3 +1,11 @@
+---
+title: "Genesis 50"
+linkTitle: "50"
+description: "Robert Jamieson's commentary on Genesis 50: Mourning for Jacob. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 50
+---
+
 # Genesis — Chapter 50
 
 [Ge 50:1-26](/bible/kjv/genesis/chapter-50). Mourning for Jacob.

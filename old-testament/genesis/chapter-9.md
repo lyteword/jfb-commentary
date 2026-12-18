@@ -1,3 +1,11 @@
+---
+title: "Genesis 9"
+linkTitle: "9"
+description: "Robert Jamieson's commentary on Genesis 9: Covenant. Rainbow. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 9
+---
+
 # Genesis — Chapter 9
 
 [Ge 9:1-7](/bible/kjv/genesis/chapter-9). Covenant.
