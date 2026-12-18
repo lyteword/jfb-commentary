@@ -1,7 +1,13 @@
-# Titus — Introduction
+---
+title: "Titus — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Titus examines its genuineness, the time and place of writing, Titus's mission in Crete, and church order."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Epistle of Paul to Titus**  
-> *Commentary by A. R. Faussett*
+# Titus — Introduction
 
 Genuineness.—Clement of Rome quotes it [*Epistle to the Corinthians,* 2]; Irenæus [*Against Heresies,* 3.3.4] refers to it as Paul's; Theophilus of Antioch [*To Autolychus,* 3.14], quotes it as Scripture. Compare Clement of Alexandria [*Miscellanies,* 1, p. 299]; Tertullian [*The Prescription against Heretics,* 6].
 

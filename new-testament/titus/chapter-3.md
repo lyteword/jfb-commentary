@@ -1,3 +1,11 @@
+---
+title: "Titus 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Titus 3: What Titus Is to Teach Concerning Christians' Behavior towards the World: How He Is to Treat Heretics: When and Where."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Titus — Chapter 3
 
 [Tit 3:1-15](/bible/kjv/titus/chapter-3). What Titus Is to Teach Concerning Christians' Behavior towards the World: How He Is to Treat Heretics: When and Where He Is to Meet Paul. Salutation. Conclusion.
