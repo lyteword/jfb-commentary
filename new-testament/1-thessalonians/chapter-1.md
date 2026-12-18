@@ -1,3 +1,11 @@
+---
+title: "1 Thessalonians 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on 1 Thessalonians 1: Address: Salutation: His Prayerful Thanksgiving for Their Faith, Hope, and Love."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # First Thessalonians — Chapter 1
 
 [1Th 1:1-10](/bible/kjv/1-thessalonians/chapter-1). Address: Salutation: His Prayerful Thanksgiving for Their Faith, Hope, and Love. Their First Reception of the Gospel, and Their Good Influence on All Around.

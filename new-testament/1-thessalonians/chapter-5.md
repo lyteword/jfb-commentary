@@ -1,3 +1,11 @@
+---
+title: "1 Thessalonians 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on 1 Thessalonians 5: The Suddenness of Christ's Coming a Motive for Watchfulness; Various Precepts: Prayer for Their Being Found."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # First Thessalonians — Chapter 5
 
 [1Th 5:1-28](/bible/kjv/1-thessalonians/chapter-5). The Suddenness of Christ's Coming a Motive for Watchfulness; Various Precepts: Prayer for Their Being Found Blameless, Body, Soul, and Spirit, at Christ's Coming: Conclusion.

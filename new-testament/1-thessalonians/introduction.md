@@ -1,7 +1,13 @@
-# First Thessalonians — Introduction
+---
+title: "1 Thessalonians — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to 1 Thessalonians covers its authenticity, Paul's ministry in Thessalonica, and his encouragement from Corinth."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The First Epistle of Paul the Apostle to the Thessalonians**  
-> *Commentary by A. R. Faussett*
+# First Thessalonians — Introduction
 
 The *authenticity* of this Epistle is attested by Irenæus [*Against Heresies,* 5.6.1], quoting [1Th 5:23](/bible/kjv/1-thessalonians/chapter-5); Clement of Alexandria [*The Instructor,* 1.88], quoting [1Th 2:7](/bible/kjv/1-thessalonians/chapter-2); Tertullian [*On the Resurrection of the Flesh,* 24], quoting [1Th 5:1](/bible/kjv/1-thessalonians/chapter-5); Caius in Eusebius' *Ecclesiastical History* [6.20]; Origen [*Against Celsus,* 3].
 

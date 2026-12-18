@@ -1,3 +1,11 @@
+---
+title: "1 Thessalonians 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on 1 Thessalonians 3: Proof of His Desire after Them in His Having Sent Timothy: His Joy at the Tidings Brought Back Concerning."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # First Thessalonians — Chapter 3
 
 [1Th 3:1-13](/bible/kjv/1-thessalonians/chapter-3). Proof of His Desire after Them in His Having Sent Timothy: His Joy at the Tidings Brought Back Concerning Their Faith and Charity: Prayers for Them.

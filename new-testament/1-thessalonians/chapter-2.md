@@ -1,3 +1,11 @@
+---
+title: "1 Thessalonians 2"
+linkTitle: "2"
+description: "A. R. Fausset's commentary on 1 Thessalonians 2: His Manner of Preaching, and Theirs of Receiving, the Gospel; His Desire to Have Revisited Them Frustrated."
+author: "A. R. Fausset"
+weight: 3
+---
+
 # First Thessalonians — Chapter 2
 
 [1Th 2:1-20](/bible/kjv/1-thessalonians/chapter-2). His Manner of Preaching, and Theirs of Receiving, the Gospel; His Desire to Have Revisited Them Frustrated by Satan.
