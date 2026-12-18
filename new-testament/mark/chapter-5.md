@@ -1,3 +1,11 @@
+---
+title: "Mark 5"
+linkTitle: "5"
+description: "David Brown's commentary on Mark 5: The Daughter of Jairus Raised to Life—The Woman with an Issue of Blood Healed. ( = Mt 9:18-26; Lu 8:41-56)."
+author: "David Brown"
+weight: 6
+---
+
 # Mark — Chapter 5
 
 *Glorious Cure of the Gadarene Demoniac* ([Mr 5:1-20](/bible/kjv/mark/chapter-5)).

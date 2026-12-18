@@ -1,3 +1,11 @@
+---
+title: "Mark 4"
+linkTitle: "4"
+description: "David Brown's commentary on Mark 4: Parable of the Sower—Reason for Teaching in Parables—Parables of the Seed Growing We Know Not How, and of the Mustard Seed."
+author: "David Brown"
+weight: 5
+---
+
 # Mark — Chapter 4
 
 [Mr 4:1-34](/bible/kjv/mark/chapter-4). Parable of the Sower—Reason for Teaching in Parables—Parables of the Seed Growing We Know Not How, and of the Mustard Seed. ( = [Mt 13:1-23](/bible/kjv/matthew/chapter-13), [31](/bible/kjv/matthew/chapter-13), [32](/bible/kjv/matthew/chapter-13); [Lu 8:4-18](/bible/kjv/luke/chapter-8)).

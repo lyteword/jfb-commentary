@@ -1,3 +1,11 @@
+---
+title: "Mark 11"
+linkTitle: "11"
+description: "David Brown's commentary on Mark 11: Christ's Triumphal Entry into Jerusalem, on the First Day of the Week. ( = Mt 21:1-9; Lu 19:29-40; Joh 12:12, 19)."
+author: "David Brown"
+weight: 12
+---
+
 # Mark — Chapter 11
 
 [Mr 11:1-11](/bible/kjv/mark/chapter-11). Christ's Triumphal Entry into Jerusalem, on the First Day of the Week. ( = [Mt 21:1-9](/bible/kjv/matthew/chapter-21); [Lu 19:29-40](/bible/kjv/luke/chapter-19); [Joh 12:12](/bible/kjv/john/chapter-12), [19](/bible/kjv/john/chapter-12)).

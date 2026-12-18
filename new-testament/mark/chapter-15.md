@@ -1,3 +1,11 @@
+---
+title: "Mark 15"
+linkTitle: "15"
+description: "David Brown's commentary on Mark 15: Jesus Is Brought before Pilate—At a Second Hearing, Pilate, after Seeking to Release Him, Delivers Him Up—After Being."
+author: "David Brown"
+weight: 16
+---
+
 # Mark — Chapter 15
 
 [Mr 15:1-20](/bible/kjv/mark/chapter-15). Jesus Is Brought before Pilate—At a Second Hearing, Pilate, after Seeking to Release Him, Delivers Him Up—After Being Cruelly Entreated, He Is Led Away to Be Crucified. ( = [Mt 26:1](/bible/kjv/matthew/chapter-26), [2](/bible/kjv/matthew/chapter-26), [11-31](/bible/kjv/matthew/chapter-26); [Lu 23:1-6](/bible/kjv/luke/chapter-23), [13-25](/bible/kjv/luke/chapter-23); [Joh 18:28-19:16](/bible/kjv/john/chapter-18)).

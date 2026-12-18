@@ -1,3 +1,11 @@
+---
+title: "Mark 8"
+linkTitle: "8"
+description: "David Brown's commentary on Mark 8: Four Thousand Miraculously Fed—A Sign from Heaven Sought and Refused—The Leaven of the Pharisees and Sadducees—A Blind Man."
+author: "David Brown"
+weight: 9
+---
+
 # Mark — Chapter 8
 
 [Mr 8:1-26](/bible/kjv/mark/chapter-8). Four Thousand Miraculously Fed—A Sign from Heaven Sought and Refused—The Leaven of the Pharisees and Sadducees—A Blind Man at Bethsaida Restored to Sight. ( = [Mt 15:32-16:12](/bible/kjv/matthew/chapter-15)).

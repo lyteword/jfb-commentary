@@ -1,3 +1,11 @@
+---
+title: "Mark 2"
+linkTitle: "2"
+description: "David Brown's commentary on Mark 2: Healing of a Paralytic. ( = Mt 9:1-8; Lu 5:17-26). Levi's (OR Matthew's) Call and Feast. ( = Mt 9:9-13; Lu 5:27-32)."
+author: "David Brown"
+weight: 3
+---
+
 # Mark — Chapter 2
 
 [Mr 2:1-12](/bible/kjv/mark/chapter-2). Healing of a Paralytic. ( = [Mt 9:1-8](/bible/kjv/matthew/chapter-9); [Lu 5:17-26](/bible/kjv/luke/chapter-5)).

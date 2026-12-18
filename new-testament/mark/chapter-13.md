@@ -1,3 +1,11 @@
+---
+title: "Mark 13"
+linkTitle: "13"
+description: "David Brown's commentary on Mark 13: Christ's Prophecy of the Destruction of Jerusalem, and Warnings Suggested by It to Prepare for His Second Coming."
+author: "David Brown"
+weight: 14
+---
+
 # Mark — Chapter 13
 
 [Mr 13:1-37](/bible/kjv/mark/chapter-13). Christ's Prophecy of the Destruction of Jerusalem, and Warnings Suggested by It to Prepare for His Second Coming. ( = [Mt 24:1-51](/bible/kjv/matthew/chapter-24); [Lu 21:5-36](/bible/kjv/luke/chapter-21)).

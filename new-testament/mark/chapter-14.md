@@ -1,3 +1,11 @@
+---
+title: "Mark 14"
+linkTitle: "14"
+description: "David Brown's commentary on Mark 14: The Conspiracy of the Jewish Authorities to Put Jesus to Death—The Supper and the Anointing at Bethany—Judas Agrees."
+author: "David Brown"
+weight: 15
+---
+
 # Mark — Chapter 14
 
 [Mr 14:1-11](/bible/kjv/mark/chapter-14). The Conspiracy of the Jewish Authorities to Put Jesus to Death—The Supper and the Anointing at Bethany—Judas Agrees with the Chief Priests to Betray His Lord. ( = [Mt 26:1-16](/bible/kjv/matthew/chapter-26); [Lu 22:1-6](/bible/kjv/luke/chapter-22); [Joh 12:1-11](/bible/kjv/john/chapter-12)).

@@ -1,3 +1,11 @@
+---
+title: "Mark 10"
+linkTitle: "10"
+description: "David Brown's commentary on Mark 10: Final Departure from Galilee—Divorce. ( = Mt 19:1-12; Lu 9:51)."
+author: "David Brown"
+weight: 11
+---
+
 # Mark — Chapter 10
 
 [Mr 10:1-12](/bible/kjv/mark/chapter-10). Final Departure from Galilee—Divorce. ( = [Mt 19:1-12](/bible/kjv/matthew/chapter-19); [Lu 9:51](/bible/kjv/luke/chapter-9)).
