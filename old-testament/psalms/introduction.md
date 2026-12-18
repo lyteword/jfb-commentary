@@ -1,7 +1,13 @@
-# Psalms — Introduction
+---
+title: "Psalms — Introduction"
+linkTitle: "Intro"
+description: "A. R. Fausset's introduction to Psalms explores the Hebrew title Tehilim, psalm inscriptions, musical directions, Davidic authorship, and fivefold division."
+author: "A. R. Fausset"
+weight: 1
+toc: true
+---
 
-> **The Book of Psalms**  
-> *Commentary by A. R. Faussett*
+# Psalms — Introduction
 
 The Hebrew title of this book is *Tehilim* ("praises" or "hymns"), for a leading feature in its contents is *praise,* though the word occurs in the title of only one Psalm (the hundred forty-fifth). The Greek title (in the Septuagint, a translation made two hundred years before Christ) is *psalmoi,* whence our word "Psalms." This corresponds to the Hebrew word *mizmoi* by which sixty-five Psalms are designated in their inscriptions, and which the Syriac, a language like the Hebrew, uses for the whole book. It means, as does also the Greek name, an ode, or song, whose singing is accompanied by an instrument, particularly the harp (compare [1Ch 16:4-8](/bible/kjv/1-chronicles/chapter-16); [2Ch 5:12](/bible/kjv/2-chronicles/chapter-5), [13](/bible/kjv/2-chronicles/chapter-5)). To some Psalms, the Hebrew word (*shir*) "a song," is prefixed. Paul seems to allude to all these terms in [Eph 5:19](/bible/kjv/ephesians/chapter-5), "singing … in *psalms, hymns,* and spiritual *songs.*"
 
