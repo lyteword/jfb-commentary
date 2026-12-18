@@ -1,3 +1,11 @@
+---
+title: "Numbers 22"
+linkTitle: "22"
+description: "Robert Jamieson's commentary on Numbers 22: Balak's First Message for Balaam Refused. The Journey."
+author: "Robert Jamieson"
+weight: 22
+---
+
 # Numbers — Chapter 22
 
 [Nu 22:1-20](/bible/kjv/numbers/chapter-22). Balak's First Message for Balaam Refused.

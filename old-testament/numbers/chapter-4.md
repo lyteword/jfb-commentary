@@ -1,3 +1,11 @@
+---
+title: "Numbers 4"
+linkTitle: "4"
+description: "Robert Jamieson's commentary on Numbers 4: Of the Levites' Service. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 4
+---
+
 # Numbers — Chapter 4
 
 [Nu 4:1-49](/bible/kjv/numbers/chapter-4). Of the Levites' Service.

@@ -1,3 +1,11 @@
+---
+title: "Numbers 16"
+linkTitle: "16"
+description: "Robert Jamieson's commentary on Numbers 16: The Rebellion of Korah. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 16
+---
+
 # Numbers — Chapter 16
 
 [Nu 16:1-30](/bible/kjv/numbers/chapter-16). The Rebellion of Korah.

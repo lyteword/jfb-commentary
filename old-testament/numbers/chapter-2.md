@@ -1,3 +1,11 @@
+---
+title: "Numbers 2"
+linkTitle: "2"
+description: "Robert Jamieson's commentary on Numbers 2: The Order of the Tribes in Their Tents. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 2
+---
+
 # Numbers — Chapter 2
 
 [Nu 2:1-34](/bible/kjv/numbers/chapter-2). The Order of the Tribes in Their Tents.

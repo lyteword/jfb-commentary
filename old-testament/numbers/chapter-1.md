@@ -1,3 +1,11 @@
+---
+title: "Numbers 1"
+linkTitle: "1"
+description: "Robert Jamieson's commentary on Numbers 1: Moses Numbering the Men of War. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 1
+---
+
 # Numbers — Chapter 1
 
 [Nu 1:1-54](/bible/kjv/numbers/chapter-1). Moses Numbering the Men of War.

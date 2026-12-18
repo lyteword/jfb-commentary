@@ -1,3 +1,11 @@
+---
+title: "Numbers 36"
+linkTitle: "36"
+description: "Robert Jamieson's commentary on Numbers 36: The Inconvenience of the Inheritance. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 36
+---
+
 # Numbers — Chapter 36
 
 [Nu 36:1-13](/bible/kjv/numbers/chapter-36). The Inconvenience of the Inheritance.

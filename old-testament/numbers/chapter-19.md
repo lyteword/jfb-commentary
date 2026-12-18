@@ -1,3 +1,11 @@
+---
+title: "Numbers 19"
+linkTitle: "19"
+description: "Robert Jamieson's commentary on Numbers 19: The Water of Separation. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 19
+---
+
 # Numbers — Chapter 19
 
 [Nu 19:1-22](/bible/kjv/numbers/chapter-19). The Water of Separation.

@@ -1,3 +1,11 @@
+---
+title: "Numbers 28"
+linkTitle: "28"
+description: "Robert Jamieson's commentary on Numbers 28: Offerings to Be Observed. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 28
+---
+
 # Numbers — Chapter 28
 
 [Nu 28:1-31](/bible/kjv/numbers/chapter-28). Offerings to Be Observed.

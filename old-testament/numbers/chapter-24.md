@@ -1,3 +1,11 @@
+---
+title: "Numbers 24"
+linkTitle: "24"
+description: "Robert Jamieson's commentary on Numbers 24: Balaam Foretells Israel's Happiness. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 24
+---
+
 # Numbers — Chapter 24
 
 [Nu 24:1-25](/bible/kjv/numbers/chapter-24). Balaam Foretells Israel's Happiness.

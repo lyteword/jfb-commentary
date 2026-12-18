@@ -1,3 +1,11 @@
+---
+title: "Numbers 21"
+linkTitle: "21"
+description: "Robert Jamieson's commentary on Numbers 21: Israel Attacked by the Canaanites. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 21
+---
+
 # Numbers — Chapter 21
 
 [Nu 21:1-35](/bible/kjv/numbers/chapter-21). Israel Attacked by the Canaanites.

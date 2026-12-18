@@ -1,3 +1,11 @@
+---
+title: "Numbers 3"
+linkTitle: "3"
+description: "Robert Jamieson's commentary on Numbers 3: The Levites' Service. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 3
+---
+
 # Numbers — Chapter 3
 
 [Nu 3:1-51](/bible/kjv/numbers/chapter-3). The Levites' Service.

@@ -1,3 +1,11 @@
+---
+title: "Numbers 14"
+linkTitle: "14"
+description: "Robert Jamieson's commentary on Numbers 14: The People Murmur at the Spies' Report. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 14
+---
+
 # Numbers — Chapter 14
 
 [Nu 14:1-45](/bible/kjv/numbers/chapter-14). The People Murmur at the Spies' Report.

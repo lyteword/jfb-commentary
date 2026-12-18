@@ -1,3 +1,11 @@
+---
+title: "Numbers 5"
+linkTitle: "5"
+description: "Robert Jamieson's commentary on Numbers 5: The Unclean to Be Removed out of the Camp. Restitution Enjoined. The Trial of Jealousy."
+author: "Robert Jamieson"
+weight: 5
+---
+
 # Numbers — Chapter 5
 
 [Nu 5:1-4](/bible/kjv/numbers/chapter-5). The Unclean to Be Removed out of the Camp.

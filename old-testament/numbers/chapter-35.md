@@ -1,3 +1,11 @@
+---
+title: "Numbers 35"
+linkTitle: "35"
+description: "Robert Jamieson's commentary on Numbers 35: Eight and Forty Cities Given to the Levites. Cities of Refuge. The Blood Avenger."
+author: "Robert Jamieson"
+weight: 35
+---
+
 # Numbers — Chapter 35
 
 [Nu 35:1-5](/bible/kjv/numbers/chapter-35). Eight and Forty Cities Given to the Levites.

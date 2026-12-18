@@ -1,3 +1,11 @@
+---
+title: "Numbers 26"
+linkTitle: "26"
+description: "Robert Jamieson's commentary on Numbers 26: Israel Numbered. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 26
+---
+
 # Numbers — Chapter 26
 
 [Nu 26:1-51](/bible/kjv/numbers/chapter-26). Israel Numbered.

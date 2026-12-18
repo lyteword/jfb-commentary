@@ -1,3 +1,11 @@
+---
+title: "Numbers 29"
+linkTitle: "29"
+description: "Robert Jamieson's commentary on Numbers 29: The Offering at the Feast of Trumpets. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 29
+---
+
 # Numbers — Chapter 29
 
 [Nu 29:1-40](/bible/kjv/numbers/chapter-29). The Offering at the Feast of Trumpets.

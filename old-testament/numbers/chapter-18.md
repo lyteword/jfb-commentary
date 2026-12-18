@@ -1,3 +1,11 @@
+---
+title: "Numbers 18"
+linkTitle: "18"
+description: "Robert Jamieson's commentary on Numbers 18: The Charge of the Priests and Levites. The Priests' Portion. The Levites' Portion."
+author: "Robert Jamieson"
+weight: 18
+---
+
 # Numbers — Chapter 18
 
 [Nu 18:1-7](/bible/kjv/numbers/chapter-18). The Charge of the Priests and Levites.

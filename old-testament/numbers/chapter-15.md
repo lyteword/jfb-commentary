@@ -1,3 +1,11 @@
+---
+title: "Numbers 15"
+linkTitle: "15"
+description: "Robert Jamieson's commentary on Numbers 15: The Law of Sundry Offerings. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 15
+---
+
 # Numbers — Chapter 15
 
 [Nu 15:1-41](/bible/kjv/numbers/chapter-15). The Law of Sundry Offerings.

@@ -1,3 +1,11 @@
+---
+title: "Numbers 25"
+linkTitle: "25"
+description: "Robert Jamieson's commentary on Numbers 25: The Israelites' Whoredom and Idolatry with Moab."
+author: "Robert Jamieson"
+weight: 25
+---
+
 # Numbers — Chapter 25
 
 [Nu 25:1-18](/bible/kjv/numbers/chapter-25). The Israelites' Whoredom and Idolatry with Moab.

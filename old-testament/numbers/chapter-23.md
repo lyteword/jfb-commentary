@@ -1,3 +1,11 @@
+---
+title: "Numbers 23"
+linkTitle: "23"
+description: "Robert Jamieson's commentary on Numbers 23: Balak's Sacrifices. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 23
+---
+
 # Numbers — Chapter 23
 
 [Nu 23:1-30](/bible/kjv/numbers/chapter-23). Balak's Sacrifices.
