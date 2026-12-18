@@ -1,3 +1,11 @@
+---
+title: "1 John 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on 1 John 1: The Writer's Authority as an Eyewitness to the Gospel Facts, Having Seen, Heard, and Handled Him."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # First John — Chapter 1
 
 [1Jo 1:1-10](/bible/kjv/1-john/chapter-1). The Writer's Authority as an Eyewitness to the Gospel Facts, Having Seen, Heard, and Handled Him Who Was from the Beginning: His Object in Writing: His Message. If We Would Have Fellowship with Him, We Must Walk in Light, as He Is Light.

@@ -1,3 +1,11 @@
+---
+title: "1 John 4"
+linkTitle: "4"
+description: "A. R. Fausset's commentary on 1 John 4: Tests of False Prophets. Love, the Test of Birth from God, and the Necessary Fruit of Knowing His Great Love in Christ."
+author: "A. R. Fausset"
+weight: 5
+---
+
 # First John — Chapter 4
 
 [1Jo 4:1-21](/bible/kjv/1-john/chapter-4). Tests of False Prophets. Love, the Test of Birth from God, and the Necessary Fruit of Knowing His Great Love in Christ to Us.

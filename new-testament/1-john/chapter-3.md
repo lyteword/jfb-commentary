@@ -1,3 +1,11 @@
+---
+title: "1 John 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on 1 John 3: Distinguishing Marks of the Children of God and the Children of the Devil."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # First John — Chapter 3
 
 [1Jo 3:1-24](/bible/kjv/1-john/chapter-3). Distinguishing Marks of the Children of God and the Children of the Devil. Brotherly Love the Essence of True Righteousness.
