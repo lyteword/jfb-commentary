@@ -1,3 +1,11 @@
+---
+title: "Leviticus 19"
+linkTitle: "19"
+description: "Robert Jamieson's commentary on Leviticus 19: A Repetition of Sundry Laws. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 19
+---
+
 # Leviticus — Chapter 19
 
 [Le 19:1-37](/bible/kjv/leviticus/chapter-19). A Repetition of Sundry Laws.

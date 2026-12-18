@@ -1,3 +1,11 @@
+---
+title: "Leviticus 7"
+linkTitle: "7"
+description: "Robert Jamieson's commentary on Leviticus 7: The Law of the Trespass Offering. The Priests' Portion."
+author: "Robert Jamieson"
+weight: 7
+---
+
 # Leviticus — Chapter 7
 
 [Le 7:1-27](/bible/kjv/leviticus/chapter-7). The Law of the Trespass Offering.

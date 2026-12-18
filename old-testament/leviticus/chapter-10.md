@@ -1,3 +1,11 @@
+---
+title: "Leviticus 10"
+linkTitle: "10"
+description: "Robert Jamieson's commentary on Leviticus 10: Nadab and Abihu Burnt. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 10
+---
+
 # Leviticus — Chapter 10
 
 [Le 10:1-20](/bible/kjv/leviticus/chapter-10). Nadab and Abihu Burnt.

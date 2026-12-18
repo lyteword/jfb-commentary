@@ -1,3 +1,11 @@
+---
+title: "Leviticus 9"
+linkTitle: "9"
+description: "Robert Jamieson's commentary on Leviticus 9: The Priests' Entry into Office. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 9
+---
+
 # Leviticus — Chapter 9
 
 [Le 9:1-24](/bible/kjv/leviticus/chapter-9). The Priests' Entry into Office.

@@ -1,3 +1,11 @@
+---
+title: "Leviticus 2"
+linkTitle: "2"
+description: "Robert Jamieson's commentary on Leviticus 2: The Meat Offerings. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 2
+---
+
 # Leviticus — Chapter 2
 
 [Le 2:1-16](/bible/kjv/leviticus/chapter-2). The Meat Offerings.

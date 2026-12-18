@@ -1,3 +1,11 @@
+---
+title: "Leviticus 12"
+linkTitle: "12"
+description: "Robert Jamieson's commentary on Leviticus 12: Woman's Uncleanness by Childbirth. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 12
+---
+
 # Leviticus — Chapter 12
 
 [Le 12:1-8](/bible/kjv/leviticus/chapter-12). Woman's Uncleanness by Childbirth.

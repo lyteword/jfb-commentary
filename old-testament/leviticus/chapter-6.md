@@ -1,3 +1,11 @@
+---
+title: "Leviticus 6"
+linkTitle: "6"
+description: "Robert Jamieson's commentary on Leviticus 6: Trespass Offering for Sins Done Wittingly. The Law of the Burnt Offering. The Law of the Meat Offering."
+author: "Robert Jamieson"
+weight: 6
+---
+
 # Leviticus — Chapter 6
 
 [Le 6:1-7](/bible/kjv/leviticus/chapter-6). Trespass Offering for Sins Done Wittingly.

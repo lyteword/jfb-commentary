@@ -1,3 +1,11 @@
+---
+title: "Leviticus 21"
+linkTitle: "21"
+description: "Robert Jamieson's commentary on Leviticus 21: Of the Priests' Mourning. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 21
+---
+
 # Leviticus — Chapter 21
 
 [Le 21:1-24](/bible/kjv/leviticus/chapter-21). Of the Priests' Mourning.

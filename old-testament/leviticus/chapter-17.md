@@ -1,3 +1,11 @@
+---
+title: "Leviticus 17"
+linkTitle: "17"
+description: "Robert Jamieson's commentary on Leviticus 17: Blood of Beasts Must Be Offered at the Tabernacle Door."
+author: "Robert Jamieson"
+weight: 17
+---
+
 # Leviticus — Chapter 17
 
 [Le 17:1-16](/bible/kjv/leviticus/chapter-17). Blood of Beasts Must Be Offered at the Tabernacle Door.

@@ -1,3 +1,11 @@
+---
+title: "Leviticus 13"
+linkTitle: "13"
+description: "Robert Jamieson's commentary on Leviticus 13: The Laws and Tokens in Discerning Leprosy. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 13
+---
+
 # Leviticus — Chapter 13
 
 [Le 13:1-59](/bible/kjv/leviticus/chapter-13). The Laws and Tokens in Discerning Leprosy.

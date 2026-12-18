@@ -1,3 +1,11 @@
+---
+title: "Leviticus 11"
+linkTitle: "11"
+description: "Robert Jamieson's commentary on Leviticus 11: Beasts That May and May Not Be Eaten. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 11
+---
+
 # Leviticus — Chapter 11
 
 [Le 11:1-47](/bible/kjv/leviticus/chapter-11). Beasts That May and May Not Be Eaten.

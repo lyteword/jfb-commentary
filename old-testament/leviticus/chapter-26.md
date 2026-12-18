@@ -1,3 +1,11 @@
+---
+title: "Leviticus 26"
+linkTitle: "26"
+description: "Robert Jamieson's commentary on Leviticus 26: Of Idolatry. A Blessing to the Obedient. A Curse to the Disobedient."
+author: "Robert Jamieson"
+weight: 26
+---
+
 # Leviticus — Chapter 26
 
 [Le 26:1](/bible/kjv/leviticus/chapter-26), [2](/bible/kjv/leviticus/chapter-26). Of Idolatry.

@@ -1,3 +1,11 @@
+---
+title: "Leviticus 20"
+linkTitle: "20"
+description: "Robert Jamieson's commentary on Leviticus 20: Giving One's Seed to Molech. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 20
+---
+
 # Leviticus — Chapter 20
 
 [Le 20:1-27](/bible/kjv/leviticus/chapter-20). Giving One's Seed to Molech.

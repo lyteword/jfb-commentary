@@ -1,3 +1,11 @@
+---
+title: "Leviticus 1"
+linkTitle: "1"
+description: "Robert Jamieson's commentary on Leviticus 1: Burnt Offerings of the Herd. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 1
+---
+
 # Leviticus — Chapter 1
 
 [Le 1:1-17](/bible/kjv/leviticus/chapter-1). Burnt Offerings of the Herd.

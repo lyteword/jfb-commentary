@@ -1,3 +1,11 @@
+---
+title: "Leviticus 15"
+linkTitle: "15"
+description: "Robert Jamieson's commentary on Leviticus 15: Uncleanness of Men. Uncleanness of Women. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "Robert Jamieson"
+weight: 15
+---
+
 # Leviticus — Chapter 15
 
 [Le 15:1-18](/bible/kjv/leviticus/chapter-15). Uncleanness of Men.
