@@ -1,3 +1,11 @@
+---
+title: "Zechariah 3"
+linkTitle: "3"
+description: "A. R. Fausset's commentary on Zechariah 3: Fourth Vision. Joshua the high priest before the angel of Jehovah."
+author: "A. R. Fausset"
+weight: 4
+---
+
 # Zechariah — Chapter 3
 
 [Zec 3:1-10](/bible/kjv/zechariah/chapter-3). Fourth Vision. *Joshua the high priest before the angel of Jehovah; accused by Satan, but justified by Jehovah through Messiah the coming Branch.*

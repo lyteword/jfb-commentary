@@ -1,3 +1,11 @@
+---
+title: "Zechariah 13"
+linkTitle: "13"
+description: "A. R. Fausset's commentary on Zechariah 13: Cleansing of the Jews from Sin; Abolition of Idolatry; the Shepherd Smitten."
+author: "A. R. Fausset"
+weight: 14
+---
+
 # Zechariah — Chapter 13
 
 [Zec 13:1-9](/bible/kjv/zechariah/chapter-13). Cleansing of the Jews from Sin; Abolition of Idolatry; the Shepherd Smitten; the People of the Land Cut Off, except a Third Part Refined by Trials.

@@ -1,3 +1,11 @@
+---
+title: "Zechariah 11"
+linkTitle: "11"
+description: "A. R. Fausset's commentary on Zechariah 11: Destruction of the Second Temple and Jewish Polity for the Rejection of Messiah."
+author: "A. R. Fausset"
+weight: 12
+---
+
 # Zechariah — Chapter 11
 
 [Zec 11:1-17](/bible/kjv/zechariah/chapter-11). Destruction of the Second Temple and Jewish Polity for the Rejection of Messiah.

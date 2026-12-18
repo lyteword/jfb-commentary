@@ -1,3 +1,11 @@
+---
+title: "Zechariah 7"
+linkTitle: "7"
+description: "A. R. Fausset's commentary on Zechariah 7: 2. Didactic Part, Seventh and Eighth chapters. Obedience, Rather than Fasting, Enjoined: Its Reward."
+author: "A. R. Fausset"
+weight: 8
+---
+
 # Zechariah — Chapter 7
 
 [Zec 7:1-14](/bible/kjv/zechariah/chapter-7). 2. Didactic Part, Seventh and Eighth chapters. Obedience, Rather than Fasting, Enjoined: Its Reward.

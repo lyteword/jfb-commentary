@@ -1,3 +1,11 @@
+---
+title: "Zechariah 8"
+linkTitle: "8"
+description: "A. R. Fausset's commentary on Zechariah 8: Continuation of the Subject in the Seventh Chapter. After urging them to obedience by the fate of their fathers, he."
+author: "A. R. Fausset"
+weight: 9
+---
+
 # Zechariah — Chapter 8
 
 [Zec 8:1-23](/bible/kjv/zechariah/chapter-8). Continuation of the Subject in the Seventh Chapter. *After urging them to obedience by the fate of their fathers, he urges them to it by promises of coming prosperity.*
