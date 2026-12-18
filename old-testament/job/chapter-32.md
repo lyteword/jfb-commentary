@@ -1,3 +1,11 @@
+---
+title: "Job 32"
+linkTitle: "32"
+description: "A. R. Fausset's commentary on Job 32: Speech of Elihu. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 33
+---
+
 # Job — Chapter 32
 
 [Job 32:1-37:24](/bible/kjv/job/chapter-32). Speech of Elihu.

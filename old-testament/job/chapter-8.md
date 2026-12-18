@@ -1,3 +1,11 @@
+---
+title: "Job 8"
+linkTitle: "8"
+description: "A. R. Fausset's commentary on Job 8: The Address of Bildad. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 9
+---
+
 # Job — Chapter 8
 
 ## First Series—First Speech of Bildad, More Severe

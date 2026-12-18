@@ -1,3 +1,11 @@
+---
+title: "Job 15"
+linkTitle: "15"
+description: "A. R. Fausset's commentary on Job 15: Second Speech of Eliphaz. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 16
+---
+
 # Job — Chapter 15
 
 ## Second Series

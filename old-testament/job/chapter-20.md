@@ -1,3 +1,11 @@
+---
+title: "Job 20"
+linkTitle: "20"
+description: "A. R. Fausset's commentary on Job 20: Reply of Zophar. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 21
+---
+
 # Job — Chapter 20
 
 ## Second Series

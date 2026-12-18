@@ -1,3 +1,11 @@
+---
+title: "Job 5"
+linkTitle: "5"
+description: "A. R. Fausset's commentary on Job 5: Eliphaz' Conclusion from the Vision. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 6
+---
+
 # Job — Chapter 5
 
 [Job 5:1-27](/bible/kjv/job/chapter-5). Eliphaz' Conclusion from the Vision.

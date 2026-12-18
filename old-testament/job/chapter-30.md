@@ -1,3 +1,11 @@
+---
+title: "Job 30"
+linkTitle: "30"
+description: "A. R. Fausset's commentary on Job 30: younger—not the three friends (Job 15:10; 32:4, 6, 7). A general description: Job 30:1-8, the lowness of the persons."
+author: "A. R. Fausset"
+weight: 31
+---
+
 # Job — Chapter 30
 
 [Job 30:1-31](/bible/kjv/job/chapter-30).

@@ -1,3 +1,11 @@
+---
+title: "Job 11"
+linkTitle: "11"
+description: "A. R. Fausset's commentary on Job 11: First Speech of Zophar. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 12
+---
+
 # Job — Chapter 11
 
 ## First Series

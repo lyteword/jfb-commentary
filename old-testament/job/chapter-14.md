@@ -1,3 +1,11 @@
+---
+title: "Job 14"
+linkTitle: "14"
+description: "A. R. Fausset's commentary on Job 14: Job Passes from His Own to the Common Misery of Mankind."
+author: "A. R. Fausset"
+weight: 15
+---
+
 # Job — Chapter 14
 
 [Job 14:1-22](/bible/kjv/job/chapter-14). Job Passes from His Own to the Common Misery of Mankind.

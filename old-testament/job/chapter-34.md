@@ -1,3 +1,11 @@
+---
+title: "Job 34"
+linkTitle: "34"
+description: "A. R. Fausset's commentary on Job 34: answered—proceeded. This chapter is addressed also to the \"friends\" as the thirty-third chapter to Job alone."
+author: "A. R. Fausset"
+weight: 35
+---
+
 # Job — Chapter 34
 
 [Job 34:1-37](/bible/kjv/job/chapter-34).

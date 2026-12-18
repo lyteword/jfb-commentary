@@ -1,3 +1,11 @@
+---
+title: "Job 9"
+linkTitle: "9"
+description: "A. R. Fausset's commentary on Job 9: Reply of Job to Bildad. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 10
+---
+
 # Job — Chapter 9
 
 ## First Series

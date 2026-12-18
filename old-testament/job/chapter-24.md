@@ -1,3 +1,11 @@
+---
+title: "Job 24"
+linkTitle: "24"
+description: "A. R. Fausset's commentary on Job 24: Why is it that, seeing that the times of punishment (Eze 30:3; \"time\" in the same sense) are not hidden."
+author: "A. R. Fausset"
+weight: 25
+---
+
 # Job — Chapter 24
 
 [Job 24:1-25](/bible/kjv/job/chapter-24).

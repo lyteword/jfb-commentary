@@ -1,3 +1,11 @@
+---
+title: "Job 12"
+linkTitle: "12"
+description: "A. R. Fausset's commentary on Job 12: Job's Reply to Zophar. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 13
+---
+
 # Job — Chapter 12
 
 ## First Series

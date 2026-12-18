@@ -1,3 +1,11 @@
+---
+title: "Job 27"
+linkTitle: "27"
+description: "A. R. Fausset's commentary on Job 27: It was now Zophar's turn to speak. But as he and the other two were silent, virtually admitting defeat, after a pause."
+author: "A. R. Fausset"
+weight: 28
+---
+
 # Job — Chapter 27
 
 [Job 27:1-23](/bible/kjv/job/chapter-27).

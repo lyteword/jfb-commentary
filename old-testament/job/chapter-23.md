@@ -1,3 +1,11 @@
+---
+title: "Job 23"
+linkTitle: "23"
+description: "A. R. Fausset's commentary on Job 23: Job's Answer. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 24
+---
+
 # Job — Chapter 23
 
 ## Third Series

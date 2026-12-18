@@ -1,3 +1,11 @@
+---
+title: "Job 1"
+linkTitle: "1"
+description: "A. R. Fausset's commentary on Job 1: The Holiness of Job, His Wealth, etc. Satan, Appearing before God, Falsely Accuses Job."
+author: "A. R. Fausset"
+weight: 2
+---
+
 # Job — Chapter 1
 
 ## Part One—Prologue or Historical Introduction in Prose—([Job 1:1-2:13](/bible/kjv/job/chapter-1))

@@ -1,3 +1,11 @@
+---
+title: "Job 6"
+linkTitle: "6"
+description: "A. R. Fausset's commentary on Job 6: Reply of Job to Eliphaz. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "A. R. Fausset"
+weight: 7
+---
+
 # Job — Chapter 6
 
 ## First Series Continued
