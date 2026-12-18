@@ -1,3 +1,11 @@
+---
+title: "Acts 17"
+linkTitle: "17"
+description: "David Brown's commentary on Acts 17: At Thessalonica the Success of Paul's Preaching Endangering His Life, He Is Despatched by Night to Berea, Where."
+author: "David Brown"
+weight: 18
+---
+
 # Acts — Chapter 17
 
 [Ac 17:1-15](/bible/kjv/acts/chapter-17). At Thessalonica the Success of Paul's Preaching Endangering His Life, He Is Despatched by Night to Berea, Where His Message Meets with Enlightened Acceptance—A Hostile Movement from Thessalonica Occasions His Sudden Departure from Berea—He Arrives at Athens.

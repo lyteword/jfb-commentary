@@ -1,3 +1,11 @@
+---
+title: "Acts 19"
+linkTitle: "19"
+description: "David Brown's commentary on Acts 19: Signal Success of Paul at Ephesus. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 20
+---
+
 # Acts — Chapter 19
 
 [Ac 19:1-41](/bible/kjv/acts/chapter-19). Signal Success of Paul at Ephesus.

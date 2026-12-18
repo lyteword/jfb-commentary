@@ -1,7 +1,13 @@
-# Acts — Introduction
+---
+title: "Acts — Introduction"
+linkTitle: "Intro"
+description: "David Brown's introduction to Acts examines Luke's authorship, canonical authority, historical accuracy, and the Spirit-led expansion of the church."
+author: "David Brown"
+weight: 1
+toc: true
+---
 
-> **The Acts of the Apostles**  
-> *Commentary by David Brown*
+# Acts — Introduction
 
 This book is to the Gospels what the fruit is to the tree that bears it. In the Gospels we see the corn of wheat falling into the ground and dying: in the Acts we see it bringing forth much fruit ([Joh 12:24](/bible/kjv/john/chapter-12)). There we see Christ purchasing the Church with His own blood: here we see the Church, so purchased, rising into actual existence; first among the Jews of Palestine, and next among the surrounding Gentiles, until it gains a footing in the great capital of the ancient world—sweeping majestically from Jerusalem to Rome. Nor is this book of less value as an Introduction to the Epistles which follow it, than as a Sequel to the Gospels which precede it. For without this history the Epistles of the New Testament—presupposing, as they do, the historical circumstances of the parties addressed, and deriving from these so much of their freshness, point, and force—would in no respect be what they now are, and would in a number of places be scarcely intelligible.
 

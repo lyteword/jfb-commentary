@@ -1,3 +1,11 @@
+---
+title: "Acts 15"
+linkTitle: "15"
+description: "David Brown's commentary on Acts 15: Council at Jerusalem to Decide on the Necessity of Circumcision for the Gentile Converts."
+author: "David Brown"
+weight: 16
+---
+
 # Acts — Chapter 15
 
 [Ac 15:1-35](/bible/kjv/acts/chapter-15). Council at Jerusalem to Decide on the Necessity of Circumcision for the Gentile Converts.

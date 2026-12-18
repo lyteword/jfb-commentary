@@ -1,3 +1,11 @@
+---
+title: "Acts 26"
+linkTitle: "26"
+description: "David Brown's commentary on Acts 26: Paul's Defense of Himself before King Agrippa, Who Pronounces Him Innocent, but Concludes That the Appeal to Cæsar Must."
+author: "David Brown"
+weight: 27
+---
+
 # Acts — Chapter 26
 
 [Ac 26:1-32](/bible/kjv/acts/chapter-26). Paul's Defense of Himself before King Agrippa, Who Pronounces Him Innocent, but Concludes That the Appeal to Cæsar Must Be Carried Out.

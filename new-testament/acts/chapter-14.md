@@ -1,3 +1,11 @@
+---
+title: "Acts 14"
+linkTitle: "14"
+description: "David Brown's commentary on Acts 14: Meeting with Similar Success and Similar Opposition at Iconium, Paul and Barnabas Flee for Their Lives to Lystra."
+author: "David Brown"
+weight: 15
+---
+
 # Acts — Chapter 14
 
 [Ac 14:1-7](/bible/kjv/acts/chapter-14). Meeting with Similar Success and Similar Opposition at Iconium, Paul and Barnabas Flee for Their Lives to Lystra and Derbe, and Preach There.

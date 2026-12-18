@@ -1,3 +1,11 @@
+---
+title: "Acts 1"
+linkTitle: "1"
+description: "David Brown's commentary on Acts 1: Introduction—Last Days of Our Lord upon Earth—His Ascension."
+author: "David Brown"
+weight: 2
+---
+
 # Acts — Chapter 1
 
 [Ac 1:1-11](/bible/kjv/acts/chapter-1). Introduction—Last Days of Our Lord upon Earth—His Ascension.

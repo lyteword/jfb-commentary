@@ -1,3 +1,11 @@
+---
+title: "Acts 18"
+linkTitle: "18"
+description: "David Brown's commentary on Acts 18: Paul's Arrival and Labors at Corinth, Where He Is Rejoined by Silas and Timothy, and, under Divine Encouragement, Makes."
+author: "David Brown"
+weight: 19
+---
+
 # Acts — Chapter 18
 
 [Ac 18:1-22](/bible/kjv/acts/chapter-18). Paul's Arrival and Labors at Corinth, Where He Is Rejoined by Silas and Timothy, and, under Divine Encouragement, Makes a Long Stay—At Length, Retracing His Steps, by Ephesus, Cæsarea, and Jerusalem, He Returns for the Last Time to Antioch, Thus Completing His Second Missionary Journey.

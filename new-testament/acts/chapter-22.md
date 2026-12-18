@@ -1,3 +1,11 @@
+---
+title: "Acts 22"
+linkTitle: "22"
+description: "David Brown's commentary on Acts 22: Paul's Defense from the Stairs of the Fortress—The Rage of the Audience Bursting Forth, the Commandant Has Him Brought."
+author: "David Brown"
+weight: 23
+---
+
 # Acts — Chapter 22
 
 [Ac 22:1-30](/bible/kjv/acts/chapter-22). Paul's Defense from the Stairs of the Fortress—The Rage of the Audience Bursting Forth, the Commandant Has Him Brought into the Fort to Be Examined by Scourging, but Learning that He Is a Roman, He Orders His Release and Commands the Sanhedrin to Try Him.

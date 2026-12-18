@@ -1,3 +1,11 @@
+---
+title: "Acts 5"
+linkTitle: "5"
+description: "David Brown's commentary on Acts 5: Ananias and Sapphira. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 6
+---
+
 # Acts — Chapter 5
 
 [Ac 5:1-11](/bible/kjv/acts/chapter-5). Ananias and Sapphira.

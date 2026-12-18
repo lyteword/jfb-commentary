@@ -1,3 +1,11 @@
+---
+title: "Acts 13"
+linkTitle: "13"
+description: "David Brown's commentary on Acts 13: Barnabas and Saul, Divinely Called to Labor among the Gentiles, Are Set Apart and Sent Forth by the Church at Antioch."
+author: "David Brown"
+weight: 14
+---
+
 # Acts — Chapter 13
 
 ### *Paul'S First Missionary Journey: In Company with Barnabas.* [Ac 13:1-14:28](/bible/kjv/acts/chapter-13)

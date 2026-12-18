@@ -1,3 +1,11 @@
+---
+title: "Acts 12"
+linkTitle: "12"
+description: "David Brown's commentary on Acts 12: Persecution of the Church by Herod Agrippa I—Martyrdom of James and Miraculous Deliverance of Peter."
+author: "David Brown"
+weight: 13
+---
+
 # Acts — Chapter 12
 
 [Ac 12:1-19](/bible/kjv/acts/chapter-12). Persecution of the Church by Herod Agrippa I—Martyrdom of James and Miraculous Deliverance of Peter.

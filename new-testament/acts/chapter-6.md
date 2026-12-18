@@ -1,3 +1,11 @@
+---
+title: "Acts 6"
+linkTitle: "6"
+description: "David Brown's commentary on Acts 6: First Election of Deacons. Stephen Arraigned before the Sanhedrin."
+author: "David Brown"
+weight: 7
+---
+
 # Acts — Chapter 6
 
 [Ac 6:1-7](/bible/kjv/acts/chapter-6). First Election of Deacons.

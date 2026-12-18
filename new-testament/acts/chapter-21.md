@@ -1,3 +1,11 @@
+---
+title: "Acts 21"
+linkTitle: "21"
+description: "David Brown's commentary on Acts 21: Sailing from Ephesus, They Land at Tyre, and Thence Sailing to Ptolemais, They Proceed by Land to Cæsarea and Jerusalem."
+author: "David Brown"
+weight: 22
+---
+
 # Acts — Chapter 21
 
 [Ac 21:1-16](/bible/kjv/acts/chapter-21). Sailing from Ephesus, They Land at Tyre, and Thence Sailing to Ptolemais, They Proceed by Land to Cæsarea and Jerusalem.

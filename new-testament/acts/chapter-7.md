@@ -1,3 +1,11 @@
+---
+title: "Acts 7"
+linkTitle: "7"
+description: "David Brown's commentary on Acts 7: Defense and Martyrdom of Stephen. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 8
+---
+
 # Acts — Chapter 7
 
 [Ac 7:1-60](/bible/kjv/acts/chapter-7). Defense and Martyrdom of Stephen.

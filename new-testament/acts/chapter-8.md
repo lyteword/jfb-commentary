@@ -1,3 +1,11 @@
+---
+title: "Acts 8"
+linkTitle: "8"
+description: "David Brown's commentary on Acts 8: Persecution Continued, in Which Saul Takes a Prominent Part—How Overruled for Good."
+author: "David Brown"
+weight: 9
+---
+
 # Acts — Chapter 8
 
 [Ac 8:1-4](/bible/kjv/acts/chapter-8). Persecution Continued, in Which Saul Takes a Prominent Part—How Overruled for Good.

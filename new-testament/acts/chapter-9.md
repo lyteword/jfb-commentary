@@ -1,3 +1,11 @@
+---
+title: "Acts 9"
+linkTitle: "9"
+description: "David Brown's commentary on Acts 9: Conversion of Saul, and Beginnings of His Ministry. Saul's First Visit to Jerusalem after His Conversion."
+author: "David Brown"
+weight: 10
+---
+
 # Acts — Chapter 9
 
 [Ac 9:1-25](/bible/kjv/acts/chapter-9). Conversion of Saul, and Beginnings of His Ministry.

@@ -1,3 +1,11 @@
+---
+title: "Acts 4"
+linkTitle: "4"
+description: "David Brown's commentary on Acts 4: Peter and John before the Sanhedrin. Verse-by-verse notes from the Jamieson–Fausset–Brown Bible Commentary."
+author: "David Brown"
+weight: 5
+---
+
 # Acts — Chapter 4
 
 [Ac 4:1-13](/bible/kjv/acts/chapter-4). Peter and John before the Sanhedrin.

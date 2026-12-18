@@ -1,3 +1,11 @@
+---
+title: "Acts 10"
+linkTitle: "10"
+description: "David Brown's commentary on Acts 10: Accession and Baptism of Cornelius and His Party; or, The First-fruits of the Gentiles."
+author: "David Brown"
+weight: 11
+---
+
 # Acts — Chapter 10
 
 [Ac 10:1-48](/bible/kjv/acts/chapter-10). Accession and Baptism of Cornelius and His Party; or, The First-fruits of the Gentiles.
