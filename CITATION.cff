@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this digital edition, please cite both the repository and the underlying historical work using these metadata."
+type: dataset
+title: "Jamieson-Fausset-Brown Bible Commentary (Digital Edition)"
+authors:
+  - name: "LyteWord"
+date-released: "2026-12-21"
+repository-code: "https://github.com/lyteword/jfb-commentary"
+url: "https://github.com/lyteword/jfb-commentary"
+license: CC0-1.0
+keywords:
+  - bible-commentary
+  - jamieson-fausset-brown
+  - exegesis
+  - markdown
+  - public-domain
+references:
+  - type: book
+    title: "Commentary Critical and Explanatory on the Whole Bible"
+    authors:
+      - family-names: "Jamieson"
+        given-names: "Robert"
+      - family-names: "Fausset"
+        given-names: "Andrew Robert"
+      - family-names: "Brown"
+        given-names: "David"
+    year: 1871
+    publisher:
+      name: "S. S. Scranton & Co."
+      city: "Hartford"
+    notes: "First published in 1871 (Glasgow/London: William Collins, Sons, & Co.; Hartford, CT: S. S. Scranton & Co.). CCEL print basis: 1871, LCCN BS491.J3."
+  - type: data
+    title: "Commentary Critical and Explanatory on the Whole Bible"
+    authors:
+      - family-names: "Jamieson"
+        given-names: "Robert"
+      - family-names: "Fausset"
+        given-names: "Andrew Robert"
+      - family-names: "Brown"
+        given-names: "David"
+    publisher:
+      name: "Christian Classics Ethereal Library"
+      city: "Grand Rapids"
+    url: "https://www.ccel.org/ccel/jamieson/jfb.txt"
